@@ -21,3 +21,26 @@
 - Complete Verified Dataset (all 3,128 groups + CARAT `bravais_TYP` + `dual_id`): [data/stage4_final/bravais_7d_complete.json](data/stage4_final/bravais_7d_complete.json)
 - Summary JSON & Per-Family CSV: [data/stage4_final/bravais_7d_summary.json](data/stage4_final/bravais_7d_summary.json), [data/stage4_final/bravais_7d_by_family.csv](data/stage4_final/bravais_7d_by_family.csv)
 - Complete Independent Audit Chain: `audits/audit_stage0.md`, `audits/audit_stage1.md`, `audits/audit_stage2.md`, `audits/audit_stage3a.md`, `audits/audit_stage3b.md`, `audits/audit_stage4.md`
+
+---
+
+# 7-Dimensional Geometric Crystal Classes (`OEIS A004028(7)`) — Progress & Audit Log
+
+**Target**: Complete, independently verified enumeration of all 7-dimensional geometric crystal classes ($\mathbb{Q}$-classes of finite subgroups of $\mathrm{GL}(7, \mathbb{Z})$, OEIS `A004028(7)`).
+**FINAL VERIFIED RESULT**: **`42,747` 7-dimensional geometric crystal classes** across all **`138` crystal families** (`48` homogeneous + `36,785` reducible with `1`-block + `5,914` reducible without `1`-block = `42,747`, 0 errors).
+
+## Stage Tracker (7D Geometric Crystal Classes)
+
+| Stage / Track | Description | Status | Output Summary | Independent Audit |
+| :--- | :--- | :--- | :--- | :--- |
+| **Q-Stage 0** | GAP 4.16.1 + `CrystCat` engine (`scripts/qclasses_lib.g`) & 1D–6D exact regression (`2, 10, 32, 227, 955, 7,103`) | `DONE` | All 124 reducible families in dim 2–6 exact match (`2/2, 25/25, 145/145, 930/930, 6846/6846`, 0 errors) | `PASS` ([audit_qclasses_stage0.md](audits/audit_qclasses_stage0.md)) |
+| **Track Q1** | 7D Homogeneous families (4 families: triclinic `1^7` + irreducible `7-1 / 7-2 / 7-3`) | `DONE` | **48 $\mathbb{Q}$-classes** (`2` triclinic + `46` irreducible, orders `1` to `2,903,040`) | `PASS` ([audit_qclasses_q1_q3.md](audits/audit_qclasses_q1_q3.md)) |
+| **Track Q2** | 7D Reducible `;1` families (91 families `F_6;1` lifted from all 7,103 6D $\mathbb{Q}$-classes) | `DONE` | **36,785 $\mathbb{Q}$-classes** across 91 families (`0` errors) | `PASS` ([audit_qclasses_final.md](audits/audit_qclasses_final.md)) |
+| **Track Q3** | 7D Reducible `no_1` families (43 families: 26 `1^k`-lifts + 17 Goursat fiber products) | `DONE` | **5,914 $\mathbb{Q}$-classes** across 43 families (`0` errors) | `PASS` ([audit_qclasses_q1_q3.md](audits/audit_qclasses_q1_q3.md)) |
+| **Q-Final** | Global verification (`42,747` unimodular/$7\times 7$/`form_dim`, `15/15` pure-`1` Python check, Bravais bounds) | `DONE` | **`42,747` unique 7D geometric crystal classes**, 100% checks PASS | `PASS` ([audit_qclasses_final.md](audits/audit_qclasses_final.md)) |
+
+## Final Deliverables (7D Geometric Crystal Classes)
+- Final Report: [docs/FINAL_REPORT_7D_QCLASSES.md](docs/FINAL_REPORT_7D_QCLASSES.md)
+- Summary JSON & Per-Family CSV: [data/qclasses_7d/qclasses_7d_summary.json](data/qclasses_7d/qclasses_7d_summary.json), [data/qclasses_7d/qclasses_7d_by_family.csv](data/qclasses_7d/qclasses_7d_by_family.csv)
+- Complete Generator Dataset: `data/qclasses_7d/hom_7d.json`, `data/qclasses_7d/with1_families/*.json`, `data/qclasses_7d/no1_families/*.json`
+- Complete Independent Audit Chain: `audits/audit_qclasses_stage0.md`, `audits/audit_qclasses_q1_q3.md`, `audits/audit_qclasses_final.md`

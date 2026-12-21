@@ -1,0 +1,466 @@
+{
+  "metadata": {
+    "dimension": 7,
+    "track": "Q2_reducible_with_1",
+    "family_count": 91,
+    "input_6d_qclasses": 7103,
+    "total_qclasses": 36785
+  },
+  "families": {
+    "1,1,1,1,1,1;1": {
+      "dim6_qclasses": 2,
+      "qclasses_7d": 3,
+      "elapsed_sec": 1.1
+    },
+    "1,1,1,1,1;1;1": {
+      "dim6_qclasses": 3,
+      "qclasses_7d": 4,
+      "elapsed_sec": 1.21
+    },
+    "1,1,1,1;1,1;1": {
+      "dim6_qclasses": 3,
+      "qclasses_7d": 5,
+      "elapsed_sec": 1.24
+    },
+    "1,1,1,1;1;1;1": {
+      "dim6_qclasses": 4,
+      "qclasses_7d": 8,
+      "elapsed_sec": 1.62
+    },
+    "1,1,1;1,1,1;1": {
+      "dim6_qclasses": 2,
+      "qclasses_7d": 4,
+      "elapsed_sec": 1.16
+    },
+    "1,1,1;1,1;1;1": {
+      "dim6_qclasses": 5,
+      "qclasses_7d": 11,
+      "elapsed_sec": 1.79
+    },
+    "1,1,1;1;1;1;1": {
+      "dim6_qclasses": 8,
+      "qclasses_7d": 15,
+      "elapsed_sec": 3.2
+    },
+    "1,1;1,1;1,1;1": {
+      "dim6_qclasses": 3,
+      "qclasses_7d": 8,
+      "elapsed_sec": 1.47
+    },
+    "1,1;1,1;1;1;1": {
+      "dim6_qclasses": 8,
+      "qclasses_7d": 18,
+      "elapsed_sec": 3.07
+    },
+    "1,1;1;1;1;1;1": {
+      "dim6_qclasses": 15,
+      "qclasses_7d": 30,
+      "elapsed_sec": 8.47
+    },
+    "1;1;1;1;1;1;1": {
+      "dim6_qclasses": 15,
+      "qclasses_7d": 30,
+      "elapsed_sec": 17.4
+    },
+    "2-1',2-1',2-1';1": {
+      "dim6_qclasses": 1,
+      "qclasses_7d": 3,
+      "elapsed_sec": 1.06
+    },
+    "2-1',2-1';1,1;1": {
+      "dim6_qclasses": 3,
+      "qclasses_7d": 8,
+      "elapsed_sec": 1.46
+    },
+    "2-1',2-1';1;1;1": {
+      "dim6_qclasses": 5,
+      "qclasses_7d": 9,
+      "elapsed_sec": 2.09
+    },
+    "2-1',2-1';2-1;1": {
+      "dim6_qclasses": 5,
+      "qclasses_7d": 25,
+      "elapsed_sec": 2.67
+    },
+    "2-1,2-1,2-1;1": {
+      "dim6_qclasses": 1,
+      "qclasses_7d": 4,
+      "elapsed_sec": 1.14
+    },
+    "2-1,2-1;1,1;1": {
+      "dim6_qclasses": 4,
+      "qclasses_7d": 16,
+      "elapsed_sec": 2.03
+    },
+    "2-1,2-1;1;1;1": {
+      "dim6_qclasses": 10,
+      "qclasses_7d": 24,
+      "elapsed_sec": 4.83
+    },
+    "2-1,2-1;2-1;1": {
+      "dim6_qclasses": 10,
+      "qclasses_7d": 65,
+      "elapsed_sec": 6.19
+    },
+    "2-1;1,1,1,1;1": {
+      "dim6_qclasses": 7,
+      "qclasses_7d": 24,
+      "elapsed_sec": 2.53
+    },
+    "2-1;1,1,1;1;1": {
+      "dim6_qclasses": 24,
+      "qclasses_7d": 64,
+      "elapsed_sec": 8.14
+    },
+    "2-1;1,1;1,1;1": {
+      "dim6_qclasses": 15,
+      "qclasses_7d": 64,
+      "elapsed_sec": 5.62
+    },
+    "2-1;1,1;1;1;1": {
+      "dim6_qclasses": 64,
+      "qclasses_7d": 181,
+      "elapsed_sec": 31.9
+    },
+    "2-1;1;1;1;1;1": {
+      "dim6_qclasses": 78,
+      "qclasses_7d": 195,
+      "elapsed_sec": 82.18
+    },
+    "2-1;2-1;1,1;1": {
+      "dim6_qclasses": 59,
+      "qclasses_7d": 365,
+      "elapsed_sec": 36.41
+    },
+    "2-1;2-1;1;1;1": {
+      "dim6_qclasses": 218,
+      "qclasses_7d": 774,
+      "elapsed_sec": 272.9
+    },
+    "2-1;2-1;2-1;1": {
+      "dim6_qclasses": 113,
+      "qclasses_7d": 962,
+      "elapsed_sec": 1.75
+    },
+    "2-2',2-2',2-2';1": {
+      "dim6_qclasses": 2,
+      "qclasses_7d": 5,
+      "elapsed_sec": 1.21
+    },
+    "2-2',2-2';1,1;1": {
+      "dim6_qclasses": 5,
+      "qclasses_7d": 11,
+      "elapsed_sec": 1.68
+    },
+    "2-2',2-2';1;1;1": {
+      "dim6_qclasses": 7,
+      "qclasses_7d": 12,
+      "elapsed_sec": 2.34
+    },
+    "2-2',2-2';2-1;1": {
+      "dim6_qclasses": 7,
+      "qclasses_7d": 31,
+      "elapsed_sec": 3.27
+    },
+    "2-2',2-2';2-2;1": {
+      "dim6_qclasses": 15,
+      "qclasses_7d": 58,
+      "elapsed_sec": 4.97
+    },
+    "2-2,2-2,2-2;1": {
+      "dim6_qclasses": 2,
+      "qclasses_7d": 7,
+      "elapsed_sec": 1.38
+    },
+    "2-2,2-2;1,1;1": {
+      "dim6_qclasses": 7,
+      "qclasses_7d": 24,
+      "elapsed_sec": 2.59
+    },
+    "2-2,2-2;1;1;1": {
+      "dim6_qclasses": 15,
+      "qclasses_7d": 33,
+      "elapsed_sec": 6.28
+    },
+    "2-2,2-2;2-1;1": {
+      "dim6_qclasses": 15,
+      "qclasses_7d": 88,
+      "elapsed_sec": 8.34
+    },
+    "2-2,2-2;2-2;1": {
+      "dim6_qclasses": 25,
+      "qclasses_7d": 133,
+      "elapsed_sec": 12.29
+    },
+    "2-2;1,1,1,1;1": {
+      "dim6_qclasses": 12,
+      "qclasses_7d": 35,
+      "elapsed_sec": 3.21
+    },
+    "2-2;1,1,1;1;1": {
+      "dim6_qclasses": 35,
+      "qclasses_7d": 84,
+      "elapsed_sec": 10.57
+    },
+    "2-2;1,1;1,1;1": {
+      "dim6_qclasses": 22,
+      "qclasses_7d": 84,
+      "elapsed_sec": 7.24
+    },
+    "2-2;1,1;1;1;1": {
+      "dim6_qclasses": 84,
+      "qclasses_7d": 226,
+      "elapsed_sec": 40.59
+    },
+    "2-2;1;1;1;1;1": {
+      "dim6_qclasses": 101,
+      "qclasses_7d": 240,
+      "elapsed_sec": 103.16
+    },
+    "2-2;2-1',2-1';1": {
+      "dim6_qclasses": 8,
+      "qclasses_7d": 35,
+      "elapsed_sec": 3.63
+    },
+    "2-2;2-1,2-1;1": {
+      "dim6_qclasses": 14,
+      "qclasses_7d": 84,
+      "elapsed_sec": 7.84
+    },
+    "2-2;2-1;1,1;1": {
+      "dim6_qclasses": 119,
+      "qclasses_7d": 744,
+      "elapsed_sec": 79.85
+    },
+    "2-2;2-1;1;1;1": {
+      "dim6_qclasses": 433,
+      "qclasses_7d": 1525,
+      "elapsed_sec": 566.46
+    },
+    "2-2;2-1;2-1;1": {
+      "dim6_qclasses": 277,
+      "qclasses_7d": 2552,
+      "elapsed_sec": 453.69
+    },
+    "2-2;2-2;1,1;1": {
+      "dim6_qclasses": 116,
+      "qclasses_7d": 596,
+      "elapsed_sec": 65.59
+    },
+    "2-2;2-2;1;1;1": {
+      "dim6_qclasses": 358,
+      "qclasses_7d": 1130,
+      "elapsed_sec": 466.56
+    },
+    "2-2;2-2;2-1;1": {
+      "dim6_qclasses": 358,
+      "qclasses_7d": 3107,
+      "elapsed_sec": 554.69
+    },
+    "2-2;2-2;2-2;1": {
+      "dim6_qclasses": 264,
+      "qclasses_7d": 1842,
+      "elapsed_sec": 427.54
+    },
+    "3,3;1": {
+      "dim6_qclasses": 5,
+      "qclasses_7d": 16,
+      "elapsed_sec": 1.92
+    },
+    "3;1,1,1;1": {
+      "dim6_qclasses": 16,
+      "qclasses_7d": 51,
+      "elapsed_sec": 4.26
+    },
+    "3;1,1;1;1": {
+      "dim6_qclasses": 51,
+      "qclasses_7d": 128,
+      "elapsed_sec": 16.37
+    },
+    "3;1;1;1;1": {
+      "dim6_qclasses": 65,
+      "qclasses_7d": 150,
+      "elapsed_sec": 41.43
+    },
+    "3;2-1;1;1": {
+      "dim6_qclasses": 179,
+      "qclasses_7d": 684,
+      "elapsed_sec": 157.71
+    },
+    "3;2-2;1;1": {
+      "dim6_qclasses": 293,
+      "qclasses_7d": 982,
+      "elapsed_sec": 278.38
+    },
+    "3;3;1": {
+      "dim6_qclasses": 60,
+      "qclasses_7d": 292,
+      "elapsed_sec": 47.8
+    },
+    "4-1';1,1;1": {
+      "dim6_qclasses": 7,
+      "qclasses_7d": 24,
+      "elapsed_sec": 2.77
+    },
+    "4-1';1;1;1": {
+      "dim6_qclasses": 15,
+      "qclasses_7d": 33,
+      "elapsed_sec": 6.69
+    },
+    "4-1';2-1;1": {
+      "dim6_qclasses": 17,
+      "qclasses_7d": 97,
+      "elapsed_sec": 9.89
+    },
+    "4-1';2-2;1": {
+      "dim6_qclasses": 22,
+      "qclasses_7d": 119,
+      "elapsed_sec": 12.47
+    },
+    "4-1;1,1;1": {
+      "dim6_qclasses": 141,
+      "qclasses_7d": 603,
+      "elapsed_sec": 99.21
+    },
+    "4-1;1;1;1": {
+      "dim6_qclasses": 365,
+      "qclasses_7d": 1005,
+      "elapsed_sec": 2164.51
+    },
+    "4-1;2-1;1": {
+      "dim6_qclasses": 399,
+      "qclasses_7d": 2959,
+      "elapsed_sec": 3.13
+    },
+    "4-1;2-2;1": {
+      "dim6_qclasses": 576,
+      "qclasses_7d": 3743,
+      "elapsed_sec": 1153.4
+    },
+    "4-2';1,1;1": {
+      "dim6_qclasses": 7,
+      "qclasses_7d": 24,
+      "elapsed_sec": 3.07
+    },
+    "4-2';1;1;1": {
+      "dim6_qclasses": 15,
+      "qclasses_7d": 33,
+      "elapsed_sec": 7.44
+    },
+    "4-2';2-1;1": {
+      "dim6_qclasses": 17,
+      "qclasses_7d": 97,
+      "elapsed_sec": 10.89
+    },
+    "4-2';2-2;1": {
+      "dim6_qclasses": 28,
+      "qclasses_7d": 144,
+      "elapsed_sec": 15.84
+    },
+    "4-2;1,1;1": {
+      "dim6_qclasses": 104,
+      "qclasses_7d": 531,
+      "elapsed_sec": 54.25
+    },
+    "4-2;1;1;1": {
+      "dim6_qclasses": 315,
+      "qclasses_7d": 915,
+      "elapsed_sec": 366.75
+    },
+    "4-2;2-1;1": {
+      "dim6_qclasses": 343,
+      "qclasses_7d": 2728,
+      "elapsed_sec": 855.79
+    },
+    "4-2;2-2;1": {
+      "dim6_qclasses": 481,
+      "qclasses_7d": 3542,
+      "elapsed_sec": 605.24
+    },
+    "4-3';1,1;1": {
+      "dim6_qclasses": 12,
+      "qclasses_7d": 35,
+      "elapsed_sec": 3.52
+    },
+    "4-3';1;1;1": {
+      "dim6_qclasses": 22,
+      "qclasses_7d": 45,
+      "elapsed_sec": 8.76
+    },
+    "4-3';2-1;1": {
+      "dim6_qclasses": 22,
+      "qclasses_7d": 119,
+      "elapsed_sec": 12.09
+    },
+    "4-3';2-2;1": {
+      "dim6_qclasses": 34,
+      "qclasses_7d": 166,
+      "elapsed_sec": 16.63
+    },
+    "4-3;1,1;1": {
+      "dim6_qclasses": 23,
+      "qclasses_7d": 75,
+      "elapsed_sec": 7.18
+    },
+    "4-3;1;1;1": {
+      "dim6_qclasses": 46,
+      "qclasses_7d": 98,
+      "elapsed_sec": 405.25
+    },
+    "4-3;2-1;1": {
+      "dim6_qclasses": 49,
+      "qclasses_7d": 281,
+      "elapsed_sec": 131.32
+    },
+    "4-3;2-2;1": {
+      "dim6_qclasses": 69,
+      "qclasses_7d": 365,
+      "elapsed_sec": 227.39
+    },
+    "5-1;1;1": {
+      "dim6_qclasses": 43,
+      "qclasses_7d": 86,
+      "elapsed_sec": 90.74
+    },
+    "5-2;1;1": {
+      "dim6_qclasses": 32,
+      "qclasses_7d": 62,
+      "elapsed_sec": 55.17
+    },
+    "6-1;1": {
+      "dim6_qclasses": 92,
+      "qclasses_7d": 391,
+      "elapsed_sec": 128.7
+    },
+    "6-2';1": {
+      "dim6_qclasses": 4,
+      "qclasses_7d": 12,
+      "elapsed_sec": 1.79
+    },
+    "6-2;1": {
+      "dim6_qclasses": 125,
+      "qclasses_7d": 476,
+      "elapsed_sec": 120.19
+    },
+    "6-3';1": {
+      "dim6_qclasses": 4,
+      "qclasses_7d": 12,
+      "elapsed_sec": 1.79
+    },
+    "6-3;1": {
+      "dim6_qclasses": 15,
+      "qclasses_7d": 45,
+      "elapsed_sec": 6.79
+    },
+    "6-4';1": {
+      "dim6_qclasses": 2,
+      "qclasses_7d": 5,
+      "elapsed_sec": 1.34
+    },
+    "6-4;1": {
+      "dim6_qclasses": 2,
+      "qclasses_7d": 7,
+      "elapsed_sec": 1.63
+    }
+  }
+}
