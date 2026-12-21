@@ -1,0 +1,29 @@
+{
+  "total_groups_verified": 3128,
+  "pure_python_arbitrary_precision": true,
+  "carat_calls": 0,
+  "failures_count": 0,
+  "failures": [],
+  "checks": {
+    "exact_unimodularity_det_pm1": "3128/3128",
+    "exact_form_symmetry_and_gTFg_eq_F": "3128/3128",
+    "exact_form_basis_independence_and_fdim": "3128/3128",
+    "exact_sylvester_pos_def_witness": "3128/3128",
+    "exact_bfs_order_and_negI_for_ord_le_2000": "2860/2860",
+    "oeis_A034343_7_match": {
+      "family": "1;1;1;1;1;1;1",
+      "total_in_family": 123,
+      "order_distribution": {
+        "16": 2,
+        "32": 8,
+        "64": 33,
+        "128": 80
+      },
+      "order_128_count": 80,
+      "expected_A034343_7": 80,
+      "pass": true
+    }
+  },
+  "elapsed_sec": 14.26,
+  "verdict": "PASS"
+}
