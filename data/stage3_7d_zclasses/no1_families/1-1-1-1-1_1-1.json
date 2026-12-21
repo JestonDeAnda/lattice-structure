@@ -1,0 +1,60 @@
+{
+  "symbol": "1,1,1,1,1;1,1",
+  "count": 3,
+  "groups": [
+    {
+      "sig": [
+        4,
+        18,
+        "REINER",
+        [
+          [
+            2,
+            5
+          ],
+          0
+        ]
+      ],
+      "order": 4,
+      "fdim": 18,
+      "raw": "#g2 f18 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_y2mvcrjy.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 1 0  0  0  0  0  0\n 0 1  0  0  0  0  0\n 0 0 -1  0  0  0  0\n 0 0  0 -1  0  0  0\n 0 0  0  0 -1  0  0\n 0 0  0  0  0 -1  0\n 0 0  0  0  0  0 -1\n7d1\t% invariant form\n1 0 0 0 0 0 0 \n7d1\t% invariant form\n0 1 0 0 0 0 0 \n7d1\t% invariant form\n0 0 1 0 0 0 0 \n7d1\t% invariant form\n0 0 0 1 0 0 0 \n7d1\t% invariant form\n0 0 0 0 1 0 0 \n7d1\t% invariant form\n0 0 0 0 0 1 0 \n7d1\t% invariant form\n0 0 0 0 0 0 1 \n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 1 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 1 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 1 0 0 0\n 0 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 1 0 0\n 0 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 1 0\n 0 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 1 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 1 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 1 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 1 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 1 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 1 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n2^2   = 4 % order of the group",
+      "source_family": "1,1,1,1,1;1,1"
+    },
+    {
+      "sig": [
+        4,
+        18,
+        "REINER",
+        [
+          [
+            2,
+            5
+          ],
+          1
+        ]
+      ],
+      "order": 4,
+      "fdim": 18,
+      "raw": "#g2 f18 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_ffof702v.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 1  0  0  0  0 0 0\n 0 -1  0  0  0 0 0\n 0  0 -1  0  0 0 0\n 0  0  0 -1  0 0 0\n 0  0  0  0 -1 0 0\n 0  0  0  0  0 0 1\n 0  0  0  0  0 1 0\n7d1\t% invariant form\n1 0 0 0 0 0 0 \n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0  0\n 0 0 0 0 0 -1 0\n7d1\t% invariant form\n0 1 0 0 0 0 0 \n7d1\t% invariant form\n0 0 1 0 0 0 0 \n7d1\t% invariant form\n0 0 0 1 0 0 0 \n7d1\t% invariant form\n0 0 0 0 1 0 0 \n7x0\t% invariant form\n 0\n 0 0\n 0 1 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 1 0 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 1 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 1 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 1 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 1 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0 0\n 1 0 0 0 0 0\n 1 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0  0\n 0 0 0 0  1 0\n 0 0 0 0 -1 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0  0\n 0 0 0  0 0\n 0 0 0  1 0 0\n 0 0 0 -1 0 0 0\n7x0\t% invariant form\n 0\n 0  0\n 0  0 0\n 0  0 0 0\n 0  0 0 0 0\n 0  1 0 0 0 0\n 0 -1 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0  0\n 0 0  0 0\n 0 0  0 0 0\n 0 0  1 0 0 0\n 0 0 -1 0 0 0 0\n7d1\t% invariant form\n0 0 0 0 0 1 1 \n2^2   = 4 % order of the group",
+      "source_family": "1,1,1,1,1;1,1"
+    },
+    {
+      "sig": [
+        4,
+        18,
+        "REINER",
+        [
+          [
+            2,
+            5
+          ],
+          2
+        ]
+      ],
+      "order": 4,
+      "fdim": 18,
+      "raw": "#g2 f18 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_ka8cdyyr.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 1 0 0  0  0  0  0\n 0 1 0  0  0  0  0\n 0 0 1  0  0  0  0\n 0 0 0  0  0  0 -1\n 0 0 0  0  0 -1  0\n 0 0 0  0 -1  0  0\n 0 0 0 -1  0  0  0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0  0\n 0 0 0  0 0\n 0 0 0  0 0 0\n 0 0 0 -1 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0  0\n 0 0 0 0 -1 0\n 0 0 0 0  0 0 0\n7d1\t% invariant form\n1 0 0 0 0 0 0 \n7d1\t% invariant form\n0 1 0 0 0 0 0 \n7d1\t% invariant form\n0 0 1 0 0 0 0 \n7x0\t% invariant form\n 0\n 1 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 1 0 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 1 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0  0\n 0  0 0\n 0  1 0 0\n 0  0 0 0 0\n 0  0 0 0 0 0\n 0 -1 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0  0\n 0  0 0\n 0  0 0 0\n 0  1 0 0 0\n 0 -1 0 0 0 0\n 0  0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 1 0 0\n 0 0 0 0 1 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0  0\n 0 0  1 0\n 0 0  0 0 0\n 0 0  0 0 0 0\n 0 0 -1 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0  0\n 0 0  0 0\n 0 0  1 0 0\n 0 0 -1 0 0 0\n 0 0  0 0 0 0 0\n7x0\t% invariant form\n  0\n  0 0\n  0 0 0\n  0 0 0 0\n  1 0 0 0 0\n -1 0 0 0 0 0\n  0 0 0 0 0 0 0\n7x0\t% invariant form\n  0\n  0 0\n  0 0 0\n  1 0 0 0\n  0 0 0 0 0\n  0 0 0 0 0 0\n -1 0 0 0 0 0 0\n7d1\t% invariant form\n0 0 0 1 0 0 1 \n7d1\t% invariant form\n0 0 0 0 1 1 0 \n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 1 0\n 0 0 0 0 0 0\n 0 0 0 0 0 1 0\n2^2   = 4 % order of the group",
+      "source_family": "1,1,1,1,1;1,1"
+    }
+  ]
+}

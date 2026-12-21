@@ -1,0 +1,39 @@
+{
+  "symbol": "4-3';3",
+  "count": 3,
+  "groups": [
+    {
+      "sig": [
+        960,
+        3,
+        "1,5,30"
+      ],
+      "order": 960,
+      "fdim": 3,
+      "raw": "#g4 f3 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_bmj83fnz.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n -1 0  0 0 0  0  0\n  1 0 -1 0 0  0  0\n  0 1  1 0 0  0  0\n  0 0  0 0 0  1  0\n  0 0  0 0 0 -1 -1\n  0 0  0 0 1 -1  0\n  0 0  0 1 0  1  0\n7\t% generator\n -1 0  0 0 0 0  0\n  1 0 -1 0 0 0  0\n  0 1  1 0 0 0  0\n  0 0  0 1 0 0 -1\n  0 0  0 0 0 1  1\n  0 0  0 0 1 0  1\n  0 0  0 0 0 0 -1\n7\t% generator\n 1  1  0 0 0 0 0\n 0 -1  0 0 0 0 0\n 0  0 -1 0 0 0 0\n 0  0  0 1 0 0 0\n 0  0  0 0 1 0 0\n 0  0  0 0 0 1 0\n 0  0  0 0 0 0 1\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 1  0\n 0 0 0 1  1 0\n 0 0 0 1 -1 1 0\n7x0\t% invariant form\n 2\n 1 2\n 0 1 2\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0  2\n 0 0 0  0  2\n 0 0 0  0 -1 2\n 0 0 0 -1  1 0 2\n2^6  * 3^1  * 5^1   = 960 % order of the group",
+      "source_family": "4-3';3"
+    },
+    {
+      "sig": [
+        960,
+        3,
+        "1,5,30"
+      ],
+      "order": 960,
+      "fdim": 3,
+      "raw": "#g6 f3 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_696pf6x_.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n  0  0 -1 0 0  0  0\n -1  0  1 0 0  0  0\n  0 -1 -1 0 0  0  0\n  0  0  0 0 0  1  0\n  0  0  0 0 0 -1 -1\n  0  0  0 0 1 -1  0\n  0  0  0 1 0  1  0\n7\t% generator\n 1  0  0 0 0  0  0\n 0  0 -1 0 0  0  0\n 0 -1  0 0 0  0  0\n 0  0  0 0 0  1  0\n 0  0  0 0 0 -1 -1\n 0  0  0 0 1 -1  0\n 0  0  0 1 0  1  0\n7\t% generator\n 1  1 0 0 0  0  0\n 0 -1 0 0 0  0  0\n 0  1 1 0 0  0  0\n 0  0 0 0 0  1  0\n 0  0 0 0 0 -1 -1\n 0  0 0 0 1 -1  0\n 0  0 0 1 0  1  0\n7\t% generator\n 1 0 0  0 0  0  0\n 0 1 0  0 0  0  0\n 0 0 1  0 0  0  0\n 0 0 0  1 0  0 -1\n 0 0 0 -1 0 -1  0\n 0 0 0 -1 0  0  0\n 0 0 0  1 1  0  0\n7\t% generator\n 1 0 0 0 0 0  0\n 0 1 0 0 0 0  0\n 0 0 1 0 0 0  0\n 0 0 0 1 0 0 -1\n 0 0 0 0 0 1  1\n 0 0 0 0 1 0  1\n 0 0 0 0 0 0 -1\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 1  0\n 0 0 0 1  1 0\n 0 0 0 1 -1 1 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0  2\n 0 0 0  0  2\n 0 0 0  0 -1 2\n 0 0 0 -1  1 0 2\n7x0\t% invariant form\n  3\n  1 3\n -1 1 3\n  0 0 0 0\n  0 0 0 0 0\n  0 0 0 0 0 0\n  0 0 0 0 0 0 0\n2^6  * 3^1  * 5^1   = 960 % order of the group",
+      "source_family": "4-3';3"
+    },
+    {
+      "sig": [
+        960,
+        3,
+        "1,10,30"
+      ],
+      "order": 960,
+      "fdim": 3,
+      "raw": "#g5 f3 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_0em8me9w.grp\n7\t% generator\n  0 0 1 0 0  0  0\n -1 0 0 0 0  0  0\n  0 1 0 0 0  0  0\n  0 0 0 0 0  1  0\n  0 0 0 0 0 -1 -1\n  0 0 0 0 1 -1  0\n  0 0 0 1 0  1  0\n7\t% generator\n 1 0 0 0 0  0  0\n 0 0 1 0 0  0  0\n 0 1 0 0 0  0  0\n 0 0 0 0 0  1  0\n 0 0 0 0 0 -1 -1\n 0 0 0 0 1 -1  0\n 0 0 0 1 0  1  0\n7\t% generator\n 1  0 0 0 0  0  0\n 0 -1 0 0 0  0  0\n 0  0 1 0 0  0  0\n 0  0 0 0 0  1  0\n 0  0 0 0 0 -1 -1\n 0  0 0 0 1 -1  0\n 0  0 0 1 0  1  0\n7\t% generator\n 1 0 0  0  0  0  0\n 0 1 0  0  0  0  0\n 0 0 1  0  0  0  0\n 0 0 0 -1  0  0  1\n 0 0 0  0  0 -1 -1\n 0 0 0  0 -1  0 -1\n 0 0 0  0  0  0  1\n7\t% generator\n 1 0 0 0 0 0  0\n 0 1 0 0 0 0  0\n 0 0 1 0 0 0  0\n 0 0 0 1 0 0 -1\n 0 0 0 0 0 1  1\n 0 0 0 0 1 0  1\n 0 0 0 0 0 0 -1\n7d1\t% invariant form\n1 1 1 0 0 0 0 \n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 1  0\n 0 0 0 1  1 0\n 0 0 0 1 -1 1 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0  2\n 0 0 0  0  2\n 0 0 0  0 -1 2\n 0 0 0 -1  1 0 2\n2^6  * 3^1  * 5^1   = 960 % order of the group",
+      "source_family": "4-3';3"
+    }
+  ]
+}

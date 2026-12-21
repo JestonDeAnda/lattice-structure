@@ -1,0 +1,712 @@
+{
+  "symbol": "2-2;1,1;1;1;1",
+  "count": 64,
+  "groups": [
+    {
+      "sig": [
+        192,
+        7,
+        "1,1,1,1,1,2,6"
+      ],
+      "order": 192,
+      "fdim": 7,
+      "raw": "#g6 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_dga2_ajo.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 1  0 0 0  0 0 0\n 0 -1 0 0  0 0 0\n 0  0 1 0  0 0 0\n 0  0 0 0 -1 0 0\n 0  0 0 1  1 0 0\n 0  0 0 0  0 1 0\n 0  0 0 0  0 0 1\n7\t% generator\n 1 0  0 0  0 0 0\n 0 1  0 0  0 0 0\n 0 0 -1 0  0 0 0\n 0 0  0 0 -1 0 0\n 0 0  0 1  1 0 0\n 0 0  0 0  0 1 0\n 0 0  0 0  0 0 1\n7\t% generator\n 1 0 0 0  0  0  0\n 0 1 0 0  0  0  0\n 0 0 1 0  0  0  0\n 0 0 0 0 -1  0  0\n 0 0 0 1  1  0  0\n 0 0 0 0  0 -1  0\n 0 0 0 0  0  0 -1\n7\t% generator\n 1 0 0 0  0 0 0\n 0 1 0 0  0 0 0\n 0 0 1 0  0 0 0\n 0 0 0 0 -1 0 0\n 0 0 0 1  1 0 0\n 0 0 0 0  0 1 0\n 0 0 0 0  0 0 1\n7\t% generator\n 1 0 0 0  0 0 0\n 0 1 0 0  0 0 0\n 0 0 1 0  0 0 0\n 0 0 0 1  1 0 0\n 0 0 0 0 -1 0 0\n 0 0 0 0  0 1 0\n 0 0 0 0  0 0 1\n7d1\t% invariant form\n1 0 0 0 0 0 0 \n7d1\t% invariant form\n0 0 0 0 0 1 0 \n7d1\t% invariant form\n0 0 0 0 0 0 1 \n7d1\t% invariant form\n0 1 0 0 0 0 0 \n7d1\t% invariant form\n0 0 1 0 0 0 0 \n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 1 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 2\n 0 0 0 1 2\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n2^6  * 3^1   = 192 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        192,
+        7,
+        "1,1,1,2,2,2,6"
+      ],
+      "order": 192,
+      "fdim": 7,
+      "raw": "#g6 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_5hvvnxt3.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 1  0  0 0  0 0 0\n 0 -1  0 0  0 0 0\n 0  0 -1 0  0 0 0\n 0  0  0 0 -1 0 0\n 0  0  0 1  1 0 0\n 0  0  0 0  0 0 1\n 0  0  0 0  0 1 0\n7\t% generator\n 1 0 0 0  0 0 0\n 0 1 0 0  0 0 0\n 0 0 1 0  0 0 0\n 0 0 0 0 -1 0 0\n 0 0 0 1  1 0 0\n 0 0 0 0  0 0 1\n 0 0 0 0  0 1 0\n7\t% generator\n 1 0 0 0  0  0  0\n 0 1 0 0  0  0  0\n 0 0 1 0  0  0  0\n 0 0 0 0 -1  0  0\n 0 0 0 1  1  0  0\n 0 0 0 0  0 -1  0\n 0 0 0 0  0  0 -1\n7\t% generator\n 1 0 0 0  0 0 0\n 0 1 0 0  0 0 0\n 0 0 1 0  0 0 0\n 0 0 0 0 -1 0 0\n 0 0 0 1  1 0 0\n 0 0 0 0  0 1 0\n 0 0 0 0  0 0 1\n7\t% generator\n 1 0 0 0  0 0 0\n 0 1 0 0  0 0 0\n 0 0 1 0  0 0 0\n 0 0 0 1  1 0 0\n 0 0 0 0 -1 0 0\n 0 0 0 0  0 1 0\n 0 0 0 0  0 0 1\n7d1\t% invariant form\n0 1 0 0 0 0 0 \n7d1\t% invariant form\n0 0 1 0 0 0 0 \n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0  0\n 0 0 0 0 0 -1 0\n7d1\t% invariant form\n1 0 0 0 0 0 0 \n7x0\t% invariant form\n 0\n 0 0\n 0 1 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n7d1\t% invariant form\n0 0 0 0 0 1 1 \n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 2\n 0 0 0 1 2\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n2^6  * 3^1   = 192 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        192,
+        7,
+        "1,1,2,2,2,2,12"
+      ],
+      "order": 192,
+      "fdim": 7,
+      "raw": "#g6 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_o77ni3lc.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 1 0 0  0 0  0 0\n 0 1 0  0 0  0 0\n 0 0 0 -1 0  0 0\n 0 0 1  1 0  0 0\n 0 0 0  0 0  0 1\n 0 0 0  0 0 -1 0\n 0 0 0  0 1  0 0\n7\t% generator\n 1 0 0  0  0  0  0\n 0 1 0  0  0  0  0\n 0 0 0 -1  0  0  0\n 0 0 1  1  0  0  0\n 0 0 0  0 -1  0  0\n 0 0 0  0  0 -1  0\n 0 0 0  0  0  0 -1\n7\t% generator\n 1 0 0  0 0  0 0\n 0 1 0  0 0  0 0\n 0 0 0 -1 0  0 0\n 0 0 1  1 0  0 0\n 0 0 0  0 1  1 0\n 0 0 0  0 0 -1 0\n 0 0 0  0 0 -1 1\n7\t% generator\n 1 0 0  0 0 0 0\n 0 1 0  0 0 0 0\n 0 0 0 -1 0 0 0\n 0 0 1  1 0 0 0\n 0 0 0  0 1 0 0\n 0 0 0  0 0 1 0\n 0 0 0  0 0 0 1\n7\t% generator\n 1 0 0  0 0 0 0\n 0 1 0  0 0 0 0\n 0 0 1  1 0 0 0\n 0 0 0 -1 0 0 0\n 0 0 0  0 1 0 0\n 0 0 0  0 0 1 0\n 0 0 0  0 0 0 1\n7d1\t% invariant form\n1 0 0 0 0 0 0 \n7d1\t% invariant form\n0 1 0 0 0 0 0 \n7d1\t% invariant form\n0 0 0 0 0 1 0 \n7x0\t% invariant form\n 0\n 1 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0 1\n 0 0 0 0 0 0\n 0 0 0 0 1 0 1\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0  1\n 0 0 0 0  1  0\n 0 0 0 0 -1 -1 1\n7x0\t% invariant form\n 0\n 0 0\n 0 0 2\n 0 0 1 2\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n2^6  * 3^1   = 192 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        192,
+        7,
+        "1,1,2,2,2,2,12"
+      ],
+      "order": 192,
+      "fdim": 7,
+      "raw": "#g6 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_1rmf5icu.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 1 0 0  0 0  0 0\n 0 1 0  0 0  0 0\n 0 0 0 -1 0  0 0\n 0 0 1  1 0  0 0\n 0 0 0  0 0 -1 1\n 0 0 0  0 0  1 0\n 0 0 0  0 1  1 0\n7\t% generator\n 1 0 0  0 0  0 0\n 0 1 0  0 0  0 0\n 0 0 1  1 0  0 0\n 0 0 0 -1 0  0 0\n 0 0 0  0 0 -1 1\n 0 0 0  0 0  1 0\n 0 0 0  0 1  1 0\n7\t% generator\n 1 0 0 0 0  0 0\n 0 1 0 0 0  0 0\n 0 0 1 0 0  0 0\n 0 0 0 1 0  0 0\n 0 0 0 0 0 -1 1\n 0 0 0 0 0  1 0\n 0 0 0 0 1  1 0\n7\t% generator\n 1 0 0 0  0  0  0\n 0 1 0 0  0  0  0\n 0 0 1 0  0  0  0\n 0 0 0 1  0  0  0\n 0 0 0 0 -1  0  0\n 0 0 0 0  0 -1  0\n 0 0 0 0  0  0 -1\n7\t% generator\n 1 0 0 0  0 0 0\n 0 1 0 0  0 0 0\n 0 0 1 0  0 0 0\n 0 0 0 1  0 0 0\n 0 0 0 0 -1 0 0\n 0 0 0 0  1 0 1\n 0 0 0 0  1 1 0\n7d1\t% invariant form\n1 0 0 0 0 0 0 \n7d1\t% invariant form\n0 1 0 0 0 0 0 \n7x0\t% invariant form\n 0\n 1 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0  0\n 0 0 0 0  0  0\n 0 0 0 0 -1 -1 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0  0\n 0 0 0 0 -1  0\n 0 0 0 0  0 -1 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0 1\n 0 0 0 0 1 1\n 0 0 0 0 0 0 1\n7x0\t% invariant form\n 0\n 0 0\n 0 0 2\n 0 0 1 2\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n2^6  * 3^1   = 192 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        192,
+        7,
+        "1,1,1,2,2,2,12"
+      ],
+      "order": 192,
+      "fdim": 7,
+      "raw": "#g6 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_rd9cnaa6.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 1  0 0 0  0  0  0\n 0 -1 0 0  0  0  0\n 0  0 1 0  0  0  0\n 0  0 0 0 -1  0  0\n 0  0 0 1  1  0  0\n 0  0 0 0  0  0 -1\n 0  0 0 0  0 -1  0\n7\t% generator\n 1 0  0 0  0 0 0\n 0 1  0 0  0 0 0\n 0 0 -1 0  0 0 0\n 0 0  0 0 -1 0 0\n 0 0  0 1  1 0 0\n 0 0  0 0  0 0 1\n 0 0  0 0  0 1 0\n7\t% generator\n 1 0 0 0  0  0  0\n 0 1 0 0  0  0  0\n 0 0 1 0  0  0  0\n 0 0 0 0 -1  0  0\n 0 0 0 1  1  0  0\n 0 0 0 0  0  0 -1\n 0 0 0 0  0 -1  0\n7\t% generator\n 1 0 0 0  0 0 0\n 0 1 0 0  0 0 0\n 0 0 1 0  0 0 0\n 0 0 0 0 -1 0 0\n 0 0 0 1  1 0 0\n 0 0 0 0  0 1 0\n 0 0 0 0  0 0 1\n7\t% generator\n 1 0 0 0  0 0 0\n 0 1 0 0  0 0 0\n 0 0 1 0  0 0 0\n 0 0 0 1  1 0 0\n 0 0 0 0 -1 0 0\n 0 0 0 0  0 1 0\n 0 0 0 0  0 0 1\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0  0\n 0 0 0 0 0 -1 0\n7d1\t% invariant form\n0 0 1 0 0 0 0 \n7d1\t% invariant form\n1 0 0 0 0 0 0 \n7d1\t% invariant form\n0 1 0 0 0 0 0 \n7x0\t% invariant form\n 0\n 0 0\n 0 0  0\n 0 0  0 0\n 0 0  0 0 0\n 0 0  1 0 0 0\n 0 0 -1 0 0 0 0\n7d1\t% invariant form\n0 0 0 0 0 1 1 \n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 2\n 0 0 0 1 2\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n2^6  * 3^1   = 192 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        192,
+        7,
+        "1,1,2,2,2,4,12"
+      ],
+      "order": 192,
+      "fdim": 7,
+      "raw": "#g6 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_01d4v4fu.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 1  0 0  0 0  0 0\n 0 -1 0  0 0  0 0\n 0  0 0 -1 0  0 0\n 0  0 1  1 0  0 0\n 0  0 0  0 0  0 1\n 0  0 0  0 0 -1 0\n 0  0 0  0 1  0 0\n7\t% generator\n 1 0 0  0  0 0  0\n 0 1 0  0  0 0  0\n 0 0 0 -1  0 0  0\n 0 0 1  1  0 0  0\n 0 0 0  0  0 0 -1\n 0 0 0  0  0 1  0\n 0 0 0  0 -1 0  0\n7\t% generator\n 1 0 0  0 0  0 0\n 0 1 0  0 0  0 0\n 0 0 0 -1 0  0 0\n 0 0 1  1 0  0 0\n 0 0 0  0 1  1 0\n 0 0 0  0 0 -1 0\n 0 0 0  0 0 -1 1\n7\t% generator\n 1 0 0  0 0 0 0\n 0 1 0  0 0 0 0\n 0 0 0 -1 0 0 0\n 0 0 1  1 0 0 0\n 0 0 0  0 1 0 0\n 0 0 0  0 0 1 0\n 0 0 0  0 0 0 1\n7\t% generator\n 1 0 0  0 0 0 0\n 0 1 0  0 0 0 0\n 0 0 1  1 0 0 0\n 0 0 0 -1 0 0 0\n 0 0 0  0 1 0 0\n 0 0 0  0 0 1 0\n 0 0 0  0 0 0 1\n7d1\t% invariant form\n0 1 0 0 0 0 0 \n7d1\t% invariant form\n0 0 0 0 0 1 0 \n7d1\t% invariant form\n1 0 0 0 0 0 0 \n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0 1\n 0 0 0 0 0 0\n 0 0 0 0 1 0 1\n7x0\t% invariant form\n 0\n 0  0\n 0  0 0\n 0  0 0 0\n 0  1 0 0 0\n 0  1 0 0 0 0\n 0 -1 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0  1\n 0 0 0 0  1  0\n 0 0 0 0 -1 -1 1\n7x0\t% invariant form\n 0\n 0 0\n 0 0 2\n 0 0 1 2\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n2^6  * 3^1   = 192 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        192,
+        7,
+        "1,1,2,2,2,4,12"
+      ],
+      "order": 192,
+      "fdim": 7,
+      "raw": "#g7 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_7uijbp28.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 1  0  0 0  0  0  0\n 0 -1  0 0  0  0  0\n 0  0 -1 0  0  0  0\n 0  0  1 1  0  0  0\n 0  0  0 0  0  1 -1\n 0  0  0 0  0 -1  0\n 0  0  0 0 -1 -1  0\n7\t% generator\n 1 0  0 0 0  0 0\n 0 1  0 0 0  0 0\n 0 0 -1 0 0  0 0\n 0 0  1 1 0  0 0\n 0 0  0 0 0 -1 1\n 0 0  0 0 0  1 0\n 0 0  0 0 1  1 0\n7\t% generator\n 1 0  0 0  0  0  0\n 0 1  0 0  0  0  0\n 0 0 -1 0  0  0  0\n 0 0  1 1  0  0  0\n 0 0  0 0  1  0  0\n 0 0  0 0 -1  0 -1\n 0 0  0 0 -1 -1  0\n7\t% generator\n 1 0  0  0 0 0 0\n 0 1  0  0 0 0 0\n 0 0  0 -1 0 0 0\n 0 0 -1  0 0 0 0\n 0 0  0  0 1 0 0\n 0 0  0  0 0 1 0\n 0 0  0  0 0 0 1\n7\t% generator\n 1 0 0 0 0 0 0\n 0 1 0 0 0 0 0\n 0 0 0 1 0 0 0\n 0 0 1 0 0 0 0\n 0 0 0 0 1 0 0\n 0 0 0 0 0 1 0\n 0 0 0 0 0 0 1\n7\t% generator\n 1 0 0  0 0 0 0\n 0 1 0  0 0 0 0\n 0 0 0 -1 0 0 0\n 0 0 1  1 0 0 0\n 0 0 0  0 1 0 0\n 0 0 0  0 0 1 0\n 0 0 0  0 0 0 1\n7d1\t% invariant form\n0 1 0 0 0 0 0 \n7d1\t% invariant form\n1 0 0 0 0 0 0 \n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0  0\n 0 0 0 0  0  0\n 0 0 0 0 -1 -1 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0  0\n 0 0 0 0 -1  0\n 0 0 0 0  0 -1 0\n7x0\t% invariant form\n 0\n 0  0\n 0  0 0\n 0  0 0 0\n 0  1 0 0 0\n 0 -1 0 0 0 0\n 0  1 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0 1\n 0 0 0 0 1 1\n 0 0 0 0 0 0 1\n7x0\t% invariant form\n 0\n 0 0\n 0 0 2\n 0 0 1 2\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n2^6  * 3^1   = 192 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        192,
+        7,
+        "1,2,2,2,2,4,12"
+      ],
+      "order": 192,
+      "fdim": 7,
+      "raw": "#g6 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_cf9m4uyj.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 1 0  0  0 0 0  0\n 0 0 -1  0 0 0  0\n 0 1  1  0 0 0  0\n 0 0  0  0 0 0 -1\n 0 0  0  0 1 0  0\n 0 0  0  0 0 1  0\n 0 0  0 -1 0 0  0\n7\t% generator\n 1 0  0 0  0 0 0\n 0 0 -1 0  0 0 0\n 0 1  1 0  0 0 0\n 0 0  0 1  1 0 0\n 0 0  0 0 -1 0 0\n 0 0  0 0  0 1 0\n 0 0  0 0 -1 0 1\n7\t% generator\n 1 0  0 0 0  0 0\n 0 0 -1 0 0  0 0\n 0 1  1 0 0  0 0\n 0 0  0 1 0  1 0\n 0 0  0 0 1  0 0\n 0 0  0 0 0 -1 0\n 0 0  0 0 0 -1 1\n7\t% generator\n 1 0  0 0 0 0 0\n 0 0 -1 0 0 0 0\n 0 1  1 0 0 0 0\n 0 0  0 1 0 0 0\n 0 0  0 0 1 0 0\n 0 0  0 0 0 1 0\n 0 0  0 0 0 0 1\n7\t% generator\n 1 0  0 0 0 0 0\n 0 1  1 0 0 0 0\n 0 0 -1 0 0 0 0\n 0 0  0 1 0 0 0\n 0 0  0 0 1 0 0\n 0 0  0 0 0 1 0\n 0 0  0 0 0 0 1\n7d1\t% invariant form\n0 0 0 0 0 1 0 \n7d1\t% invariant form\n1 0 0 0 0 0 0 \n7d1\t% invariant form\n0 0 0 0 1 0 0 \n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 1\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 1 0 0 1\n7x0\t% invariant form\n  0\n  0 0\n  0 0 0\n  1 0 0 0\n  1 0 0 0 0\n  1 0 0 0 0 0\n -1 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0  1\n 0 0 0  1  0\n 0 0 0  1  1  0\n 0 0 0 -1 -1 -1 1\n7x0\t% invariant form\n 0\n 0 2\n 0 1 2\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n2^6  * 3^1   = 192 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        192,
+        7,
+        "1,2,2,2,2,4,12"
+      ],
+      "order": 192,
+      "fdim": 7,
+      "raw": "#g6 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_zw4if27c.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 1 0 0  0 0 0  0\n 0 0 1  0 0 0  0\n 0 1 0  0 0 0  0\n 0 0 0 -1 0 0  0\n 0 0 0  0 1 0  1\n 0 0 0  0 0 1  1\n 0 0 0  0 0 0 -1\n7\t% generator\n 1 0 0 0  0 0  0\n 0 0 1 0  0 0  0\n 0 1 0 0  0 0  0\n 0 0 0 1  0 0  0\n 0 0 0 0 -1 0 -1\n 0 0 0 0  0 1  0\n 0 0 0 0  0 0  1\n7\t% generator\n 1 0 0 0 0 0  0\n 0 0 1 0 0 0  0\n 0 1 0 0 0 0  0\n 0 0 0 1 0 0  1\n 0 0 0 0 1 0  1\n 0 0 0 0 0 1  1\n 0 0 0 0 0 0 -1\n7\t% generator\n 1 0 0 0 0 0 0\n 0 0 1 0 0 0 0\n 0 1 0 0 0 0 0\n 0 0 0 1 0 0 0\n 0 0 0 0 1 0 0\n 0 0 0 0 0 1 0\n 0 0 0 0 0 0 1\n7\t% generator\n 1 0  0 0 0 0 0\n 0 1  0 0 0 0 0\n 0 1 -1 0 0 0 0\n 0 0  0 1 0 0 0\n 0 0  0 0 1 0 0\n 0 0  0 0 0 1 0\n 0 0  0 0 0 0 1\n7d1\t% invariant form\n0 0 0 0 0 0 1 \n7d1\t% invariant form\n1 0 0 0 0 0 0 \n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0 2\n 0 0 0 0 0 1 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 2\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 1 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0 2\n 0 0 0 0 0 0\n 0 0 0 0 1 0 0\n7x0\t% invariant form\n  0\n  0 0\n  0 0 0\n  0 0 0 0\n  0 0 0 0 0\n -2 0 0 0 0 0\n -1 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0  2\n 0 -1 2\n 0  0 0 0\n 0  0 0 0 0\n 0  0 0 0 0 0\n 0  0 0 0 0 0 0\n2^6  * 3^1   = 192 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        96,
+        7,
+        "1,1,1,1,3,6,6"
+      ],
+      "order": 96,
+      "fdim": 7,
+      "raw": "#g6 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_esqwayhu.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 1  0 0 0  0 0  0\n 0 -1 0 0  0 0  0\n 0  0 1 0  0 0  0\n 0  0 0 1  0 0  0\n 0  0 0 0  0 0 -1\n 0  0 0 0  0 1  0\n 0  0 0 0 -1 0  0\n7\t% generator\n 1 0  0 0  0 0  0\n 0 1  0 0  0 0  0\n 0 0 -1 0  0 0  0\n 0 0  0 1  0 0  0\n 0 0  0 0  0 0 -1\n 0 0  0 0  0 1  0\n 0 0  0 0 -1 0  0\n7\t% generator\n 1 0 0  0 0  0 0\n 0 1 0  0 0  0 0\n 0 0 1  0 0  0 0\n 0 0 0 -1 0  0 0\n 0 0 0  0 0  0 1\n 0 0 0  0 0 -1 0\n 0 0 0  0 1  0 0\n7\t% generator\n 1 0 0 0  0 0  0\n 0 1 0 0  0 0  0\n 0 0 1 0  0 0  0\n 0 0 0 1  0 0  0\n 0 0 0 0  0 0 -1\n 0 0 0 0  0 1  0\n 0 0 0 0 -1 0  0\n7\t% generator\n 1 0 0 0 0  0  0\n 0 1 0 0 0  0  0\n 0 0 1 0 0  0  0\n 0 0 0 1 0  0  0\n 0 0 0 0 0  0 -1\n 0 0 0 0 1  0  0\n 0 0 0 0 0 -1  0\n7d1\t% invariant form\n1 0 0 0 0 0 0 \n7d1\t% invariant form\n0 0 0 1 0 0 0 \n7d1\t% invariant form\n0 1 0 0 0 0 0 \n7d1\t% invariant form\n0 0 1 0 0 0 0 \n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0  0\n 0 0 0  1 0\n 0 0 0  1 0 0\n 0 0 0 -1 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0  0\n 0 0 0 0 -1 0\n 0 0 0 0  1 1 0\n7d1\t% invariant form\n0 0 0 0 1 1 1 \n2^5  * 3^1   = 96 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        192,
+        7,
+        "1,2,2,2,2,2,12"
+      ],
+      "order": 192,
+      "fdim": 7,
+      "raw": "#g7 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_n5dj31bx.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 1  0 0  0 0  0 0\n 0 -1 0  0 0  0 0\n 0  1 1  0 0  0 0\n 0  0 0  0 0 -1 0\n 0  0 0  0 0  0 1\n 0  0 0 -1 0  0 0\n 0  0 0  0 1  0 0\n7\t% generator\n 1  0 0 0 0 0 0\n 0 -1 0 0 0 0 0\n 0  1 1 0 0 0 0\n 0  0 0 1 0 0 0\n 0  0 0 0 0 0 1\n 0  0 0 0 0 1 0\n 0  0 0 0 1 0 0\n7\t% generator\n 1  0 0 0  0 0  0\n 0 -1 0 0  0 0  0\n 0  1 1 0  0 0  0\n 0  0 0 1  0 0  0\n 0  0 0 0 -1 0  0\n 0  0 0 0  0 1  0\n 0  0 0 0  0 0 -1\n7\t% generator\n 1  0  0 0 0 0 0\n 0  0 -1 0 0 0 0\n 0 -1  0 0 0 0 0\n 0  0  0 1 0 0 0\n 0  0  0 0 1 0 0\n 0  0  0 0 0 1 0\n 0  0  0 0 0 0 1\n7\t% generator\n 1 0 0 0 0 0 0\n 0 0 1 0 0 0 0\n 0 1 0 0 0 0 0\n 0 0 0 1 0 0 0\n 0 0 0 0 1 0 0\n 0 0 0 0 0 1 0\n 0 0 0 0 0 0 1\n7\t% generator\n 1 0  0 0 0 0 0\n 0 0 -1 0 0 0 0\n 0 1  1 0 0 0 0\n 0 0  0 1 0 0 0\n 0 0  0 0 1 0 0\n 0 0  0 0 0 1 0\n 0 0  0 0 0 0 1\n7d1\t% invariant form\n1 0 0 0 0 0 0 \n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0  0\n 0 0 0 0  0 0\n 0 0 0 0 -1 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 1 0 0\n 0 0 0 0 0 0 0\n7x0\t% invariant form\n  0\n  0 0\n  0 0 0\n  1 0 0 0\n  0 0 0 0 0\n -1 0 0 0 0 0\n  0 0 0 0 0 0 0\n7d1\t% invariant form\n0 0 0 0 1 0 1 \n7d1\t% invariant form\n0 0 0 1 0 1 0 \n7x0\t% invariant form\n 0\n 0 2\n 0 1 2\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n2^6  * 3^1   = 192 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        192,
+        7,
+        "1,2,2,2,4,4,12"
+      ],
+      "order": 192,
+      "fdim": 7,
+      "raw": "#g6 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_wg4u7qkm.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 1 0  0  0  0 0 0\n 0 0 -1  0  0 0 0\n 0 1  1  0  0 0 0\n 0 0  0  0 -1 0 0\n 0 0  0 -1  0 0 0\n 0 0  0  0  0 0 1\n 0 0  0  0  0 1 0\n7\t% generator\n 1 0  0 0 0 0 0\n 0 0 -1 0 0 0 0\n 0 1  1 0 0 0 0\n 0 0  0 1 0 0 0\n 0 0  0 0 1 0 0\n 0 0  0 0 0 0 1\n 0 0  0 0 0 1 0\n7\t% generator\n 1 0  0 0 0  0  0\n 0 0 -1 0 0  0  0\n 0 1  1 0 0  0  0\n 0 0  0 1 0  1  1\n 0 0  0 0 1 -1 -1\n 0 0  0 0 0 -1  0\n 0 0  0 0 0  0 -1\n7\t% generator\n 1 0  0 0 0 0 0\n 0 0 -1 0 0 0 0\n 0 1  1 0 0 0 0\n 0 0  0 1 0 0 0\n 0 0  0 0 1 0 0\n 0 0  0 0 0 1 0\n 0 0  0 0 0 0 1\n7\t% generator\n 1 0  0 0 0 0 0\n 0 1  1 0 0 0 0\n 0 0 -1 0 0 0 0\n 0 0  0 1 0 0 0\n 0 0  0 0 1 0 0\n 0 0  0 0 0 1 0\n 0 0  0 0 0 0 1\n7d1\t% invariant form\n1 0 0 0 0 0 0 \n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0  0\n 0 0 0 0 0 -1 0\n7d1\t% invariant form\n0 0 0 0 0 1 1 \n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 1\n 0 0 0 1 1\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n7x0\t% invariant form\n  0\n  0 0\n  0 0 0\n  1 0 0 0\n -1 0 0 0 0\n  1 0 0 0 0 0\n  1 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0  1\n 0 0 0 -1  1\n 0 0 0  1 -1 0\n 0 0 0  1 -1 0 0\n7x0\t% invariant form\n 0\n 0 2\n 0 1 2\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n2^6  * 3^1   = 192 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        192,
+        7,
+        "1,2,2,2,4,4,12"
+      ],
+      "order": 192,
+      "fdim": 7,
+      "raw": "#g6 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_mwmln4qk.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 1 0  0 0 0  0  0\n 0 0 -1 0 0  0  0\n 0 1  1 0 0  0  0\n 0 0  0 0 1  0  0\n 0 0  0 1 0  0  0\n 0 0  0 0 0  0 -1\n 0 0  0 0 0 -1  0\n7\t% generator\n 1 0  0  0  0  0  0\n 0 0 -1  0  0  0  0\n 0 1  1  0  0  0  0\n 0 0  0 -1  0  0  0\n 0 0  0  0 -1  0  0\n 0 0  0  0  0  0 -1\n 0 0  0  0  0 -1  0\n7\t% generator\n 1 0  0 0 0  0  0\n 0 0 -1 0 0  0  0\n 0 1  1 0 0  0  0\n 0 0  0 1 0  1  1\n 0 0  0 0 1 -1 -1\n 0 0  0 0 0  0 -1\n 0 0  0 0 0 -1  0\n7\t% generator\n 1 0  0 0 0 0 0\n 0 0 -1 0 0 0 0\n 0 1  1 0 0 0 0\n 0 0  0 1 0 0 0\n 0 0  0 0 1 0 0\n 0 0  0 0 0 1 0\n 0 0  0 0 0 0 1\n7\t% generator\n 1 0  0 0 0 0 0\n 0 1  1 0 0 0 0\n 0 0 -1 0 0 0 0\n 0 0  0 1 0 0 0\n 0 0  0 0 1 0 0\n 0 0  0 0 0 1 0\n 0 0  0 0 0 0 1\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0  0\n 0 0 0 0 0 -1 0\n7d1\t% invariant form\n1 0 0 0 0 0 0 \n7x0\t% invariant form\n  0\n  0 0\n  0 0 0\n  0 0 0 0\n  0 0 0 0 0\n -1 0 0 0 0 0\n  1 0 0 0 0 0 0\n7d1\t% invariant form\n0 0 0 0 0 1 1 \n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 1\n 0 0 0 1 1\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0  1\n 0 0 0 -1  1\n 0 0 0  1 -1 0\n 0 0 0  1 -1 0 0\n7x0\t% invariant form\n 0\n 0 2\n 0 1 2\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n2^6  * 3^1   = 192 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        96,
+        7,
+        "1,1,1,2,6,6,6"
+      ],
+      "order": 96,
+      "fdim": 7,
+      "raw": "#g6 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_0ltjhz8l.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 1  0 0 0 0  0 0\n 0 -1 0 0 0  0 0\n 0  0 1 0 0  0 0\n 0  0 0 1 0  0 0\n 0  0 0 0 0  0 1\n 0  0 0 0 0 -1 0\n 0  0 0 0 1  0 0\n7\t% generator\n 1 0 0 0  0 0  0\n 0 1 0 0  0 0  0\n 0 0 1 0  0 0  0\n 0 0 0 1  0 0  0\n 0 0 0 0  0 0 -1\n 0 0 0 0  0 1  0\n 0 0 0 0 -1 0  0\n7\t% generator\n 1 0 0 0 0  0  0\n 0 1 0 0 0  0  0\n 0 0 1 0 0  0  0\n 0 0 0 1 0  0  0\n 0 0 0 0 0  0 -1\n 0 0 0 0 1  0  0\n 0 0 0 0 0 -1  0\n7\t% generator\n 1 0  0  0 0 0 0\n 0 1  0  0 0 0 0\n 0 0  0 -1 0 0 0\n 0 0 -1  0 0 0 0\n 0 0  0  0 1 0 0\n 0 0  0  0 0 1 0\n 0 0  0  0 0 0 1\n7\t% generator\n 1 0 0 0 0 0 0\n 0 1 0 0 0 0 0\n 0 0 0 1 0 0 0\n 0 0 1 0 0 0 0\n 0 0 0 0 1 0 0\n 0 0 0 0 0 1 0\n 0 0 0 0 0 0 1\n7d1\t% invariant form\n0 1 0 0 0 0 0 \n7x0\t% invariant form\n 0\n 0 0\n 0 0  0\n 0 0 -1 0\n 0 0  0 0 0\n 0 0  0 0 0 0\n 0 0  0 0 0 0 0\n7d1\t% invariant form\n1 0 0 0 0 0 0 \n7d1\t% invariant form\n0 0 1 1 0 0 0 \n7x0\t% invariant form\n 0\n 0  0\n 0  0 0\n 0  0 0 0\n 0  1 0 0 0\n 0  1 0 0 0 0\n 0 -1 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0  0\n 0 0 0 0 -1 0\n 0 0 0 0  1 1 0\n7d1\t% invariant form\n0 0 0 0 1 1 1 \n2^5  * 3^1   = 96 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        96,
+        7,
+        "1,1,2,2,6,6,12"
+      ],
+      "order": 96,
+      "fdim": 7,
+      "raw": "#g6 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc__z4hap1b.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 1 0  0 0  0 0  0\n 0 0  0 1  0 0  0\n 0 0 -1 0  0 0  0\n 0 1  0 0  0 0  0\n 0 0  0 0  0 0 -1\n 0 0  0 0  0 1  0\n 0 0  0 0 -1 0  0\n7\t% generator\n 1 0  0 0 0  0  0\n 0 0  0 1 0  0  0\n 0 0 -1 0 0  0  0\n 0 1  0 0 0  0  0\n 0 0  0 0 0  0 -1\n 0 0  0 0 1  0  0\n 0 0  0 0 0 -1  0\n7\t% generator\n 1 0  0 0 0 0 0\n 0 0  0 1 0 0 0\n 0 0 -1 0 0 0 0\n 0 1  0 0 0 0 0\n 0 0  0 0 1 0 0\n 0 0  0 0 0 1 0\n 0 0  0 0 0 0 1\n7\t% generator\n 1  0  0  0 0 0 0\n 0 -1  0  0 0 0 0\n 0  0 -1  0 0 0 0\n 0  0  0 -1 0 0 0\n 0  0  0  0 1 0 0\n 0  0  0  0 0 1 0\n 0  0  0  0 0 0 1\n7\t% generator\n 1 0  0 0 0 0 0\n 0 1  1 0 0 0 0\n 0 0 -1 0 0 0 0\n 0 0 -1 1 0 0 0\n 0 0  0 0 1 0 0\n 0 0  0 0 0 1 0\n 0 0  0 0 0 0 1\n7d1\t% invariant form\n0 0 1 0 0 0 0 \n7d1\t% invariant form\n1 0 0 0 0 0 0 \n7x0\t% invariant form\n 0\n 0 1\n 0 0 0\n 0 1 0 1\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n7x0\t% invariant form\n  0\n  0 0\n  0 0 0\n  0 0 0 0\n  1 0 0 0 0\n  1 0 0 0 0 0\n -1 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0  0\n 0 0 0 0 -1 0\n 0 0 0 0  1 1 0\n7d1\t% invariant form\n0 0 0 0 1 1 1 \n7x0\t% invariant form\n 0\n 0  1\n 0  1  0\n 0 -1 -1 1\n 0  0  0 0 0\n 0  0  0 0 0 0\n 0  0  0 0 0 0 0\n2^5  * 3^1   = 96 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        96,
+        7,
+        "1,1,2,2,6,6,12"
+      ],
+      "order": 96,
+      "fdim": 7,
+      "raw": "#g6 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_vht38fgw.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 1  0 0  0 0  0 0\n 0  0 0 -1 0  0 0\n 0  0 1  0 0  0 0\n 0 -1 0  0 0  0 0\n 0  0 0  0 0  1 1\n 0  0 0  0 0  1 0\n 0  0 0  0 1 -1 0\n7\t% generator\n 1 0  0  0 0  0 0\n 0 0  0 -1 0  0 0\n 0 1  0  0 0  0 0\n 0 0 -1  0 0  0 0\n 0 0  0  0 0  1 1\n 0 0  0  0 0  1 0\n 0 0  0  0 1 -1 0\n7\t% generator\n 1 0 0 0 0  0 0\n 0 1 0 0 0  0 0\n 0 0 1 0 0  0 0\n 0 0 0 1 0  0 0\n 0 0 0 0 0  1 1\n 0 0 0 0 0  1 0\n 0 0 0 0 1 -1 0\n7\t% generator\n 1 0 0 0  0 0 0\n 0 1 0 0  0 0 0\n 0 0 1 0  0 0 0\n 0 0 0 1  0 0 0\n 0 0 0 0  1 0 0\n 0 0 0 0  1 0 1\n 0 0 0 0 -1 1 0\n7\t% generator\n 1 0 0 0  0  0  0\n 0 1 0 0  0  0  0\n 0 0 1 0  0  0  0\n 0 0 0 1  0  0  0\n 0 0 0 0 -1  0  0\n 0 0 0 0  0 -1  0\n 0 0 0 0  0  0 -1\n7d1\t% invariant form\n1 0 0 0 0 0 0 \n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0  0\n 0 0 0 0 -1  0\n 0 0 0 0  0 -1 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0  0\n 0 0 0 0 -1 0\n 0 0 0 0 -1 0 0\n7x0\t% invariant form\n  0\n  1 0\n  1 0 0\n -1 0 0 0\n  0 0 0 0 0\n  0 0 0 0 0 0\n  0 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0  0\n 0 -1 0\n 0  1 1 0\n 0  0 0 0 0\n 0  0 0 0 0 0\n 0  0 0 0 0 0 0\n7d1\t% invariant form\n0 1 1 1 0 0 0 \n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0 1\n 0 0 0 0 0 1\n 0 0 0 0 1 0 1\n2^5  * 3^1   = 96 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        192,
+        7,
+        "1,2,2,2,2,2,24"
+      ],
+      "order": 192,
+      "fdim": 7,
+      "raw": "#g6 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_eu8fxwdu.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 1 0  0 0 0 0 0\n 0 0 -1 0 0 0 0\n 0 1  1 0 0 0 0\n 0 0  0 0 0 0 1\n 0 0  0 0 0 1 0\n 0 0  0 0 1 0 0\n 0 0  0 1 0 0 0\n7\t% generator\n 1 0  0  0 0 0  0\n 0 0 -1  0 0 0  0\n 0 1  1  0 0 0  0\n 0 0  0 -1 0 0  0\n 0 0  0  0 0 1  0\n 0 0  0  0 1 0  0\n 0 0  0  0 0 0 -1\n7\t% generator\n 1 0  0 0  0  0 0\n 0 0 -1 0  0  0 0\n 0 1  1 0  0  0 0\n 0 0  0 1  0  0 0\n 0 0  0 0  0 -1 0\n 0 0  0 0 -1  0 0\n 0 0  0 0  0  0 1\n7\t% generator\n 1 0  0 0 0 0 0\n 0 0 -1 0 0 0 0\n 0 1  1 0 0 0 0\n 0 0  0 1 0 0 0\n 0 0  0 0 1 0 0\n 0 0  0 0 0 1 0\n 0 0  0 0 0 0 1\n7\t% generator\n 1 0  0 0 0 0 0\n 0 1  1 0 0 0 0\n 0 0 -1 0 0 0 0\n 0 0  0 1 0 0 0\n 0 0  0 0 1 0 0\n 0 0  0 0 0 1 0\n 0 0  0 0 0 0 1\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0  0\n 0 0 0 0 -1 0\n 0 0 0 0  0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 1 0 0 0\n7d1\t% invariant form\n1 0 0 0 0 0 0 \n7d1\t% invariant form\n0 0 0 0 1 1 0 \n7d1\t% invariant form\n0 0 0 1 0 0 1 \n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0  0\n 0 0 0  1  0\n 0 0 0 -1  0 0\n 0 0 0  0 -1 1 0\n7x0\t% invariant form\n 0\n 0 2\n 0 1 2\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n2^6  * 3^1   = 192 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        192,
+        7,
+        "1,1,1,1,1,2,12"
+      ],
+      "order": 192,
+      "fdim": 7,
+      "raw": "#g6 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_2iz094j8.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 0 -1 0 0  0 0 0\n 1  1 0 0  0 0 0\n 0  0 0 0  0 0 1\n 0  0 0 0  0 1 0\n 0  0 0 0 -1 0 0\n 0  0 0 1  0 0 0\n 0  0 1 0  0 0 0\n7\t% generator\n 0 -1 0  0 0  0 0\n 1  1 0  0 0  0 0\n 0  0 1  0 0  0 0\n 0  0 0  0 0 -1 0\n 0  0 0  0 1  0 0\n 0  0 0 -1 0  0 0\n 0  0 0  0 0  0 1\n7\t% generator\n 0 -1 0 0  0 0 0\n 1  1 0 0  0 0 0\n 0  0 1 0  1 0 0\n 0  0 0 1  0 0 0\n 0  0 0 0 -1 0 0\n 0  0 0 0  0 1 0\n 0  0 0 0 -1 0 1\n7\t% generator\n 0 -1 0 0 0 0 0\n 1  1 0 0 0 0 0\n 0  0 1 0 0 0 0\n 0  0 0 1 0 0 0\n 0  0 0 0 1 0 0\n 0  0 0 0 0 1 0\n 0  0 0 0 0 0 1\n7\t% generator\n 1  1 0 0 0 0 0\n 0 -1 0 0 0 0 0\n 0  0 1 0 0 0 0\n 0  0 0 1 0 0 0\n 0  0 0 0 1 0 0\n 0  0 0 0 0 1 0\n 0  0 0 0 0 0 1\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0  0\n 0 0 0  0 0\n 0 0 0 -1 0 0\n 0 0 0  0 0 0 0\n7d1\t% invariant form\n0 0 0 0 1 0 0 \n7d1\t% invariant form\n0 0 0 1 0 1 0 \n7x0\t% invariant form\n 0\n 0 0\n 0 0 1\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 1 0 0 0 1\n7x0\t% invariant form\n 0\n 0 0\n 0 0  1\n 0 0  0 0\n 0 0  1 0  0\n 0 0  0 0  0 0\n 0 0 -1 0 -1 0 1\n7x0\t% invariant form\n 0\n 0 0\n 0 0  0\n 0 0  1  0\n 0 0  0  1  0\n 0 0 -1  0 -1 0\n 0 0  0 -1  0 1 0\n7x0\t% invariant form\n 2\n 1 2\n 0 0 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n2^6  * 3^1   = 192 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        192,
+        7,
+        "1,1,1,1,1,2,12"
+      ],
+      "order": 192,
+      "fdim": 7,
+      "raw": "#g7 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_3nezrp49.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n -1 0 0 0  0  0  0\n  1 1 0 0  0  0  0\n  0 0 0 1  0  0  0\n  0 0 1 0  0  0  0\n  0 0 0 0  0 -1 -1\n  0 0 0 0  0 -1  0\n  0 0 0 0 -1  1  0\n7\t% generator\n -1 0 0 0 0  0 0\n  1 1 0 0 0  0 0\n  0 0 1 0 0  0 0\n  0 0 0 1 0  0 0\n  0 0 0 0 0  1 1\n  0 0 0 0 0  1 0\n  0 0 0 0 1 -1 0\n7\t% generator\n -1 0 0 0  0  0  0\n  1 1 0 0  0  0  0\n  0 0 1 0  0  0  0\n  0 0 0 1  0  0  0\n  0 0 0 0 -1  0  0\n  0 0 0 0 -1  0 -1\n  0 0 0 0  1 -1  0\n7\t% generator\n  0 -1 0 0 0 0 0\n -1  0 0 0 0 0 0\n  0  0 1 0 0 0 0\n  0  0 0 1 0 0 0\n  0  0 0 0 1 0 0\n  0  0 0 0 0 1 0\n  0  0 0 0 0 0 1\n7\t% generator\n 0 1 0 0 0 0 0\n 1 0 0 0 0 0 0\n 0 0 1 0 0 0 0\n 0 0 0 1 0 0 0\n 0 0 0 0 1 0 0\n 0 0 0 0 0 1 0\n 0 0 0 0 0 0 1\n7\t% generator\n 0 -1 0 0 0 0 0\n 1  1 0 0 0 0 0\n 0  0 1 0 0 0 0\n 0  0 0 1 0 0 0\n 0  0 0 0 1 0 0\n 0  0 0 0 0 1 0\n 0  0 0 0 0 0 1\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 1 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0  0\n 0 0 0 0 -1  0\n 0 0 0 0  0 -1 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0  0\n 0 0 0 0 -1 0\n 0 0 0 0 -1 0 0\n7d1\t% invariant form\n0 0 1 1 0 0 0 \n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0 1\n 0 0 0 0 0 1\n 0 0 0 0 1 0 1\n7x0\t% invariant form\n 0\n 0 0\n 0 0  0\n 0 0  0  0\n 0 0  1 -1 0\n 0 0 -1  1 0 0\n 0 0  1 -1 0 0 0\n7x0\t% invariant form\n 2\n 1 2\n 0 0 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n2^6  * 3^1   = 192 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        96,
+        7,
+        "1,1,1,2,6,6,12"
+      ],
+      "order": 96,
+      "fdim": 7,
+      "raw": "#g5 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_nf6g5r41.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 1  0 0  0  0 0 0\n 0 -1 0  0  0 0 0\n 0  0 1  0  0 0 0\n 0  0 0  0 -1 0 0\n 0  0 0  0 -1 1 0\n 0  0 0  0  0 0 1\n 0  0 0 -1  1 0 0\n7\t% generator\n 1 0  0 0  0  0  0\n 0 1  0 0  0  0  0\n 0 0 -1 0  0  0  0\n 0 0  0 0  1  0  0\n 0 0  0 0  1 -1  0\n 0 0  0 0  0  0 -1\n 0 0  0 1 -1  0  0\n7\t% generator\n 1 0 0  0  0 0 0\n 0 1 0  0  0 0 0\n 0 0 1  0  0 0 0\n 0 0 0  0 -1 0 0\n 0 0 0  0 -1 1 0\n 0 0 0  0  0 0 1\n 0 0 0 -1  1 0 0\n7\t% generator\n 1 0 0 0 0  0 0\n 0 1 0 0 0  0 0\n 0 0 1 0 0  0 0\n 0 0 0 1 0 -1 1\n 0 0 0 0 1 -1 1\n 0 0 0 0 0  0 1\n 0 0 0 0 0  1 0\n7d1\t% invariant form\n0 0 1 0 0 0 0 \n7d1\t% invariant form\n1 0 0 0 0 0 0 \n7d1\t% invariant form\n0 1 0 0 0 0 0 \n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0  0\n 0 0 0 -1  0\n 0 0 0  1  0 0\n 0 0 0  0 -1 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0  0\n 0 0  1 0\n 0 0 -1 0 0\n 0 0 -1 0 0 0\n 0 0 -1 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0  0\n 0 0 0 -1 0\n 0 0 0  0 1 0\n 0 0 0 -1 0 1 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0  1\n 0 0 0 -1 1\n 0 0 0  0 0 1\n 0 0 0  0 0 0 1\n2^5  * 3^1   = 96 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        192,
+        7,
+        "1,1,1,1,2,2,12"
+      ],
+      "order": 192,
+      "fdim": 7,
+      "raw": "#g7 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_sja88mfb.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n -1 0 0 0 0 0  0\n  1 1 0 0 0 0  0\n  0 0 0 0 0 1  0\n  0 0 0 0 1 0  0\n  0 0 0 1 0 0  0\n  0 0 1 0 0 0  0\n  0 0 0 0 0 0 -1\n7\t% generator\n -1 0 0  0  0 0 0\n  1 1 0  0  0 0 0\n  0 0 1  0  0 0 0\n  0 0 0  0 -1 0 0\n  0 0 0 -1  0 0 0\n  0 0 0  0  0 1 0\n  0 0 0  0  0 0 1\n7\t% generator\n -1 0 0 0 0 0  0\n  1 1 0 0 0 0  0\n  0 0 1 0 0 0  1\n  0 0 0 1 0 0  1\n  0 0 0 0 1 0 -1\n  0 0 0 0 0 1 -1\n  0 0 0 0 0 0 -1\n7\t% generator\n  0 -1 0 0 0 0 0\n -1  0 0 0 0 0 0\n  0  0 1 0 0 0 0\n  0  0 0 1 0 0 0\n  0  0 0 0 1 0 0\n  0  0 0 0 0 1 0\n  0  0 0 0 0 0 1\n7\t% generator\n 0 1 0 0 0 0 0\n 1 0 0 0 0 0 0\n 0 0 1 0 0 0 0\n 0 0 0 1 0 0 0\n 0 0 0 0 1 0 0\n 0 0 0 0 0 1 0\n 0 0 0 0 0 0 1\n7\t% generator\n 0 -1 0 0 0 0 0\n 1  1 0 0 0 0 0\n 0  0 1 0 0 0 0\n 0  0 0 1 0 0 0\n 0  0 0 0 1 0 0\n 0  0 0 0 0 1 0\n 0  0 0 0 0 0 1\n7d1\t% invariant form\n0 0 0 0 0 0 1 \n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 1\n 0 0 0 1 1\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 1\n 0 0 0 0\n 0 0 0 0 0\n 0 0 1 0 0 1\n 0 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0  1\n 0 0 0 -1  1\n 0 0 0  0  0 0\n 0 0 0  1 -1 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0  1\n 0 0  0 0\n 0 0  0 0 0\n 0 0 -1 0 0  1\n 0 0  1 0 0 -1 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0  0\n 0 0  1  0\n 0 0 -1  0  0\n 0 0  0 -1  1  0\n 0 0  1  1 -1 -1 0\n7x0\t% invariant form\n 2\n 1 2\n 0 0 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n2^6  * 3^1   = 192 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        192,
+        7,
+        "1,1,1,1,2,2,12"
+      ],
+      "order": 192,
+      "fdim": 7,
+      "raw": "#g6 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_ho3tknud.grp\n7\t% generator\n 0 -1 0 0  0 0 0\n 1  1 0 0  0 0 0\n 0  0 0 0 -1 1 0\n 0  0 0 0  0 0 1\n 0  0 0 0  1 0 0\n 0  0 1 0  1 0 0\n 0  0 0 1  0 0 0\n7\t% generator\n 1  1 0 0  0 0 0\n 0 -1 0 0  0 0 0\n 0  0 0 0 -1 1 0\n 0  0 0 0  0 0 1\n 0  0 0 0  1 0 0\n 0  0 1 0  1 0 0\n 0  0 0 1  0 0 0\n7\t% generator\n 1 0 0 0  0 0 0\n 0 1 0 0  0 0 0\n 0 0 0 0 -1 1 0\n 0 0 0 0  0 0 1\n 0 0 0 0  1 0 0\n 0 0 1 0  1 0 0\n 0 0 0 1  0 0 0\n7\t% generator\n 1 0  0  0  0  0  0\n 0 1  0  0  0  0  0\n 0 0 -1  0  0  0  0\n 0 0  0 -1  0  0  0\n 0 0  0  0 -1  0  0\n 0 0  0  0  0 -1  0\n 0 0  0  0  0  0 -1\n7\t% generator\n 1 0  0  0 0 0  0\n 0 1  0  0 0 0  0\n 0 0 -1  0 0 0  0\n 0 0  0 -1 0 0  0\n 0 0  1  0 0 1  0\n 0 0  1  0 1 0  0\n 0 0  0  0 0 0 -1\n7\t% generator\n 1 0 0  0 0 0  0\n 0 1 0  0 0 0  0\n 0 0 1  1 0 0  1\n 0 0 0  0 0 0 -1\n 0 0 0 -1 1 0 -1\n 0 0 0  0 0 1  0\n 0 0 0 -1 0 0  0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 1 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0  0\n 0 0  0 0\n 0 0  0 0  0\n 0 0 -1 0 -1 0\n 0 0  0 0  0 0 0\n7d1\t% invariant form\n0 0 0 1 0 0 1 \n7x0\t% invariant form\n 0\n 0 0\n 0 0 1\n 0 0 0 0\n 0 0 1 0 1\n 0 0 0 0 0 1\n 0 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0  0\n 0 0  0  0\n 0 0  1  1 0\n 0 0 -1 -1 0 0\n 0 0 -1  0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0  0\n 0 0  1 0\n 0 0 -1 0  0\n 0 0  0 0 -1 0\n 0 0  0 0 -1 1 0\n7x0\t% invariant form\n 2\n 1 2\n 0 0 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n2^6  * 3^1   = 192 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        96,
+        7,
+        "1,1,2,2,6,12,12"
+      ],
+      "order": 96,
+      "fdim": 7,
+      "raw": "#g5 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_v_p_v15v.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 1  0 0 0  0  0  0\n 0 -1 0 0  0  0  0\n 0  0 0 1  0 -1  0\n 0  0 1 0  0  0 -1\n 0  0 0 0 -1  0  0\n 0  0 0 0  0  0 -1\n 0  0 0 0  0 -1  0\n7\t% generator\n 1 0 0 0 0 0 0\n 0 1 0 0 0 0 0\n 0 0 0 1 0 0 0\n 0 0 1 0 0 0 0\n 0 0 0 0 0 0 1\n 0 0 0 0 0 1 0\n 0 0 0 0 1 0 0\n7\t% generator\n 1 0  0  0 0 0 0\n 0 1  0  0 0 0 0\n 0 0 -1  0 0 0 1\n 0 0  0 -1 0 1 0\n 0 0  0  0 0 1 0\n 0 0  0  0 0 0 1\n 0 0  0  0 1 0 0\n7\t% generator\n 1 0 0 0 0  0 0\n 0 1 0 0 0  0 0\n 0 0 1 0 0  0 0\n 0 0 0 1 0 -1 1\n 0 0 0 0 1  0 0\n 0 0 0 0 0  0 1\n 0 0 0 0 0  1 0\n7d1\t% invariant form\n0 1 0 0 0 0 0 \n7d1\t% invariant form\n1 0 0 0 0 0 0 \n7x0\t% invariant form\n 0\n 0  0\n 0  0 0\n 0  0 0 0\n 0 -1 0 0 0\n 0 -1 0 0 0 0\n 0 -1 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0  0\n 0 0 0 0 -1  0\n 0 0 0 0 -1 -1 0\n7d1\t% invariant form\n0 0 0 0 1 1 1 \n7x0\t% invariant form\n 0\n 0 0\n 0 0  1\n 0 0  1  1\n 0 0  0  0 0\n 0 0 -1 -1 0 1\n 0 0  0  0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0  1\n 0 0 -1  1\n 0 0  1 -1  0\n 0 0  0  0  0 -1\n 0 0 -1  1 -1  0 0\n2^5  * 3^1   = 96 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        96,
+        7,
+        "1,1,2,2,6,12,12"
+      ],
+      "order": 96,
+      "fdim": 7,
+      "raw": "#g6 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_hl_74e6j.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 1  0 0  0 0 0 0\n 0 -1 0  0 0 0 0\n 0  0 1  1 0 0 0\n 0  0 0 -1 0 0 0\n 0  0 0 -1 1 0 0\n 0  0 0  1 0 0 1\n 0  0 0  1 0 1 0\n7\t% generator\n 1 0  0  0 0  0  0\n 0 1  0  0 0  0  0\n 0 0 -1 -1 0  0  0\n 0 0  0  1 0  0  0\n 0 0  0  1 1  1  1\n 0 0  0 -1 0  0 -1\n 0 0  0 -1 0 -1  0\n7\t% generator\n 1 0 0 0  0  0  0\n 0 1 0 0  0  0  0\n 0 0 1 0  0  0  0\n 0 0 0 1  0  0  0\n 0 0 0 0 -1 -1 -1\n 0 0 0 0  0  1  0\n 0 0 0 0  0  0  1\n7\t% generator\n 1 0 0  0 0  0  0\n 0 1 0  0 0  0  0\n 0 0 1 -1 0 -1 -1\n 0 0 0  1 0  0  0\n 0 0 0  1 1  1  1\n 0 0 0 -1 0  0 -1\n 0 0 0 -1 0 -1  0\n7\t% generator\n 1 0 0  0 0  0 0\n 0 1 0  0 0  0 0\n 0 0 1  0 0  0 0\n 0 0 0 -1 0 -1 0\n 0 0 0  0 1  0 0\n 0 0 0  0 0  1 0\n 0 0 0  0 0  0 1\n7d1\t% invariant form\n0 1 0 0 0 0 0 \n7d1\t% invariant form\n1 0 0 0 0 0 0 \n7x0\t% invariant form\n 0\n 0  0\n 0  0 0\n 0  0 0 0\n 0  0 0 0 0\n 0  1 0 0 0 0\n 0 -1 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0  1\n 0 0 0 0 0 -1 1\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 -2\n 0 0 0  0 0\n 0 0 0 -1 0  0\n 0 0 0  0 0 -1 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0 -2\n 0 0 0 0 -1  0\n 0 0 0 0 -1 -1 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0  2\n 0 0  0 0\n 0 0  0 0 0\n 0 0 -1 0 0 0\n 0 0 -1 0 0 1 0\n2^5  * 3^1   = 96 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        96,
+        7,
+        "1,2,2,2,6,12,12"
+      ],
+      "order": 96,
+      "fdim": 7,
+      "raw": "#g6 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_4k7t0rte.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 1  0  0  0  0 0  0\n 0 -1  0  0  0 0  0\n 0 -1  0 -1  0 0  0\n 0  1 -1  0  0 0  0\n 0  0  0  0  0 0 -1\n 0  0  0  0  0 1  0\n 0  0  0  0 -1 0  0\n7\t% generator\n 1  0 0 0 0  0 0\n 0  1 0 0 0  0 0\n 0  1 0 1 0 -1 0\n 0 -1 1 0 0  1 0\n 0  0 0 0 1  0 0\n 0  0 0 0 0  1 0\n 0  0 0 0 0  0 1\n7\t% generator\n 1 0  0  0  0 0  0\n 0 1  0  0  0 0  0\n 0 0  0 -1  0 0  0\n 0 0 -1  0  0 0  0\n 0 0  0  0  0 0 -1\n 0 0  0  0  0 1  0\n 0 0  0  0 -1 0  0\n7\t% generator\n 1 0 0 0  0 0  0\n 0 1 0 0  0 0  0\n 0 0 1 0  1 0  1\n 0 0 0 1  1 0  1\n 0 0 0 0  0 0 -1\n 0 0 0 0  0 1  0\n 0 0 0 0 -1 0  0\n7\t% generator\n 1 0 0 0  0  0  0\n 0 1 0 0  0  0  0\n 0 0 1 0  1  0  1\n 0 0 0 1  0 -1  1\n 0 0 0 0  0  0 -1\n 0 0 0 0 -1  0  0\n 0 0 0 0  0  1  0\n7d1\t% invariant form\n1 0 0 0 0 0 0 \n7d1\t% invariant form\n0 1 0 0 0 0 0 \n7x0\t% invariant form\n  0\n  0 0\n  0 0 0\n  0 0 0 0\n  1 0 0 0 0\n -1 0 0 0 0 0\n -1 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 1  0\n 0 0 0 0 1 -1 0\n7d1\t% invariant form\n0 0 0 0 1 1 1 \n7x0\t% invariant form\n 0\n 0 0\n 0 0 1\n 0 0 1 1\n 0 0 1 1 0\n 0 0 0 0 0 -1\n 0 0 1 1 1  0 0\n7x0\t% invariant form\n 0\n 0  0\n 0 -1  1\n 0  1 -1  1\n 0  0  0  0 0\n 0 -1  1 -1 0 1\n 0  0  0  0 0 0 0\n2^5  * 3^1   = 96 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        96,
+        7,
+        "1,2,2,2,6,12,12"
+      ],
+      "order": 96,
+      "fdim": 7,
+      "raw": "#g6 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_5h844ogu.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 1  0 0  0 0  0  0\n 0 -1 0  0 0  0  0\n 0  0 1  0 0 -1 -1\n 0  0 0 -1 0  0  0\n 0  0 0  1 1  0  0\n 0  0 0  1 0  0 -1\n 0  0 0 -1 0 -1  0\n7\t% generator\n 1 0  0  0 0 0 0\n 0 1  0  0 0 0 0\n 0 0 -1  0 0 1 1\n 0 0  0 -1 0 0 0\n 0 0  0  1 1 0 0\n 0 0  0  1 0 1 0\n 0 0  0 -1 0 0 1\n7\t% generator\n 1 0 0  0  0  0  0\n 0 1 0  0  0  0  0\n 0 0 1  0  0  0  0\n 0 0 0  1  1  1 -1\n 0 0 0 -1  0 -1  1\n 0 0 0 -1 -1  0  1\n 0 0 0  1  1  1  0\n7\t% generator\n 1 0 0  0 0 0 0\n 0 1 0  0 0 0 0\n 0 0 1  0 0 0 0\n 0 0 0 -1 0 0 0\n 0 0 0  1 1 0 0\n 0 0 0  1 0 1 0\n 0 0 0 -1 0 0 1\n7\t% generator\n 1 0 0 0 0  0  0\n 0 1 0 0 0 -1 -1\n 0 0 1 0 0 -1 -1\n 0 0 0 1 0  0  0\n 0 0 0 0 1  0  0\n 0 0 0 0 0  0 -1\n 0 0 0 0 0 -1  0\n7d1\t% invariant form\n1 0 0 0 0 0 0 \n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0 1\n 0 0 0 0 0 1 1\n7x0\t% invariant form\n 0\n 0  2\n 0  0 0\n 0  0 0 0\n 0  0 0 0 0\n 0 -1 0 0 0 0\n 0 -1 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0  2\n 0 0  0 0\n 0 0  0 0 0\n 0 0 -1 0 0 0\n 0 0 -1 0 0 0 0\n7x0\t% invariant form\n  0\n  0 0\n  0 0 0\n  0 0 0 0\n -2 0 0 0 0\n  1 0 0 0 0 0\n -1 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0  2\n 0 0 0 0 -1  0\n 0 0 0 0  1 -1 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0  2\n 0 0 0  1  0\n 0 0 0  1  1  0\n 0 0 0 -1 -1 -1 0\n2^5  * 3^1   = 96 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        96,
+        7,
+        "1,2,2,2,6,6,12"
+      ],
+      "order": 96,
+      "fdim": 7,
+      "raw": "#g5 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_nelnl9te.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 1 0 0  0  0 0 0\n 0 0 1  0  0 0 0\n 0 1 0  0  0 0 0\n 0 0 0  0 -1 0 0\n 0 0 0  0 -1 1 0\n 0 0 0  0  0 0 1\n 0 0 0 -1  1 0 0\n7\t% generator\n 1  0  0  0  0 0 0\n 0 -1  0  0  0 0 0\n 0  0 -1  0  0 0 0\n 0  0  0  0 -1 0 0\n 0  0  0  0 -1 1 0\n 0  0  0  0  0 0 1\n 0  0  0 -1  1 0 0\n7\t% generator\n 1 0 0  0  0 0 0\n 0 1 0  0  0 0 0\n 0 0 1  0  0 0 0\n 0 0 0  0 -1 0 0\n 0 0 0  0 -1 1 0\n 0 0 0  0  0 0 1\n 0 0 0 -1  1 0 0\n7\t% generator\n 1 0 0 0 0  0 0\n 0 1 0 0 0  0 0\n 0 0 1 0 0  0 0\n 0 0 0 1 0 -1 1\n 0 0 0 0 1 -1 1\n 0 0 0 0 0  0 1\n 0 0 0 0 0  1 0\n7d1\t% invariant form\n1 0 0 0 0 0 0 \n7x0\t% invariant form\n 0\n 0  0\n 0 -1 0\n 0  0 0 0\n 0  0 0 0 0\n 0  0 0 0 0 0\n 0  0 0 0 0 0 0\n7d1\t% invariant form\n0 1 1 0 0 0 0 \n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0  0\n 0 0 0 -1  0\n 0 0 0  1  0 0\n 0 0 0  0 -1 0 0\n7x0\t% invariant form\n  0\n  0 0\n  0 0 0\n  1 0 0 0\n -1 0 0 0 0\n -1 0 0 0 0 0\n -1 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 1  0\n 0 0 0 0 -1  0\n 0 0 0 1  0 -1 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0  1\n 0 0 0 -1 1\n 0 0 0  0 0 1\n 0 0 0  0 0 0 1\n2^5  * 3^1   = 96 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        96,
+        7,
+        "1,2,2,2,12,12,12"
+      ],
+      "order": 96,
+      "fdim": 7,
+      "raw": "#g6 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_necyxg0m.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 1 0 0 0 0  0  0\n 0 1 0 0 0  0  0\n 0 0 1 0 0  0  0\n 0 0 0 0 0 -1  1\n 0 0 0 0 0  0  1\n 0 0 0 0 1  1 -1\n 0 0 0 1 0  1  0\n7\t% generator\n 1  0  0  0 0 0 0\n 0 -1  0  0 0 0 0\n 0  0 -1  0 0 0 0\n 0  0  0 -1 1 0 0\n 0  0  0  0 0 0 1\n 0  0  0  1 0 0 0\n 0  0  0  1 0 1 0\n7\t% generator\n 1 0 0 0  0 0  0\n 0 1 0 0  0 0  0\n 0 0 1 0  0 0  0\n 0 0 0 1 -1 0  1\n 0 0 0 0  0 0  1\n 0 0 0 0  1 1 -1\n 0 0 0 0  1 0  0\n7\t% generator\n 1  0  0 0 0 0 0\n 0  0 -1 0 0 0 0\n 0 -1  0 0 0 0 0\n 0 -1 -1 1 0 0 0\n 0  0  0 0 1 0 0\n 0  1  1 0 0 1 0\n 0  0  0 0 0 0 1\n7\t% generator\n 1 0 0 0 0 0 0\n 0 0 1 0 0 0 0\n 0 1 0 0 0 0 0\n 0 0 0 1 0 0 0\n 0 0 0 0 1 0 0\n 0 0 0 0 0 1 0\n 0 0 0 0 0 0 1\n7d1\t% invariant form\n1 0 0 0 0 0 0 \n7x0\t% invariant form\n 0\n 0  0\n 0 -1 0\n 0  0 0 0\n 0  0 0 0 0\n 0  0 0 0 0 0\n 0  0 0 0 0 0 0\n7d1\t% invariant form\n0 1 1 0 0 0 0 \n7x0\t% invariant form\n  0\n  0 0\n  0 0 0\n -1 0 0 0\n -1 0 0 0 0\n -1 0 0 0 0 0\n -1 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0  0\n 0 0 0 -1  0\n 0 0 0  0 -1  0\n 0 0 0 -1 -1 -1 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 1\n 0 0 0 0 1\n 0 0 0 1 0 1\n 0 0 0 0 0 0 1\n7x0\t% invariant form\n 0\n 0  0\n 0  0  0\n 0 -1 -1  0\n 0  1  1 -1  0\n 0  1  1 -2  1  0\n 0 -1 -1  1 -1 -1 0\n2^5  * 3^1   = 96 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        96,
+        7,
+        "1,2,2,2,12,12,12"
+      ],
+      "order": 96,
+      "fdim": 7,
+      "raw": "#g5 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_fsu3dq0u.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 1 0 0 0  0  0  0\n 0 0 1 0  0  0  0\n 0 1 0 0  0  0  0\n 0 0 0 0 -1  1 -1\n 0 0 0 1 -1  0  0\n 0 0 0 0  0  0 -1\n 0 0 0 0  0 -1  0\n7\t% generator\n 1  0  0 0  0  0  0\n 0 -1  0 0  0  0  0\n 0  0 -1 0  0  0  0\n 0  0  0 0 -1  1 -1\n 0  0  0 1 -1  0  0\n 0  0  0 0  0  0 -1\n 0  0  0 0  0 -1  0\n7\t% generator\n 1 0 0  0 0 0  0\n 0 1 0  0 0 0  0\n 0 0 1  0 0 0  0\n 0 0 0 -1 1 1 -1\n 0 0 0  0 1 0  0\n 0 0 0  0 0 1  0\n 0 0 0  0 0 0  1\n7\t% generator\n 1 0 0 0 0  0  0\n 0 1 0 0 0  1  1\n 0 0 1 0 0 -1 -1\n 0 0 0 1 0  0  0\n 0 0 0 0 1  0  0\n 0 0 0 0 0  0 -1\n 0 0 0 0 0 -1  0\n7d1\t% invariant form\n1 0 0 0 0 0 0 \n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 1 0\n7x0\t% invariant form\n  0\n  0 0\n  0 0 0\n  0 0 0 0\n  0 0 0 0 0\n -1 0 0 0 0 0\n  1 0 0 0 0 0 0\n7d1\t% invariant form\n0 0 0 0 0 1 1 \n7x0\t% invariant form\n 0\n 0 1\n 0 1 1\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0  1\n 0 -1  1\n 0  0  0 0\n 0  0  0 0 0\n 0  1 -1 0 0 0\n 0  1 -1 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0  2\n 0 0 0 -1 2\n 0 0 0 -1 0 0\n 0 0 0  1 0 0 0\n2^5  * 3^1   = 96 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        96,
+        7,
+        "1,2,2,2,6,6,24"
+      ],
+      "order": 96,
+      "fdim": 7,
+      "raw": "#g5 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_q8_j66hm.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 1 0 0 0  0  0  0\n 0 0 1 0  0  0  0\n 0 1 0 0  0  0  0\n 0 0 0 0  1  0  0\n 0 0 0 0  1 -1  0\n 0 0 0 0  0  0 -1\n 0 0 0 1 -1  0  0\n7\t% generator\n 1  0  0 0  0  0  0\n 0 -1  0 0  0  0  0\n 0  0 -1 0  0  0  0\n 0  0  0 0  1  0  0\n 0  0  0 0  1 -1  0\n 0  0  0 0  0  0 -1\n 0  0  0 1 -1  0  0\n7\t% generator\n 1 0 0  0  0 0 0\n 0 1 0  0  0 0 0\n 0 0 1  0  0 0 0\n 0 0 0  0 -1 0 0\n 0 0 0  0 -1 1 0\n 0 0 0  0  0 0 1\n 0 0 0 -1  1 0 0\n7\t% generator\n 1 0 0 0 0  0 0\n 0 1 0 0 0  0 0\n 0 0 1 0 0  0 0\n 0 0 0 1 0 -1 1\n 0 0 0 0 1 -1 1\n 0 0 0 0 0  0 1\n 0 0 0 0 0  1 0\n7x0\t% invariant form\n 0\n 0 0\n 0 1 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n7d1\t% invariant form\n1 0 0 0 0 0 0 \n7d1\t% invariant form\n0 1 1 0 0 0 0 \n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0  0\n 0 0 0 -1  0\n 0 0 0  1  0 0\n 0 0 0  0 -1 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0  0\n 0 0 0 -1 0\n 0 0 0  0 1 0\n 0 0 0 -1 0 1 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0  1\n 0 0 0 -1 1\n 0 0 0  0 0 1\n 0 0 0  0 0 0 1\n7x0\t% invariant form\n 0\n 0  0\n 0  0  0\n 0  1 -1 0\n 0 -1  1 0 0\n 0 -1  1 0 0 0\n 0 -1  1 0 0 0 0\n2^5  * 3^1   = 96 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        96,
+        7,
+        "1,1,1,1,3,6,12"
+      ],
+      "order": 96,
+      "fdim": 7,
+      "raw": "#g5 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_3qr6yv15.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n  0  0 -1  0  0 0 0\n  1 -1 -1  0  0 0 0\n -1  0  0  0  0 0 0\n  0  0  0  0 -1 0 0\n  0  0  0  0 -1 1 0\n  0  0  0  0  0 0 1\n  0  0  0 -1  1 0 0\n7\t% generator\n 1 -1 -1  0  0 0 0\n 0  0 -1  0  0 0 0\n 0 -1  0  0  0 0 0\n 0  0  0  0 -1 0 0\n 0  0  0  0 -1 1 0\n 0  0  0  0  0 0 1\n 0  0  0 -1  1 0 0\n7\t% generator\n 1 0 0  0  0 0 0\n 0 1 0  0  0 0 0\n 0 0 1  0  0 0 0\n 0 0 0  0 -1 0 0\n 0 0 0  0 -1 1 0\n 0 0 0  0  0 0 1\n 0 0 0 -1  1 0 0\n7\t% generator\n 1 0 0 0 0  0 0\n 0 1 0 0 0  0 0\n 0 0 1 0 0  0 0\n 0 0 0 1 0 -1 1\n 0 0 0 0 1 -1 1\n 0 0 0 0 0  0 1\n 0 0 0 0 0  1 0\n7x0\t% invariant form\n  1\n  0 0\n -1 0 1\n  0 0 0 0\n  0 0 0 0 0\n  0 0 0 0 0 0\n  0 0 0 0 0 0 0\n7x0\t% invariant form\n  1\n -1 1\n  0 0 0\n  0 0 0 0\n  0 0 0 0 0\n  0 0 0 0 0 0\n  0 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 1\n 0 1 1\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0  0\n 0 0 0 -1  0\n 0 0 0  1  0 0\n 0 0 0  0 -1 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0  0\n 0 0 0 -1 0\n 0 0 0  0 1 0\n 0 0 0 -1 0 1 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0  1\n 0 0 0 -1 1\n 0 0 0  0 0 1\n 0 0 0  0 0 0 1\n7x0\t% invariant form\n  0\n  0 0\n  0 0  0\n  1 0 -1 0\n -1 0  1 0 0\n -1 0  1 0 0 0\n -1 0  1 0 0 0 0\n2^5  * 3^1   = 96 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        96,
+        7,
+        "1,1,1,1,3,6,12"
+      ],
+      "order": 96,
+      "fdim": 7,
+      "raw": "#g6 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_81wbvtxr.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 0 1 0  0  0  0  0\n 1 0 0  0  0  0  0\n 0 0 1  1  0  0  0\n 0 0 0 -1  0  0  0\n 0 0 0 -1 -1 -1 -1\n 0 0 0  1  0  0  1\n 0 0 0  1  0  1  0\n7\t% generator\n 0 1 0  0 0 0 0\n 1 0 0  0 0 0 0\n 0 0 1  1 0 0 0\n 0 0 0 -1 0 0 0\n 0 0 0 -1 1 0 0\n 0 0 0  1 0 0 1\n 0 0 0  1 0 1 0\n7\t% generator\n -1  0 0  0 0 0 0\n  0 -1 0  0 0 0 0\n  0  0 1  1 0 0 0\n  0  0 0 -1 0 0 0\n  0  0 0 -1 1 0 0\n  0  0 0  1 0 0 1\n  0  0 0  1 0 1 0\n7\t% generator\n 1 0 0  0 0  0  0\n 0 1 0  0 0  0  0\n 0 0 1 -1 0 -1 -1\n 0 0 0  1 0  0  0\n 0 0 0  1 1  1  1\n 0 0 0 -1 0  0 -1\n 0 0 0 -1 0 -1  0\n7\t% generator\n 1 0 0  0 0  0 0\n 0 1 0  0 0  0 0\n 0 0 1  0 0  0 0\n 0 0 0 -1 0 -1 0\n 0 0 0  0 1  0 0\n 0 0 0  0 0  1 0\n 0 0 0  0 0  0 1\n7x0\t% invariant form\n 0\n 1 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n7d1\t% invariant form\n1 1 0 0 0 0 0 \n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0  1\n 0 0 0 0 0 -1 1\n7x0\t% invariant form\n  0\n  0  0\n  0  0 0\n  0  0 0 0\n  0  0 0 0 0\n  1 -1 0 0 0 0\n -1  1 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 -2\n 0 0 0  0 0\n 0 0 0 -1 0  0\n 0 0 0  0 0 -1 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0 -2\n 0 0 0 0 -1  0\n 0 0 0 0 -1 -1 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0  2\n 0 0  0 0\n 0 0  0 0 0\n 0 0 -1 0 0 0\n 0 0 -1 0 0 1 0\n2^5  * 3^1   = 96 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        96,
+        7,
+        "1,1,1,1,6,6,12"
+      ],
+      "order": 96,
+      "fdim": 7,
+      "raw": "#g5 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_y8ms3p07.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 0 1  0  0  0  0  0\n 1 0  0  0  0  0  0\n 0 0 -1  0  0  0  0\n 0 0  1  0 -1  0  0\n 0 0 -1  0  1 -1  0\n 0 0  0  0  0  0 -1\n 0 0  0 -1 -1  0  0\n7\t% generator\n 1 0  0 0  0 0 0\n 0 1  0 0  0 0 0\n 0 0  1 0  0 0 0\n 0 0 -1 0  1 0 0\n 0 0  1 0 -1 1 0\n 0 0  0 0  0 0 1\n 0 0  0 1  1 0 0\n7\t% generator\n 1 0 -1 0  0  0 0\n 0 1  1 0  0  0 0\n 0 0 -1 0  0  0 0\n 0 0  1 0 -1  1 0\n 0 0 -1 0  1 -1 1\n 0 0  0 1  1  0 0\n 0 0  0 0  0  1 0\n7\t% generator\n 1 0 0 0 0  0  0\n 0 1 0 0 0  0  0\n 0 0 1 0 0  0  0\n 0 0 0 1 0  1 -1\n 0 0 0 0 1 -1  1\n 0 0 0 0 0  0  1\n 0 0 0 0 0  1  0\n7d1\t% invariant form\n0 0 1 0 0 0 0 \n7x0\t% invariant form\n 1\n 1 1\n 0 0 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0  0\n 0 0 0  0  0\n 0 0 0 -1 -1  0\n 0 0 0 -1 -1 -1 0\n7x0\t% invariant form\n  1\n -1 1\n -1 1 0\n  0 0 0 0\n  0 0 0 0 0\n  0 0 0 0 0 0\n  0 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 1\n 0 0 0 1 1\n 0 0 0 0 0 1\n 0 0 0 0 0 0 1\n7x0\t% invariant form\n  0\n  0 0\n  0 0 0\n -1 1 1 0\n -1 1 1 0 0\n -1 1 1 0 0 0\n -1 1 1 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0  0\n 0 0  1  0\n 0 0 -1 -2  0\n 0 0  1  1 -1  0\n 0 0 -1 -1  1 -1 0\n2^5  * 3^1   = 96 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        96,
+        7,
+        "1,1,1,1,6,6,12"
+      ],
+      "order": 96,
+      "fdim": 7,
+      "raw": "#g5 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_z5khs811.grp\n7\t% generator\n 0 -1 1 0 0  0 0\n 0  1 0 0 0  0 0\n 1  1 0 0 0  0 0\n 0  0 0 0 1 -1 1\n 0  0 0 1 0 -1 1\n 0  0 0 0 0  0 1\n 0  0 0 0 0  1 0\n7\t% generator\n  0  1 -1 0  0  0  0\n  0 -1  0 0  0  0  0\n -1 -1  0 0  0  0  0\n  0  0  0 1  0  0  0\n  0  0  0 1 -1  0  0\n  0  0  0 0  0  0 -1\n  0  0  0 0  0 -1  0\n7\t% generator\n  0  1 -1 0 0  0  0\n  0 -1  0 0 0  0  0\n -1 -1  0 0 0  0  0\n  0  0  0 1 0  0  0\n  0  0  0 0 1  0  0\n  0  0  0 0 0  0 -1\n  0  0  0 0 0 -1  0\n7\t% generator\n  0  1 -1 0 0 -1 -1\n  0 -1  0 0 0  1  1\n -1 -1  0 0 0  0  0\n  0  0  0 1 0  0  0\n  0  0  0 0 1  0  0\n  0  0  0 0 0  1  0\n  0  0  0 0 0  0  1\n7\t% generator\n  1  0  0 0 0 0 0\n -1  0 -1 0 0 0 0\n -1 -1  0 0 0 0 0\n  0  0  0 1 0 0 0\n  0  0  0 0 1 0 0\n  0  0  0 0 0 1 0\n  0  0  0 0 0 0 1\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 1 0\n7d1\t% invariant form\n0 0 0 0 0 1 1 \n7x0\t% invariant form\n 0\n 0 0\n 1 1 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n7x0\t% invariant form\n 1\n 1 1\n 0 0 1\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n7x0\t% invariant form\n  0\n  1 0\n -1 0  0\n  0 0  0 0\n  0 0  0 0 0\n -1 0  0 0 0 0\n  0 1 -1 0 0 0 0\n7x0\t% invariant form\n  0\n -1  0\n  0 -1 0\n  0  0 0 0\n  0  0 0 0 0\n  0 -1 1 0 0 0\n  1  0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0  2\n 0 0 0 -1 2\n 0 0 0 -1 0 0\n 0 0 0  1 0 0 0\n2^5  * 3^1   = 96 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        96,
+        7,
+        "1,2,4,4,4,4,24"
+      ],
+      "order": 96,
+      "fdim": 7,
+      "raw": "#g5 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_zp1nqkzd.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 1 0  0 0 0 0 0\n 0 0 -1 0 0 0 0\n 0 1  1 0 0 0 0\n 0 0  0 0 0 0 1\n 0 0  0 0 0 1 0\n 0 0  0 0 1 0 0\n 0 0  0 1 0 0 0\n7\t% generator\n 1 0  0  0  0  0  0\n 0 0 -1  0  0  0  0\n 0 1  1  0  0  0  0\n 0 0  0  0 -1  0  0\n 0 0  0 -1  0  0  0\n 0 0  0  0  0  0 -1\n 0 0  0  0  0 -1  0\n7\t% generator\n 1 0  0 0 0 0 0\n 0 0 -1 0 0 0 0\n 0 1  1 0 0 0 0\n 0 0  0 1 0 0 0\n 0 0  0 0 1 0 0\n 0 0  0 0 0 1 0\n 0 0  0 0 0 0 1\n7\t% generator\n 1 0  0 0 0 0 0\n 0 1  1 0 0 0 0\n 0 0 -1 0 0 0 0\n 0 0  0 1 0 0 0\n 0 0  0 0 1 0 0\n 0 0  0 0 0 1 0\n 0 0  0 0 0 0 1\n7d1\t% invariant form\n1 0 0 0 0 0 0 \n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 1 0 0\n 0 0 0 0 1 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 1 0\n 0 0 0 0 0 0\n 0 0 0 0 0 1 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 1 0\n 0 0 0 1 0 0 0\n7x0\t% invariant form\n  0\n  0 0\n  0 0 0\n  1 0 0 0\n -1 0 0 0 0\n -1 0 0 0 0 0\n  1 0 0 0 0 0 0\n7d1\t% invariant form\n0 0 0 1 1 1 1 \n7x0\t% invariant form\n 0\n 0 2\n 0 1 2\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n2^5  * 3^1   = 96 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        48,
+        7,
+        "1,2,4,4,12,12,24",
+        "T:[(-7, -1), (-5, 1), (-5, 1), (-5, 1), (-4, -1), (-4, -1), (-3, -1), (-3, -1), (-3, -1), (-1, 1), (-1, 1), (-1, 1), (-1, 1), (-1, 1), (-1, 1), (-1, 1), (-1, 1), (-1, 1), (0, -1), (0, -1), (0, -1), (0, -1), (0, -1), (0, -1), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1), (1, -1), (1, -1), (1, -1), (1, -1), (1, -1), (1, -1), (1, -1), (1, -1), (1, -1), (3, 1), (3, 1), (3, 1), (4, 1), (4, 1), (5, -1), (5, -1), (5, -1), (7, 1)]|I:[(1, 6, 1), (1, 6, 1), (1, 6, 1), (2, 5, 2), (2, 5, 2), (2, 5, 2), (3, 4, 3), (3, 4, 3), (3, 4, 3), (3, 4, 3), (3, 4, 3), (3, 4, 3), (3, 4, 3), (3, 4, 3), (3, 4, 3), (4, 3, 3), (4, 3, 3), (4, 3, 3), (4, 3, 3), (4, 3, 3), (4, 3, 3), (4, 3, 3), (4, 3, 3), (4, 3, 3), (5, 2, 2), (5, 2, 2), (5, 2, 2), (6, 1, 1), (6, 1, 1), (6, 1, 1)]"
+      ],
+      "order": 48,
+      "fdim": 7,
+      "raw": "#g4 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_8f9j0rf1.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 1 0  0 0 0 0 0\n 0 0 -1 0 0 1 1\n 0 1 -1 0 0 1 0\n 0 0  0 0 0 0 1\n 0 0  0 0 0 1 0\n 0 0  0 0 1 0 0\n 0 0  0 1 0 0 0\n7\t% generator\n 1 0  0 0  0 0 0\n 0 1  0 0 -1 1 0\n 0 1 -1 0  0 1 0\n 0 0  0 0  0 0 1\n 0 0  0 0  0 1 0\n 0 0  0 0  1 0 0\n 0 0  0 1  0 0 0\n7\t% generator\n 1 0 0  0  0  0  0\n 0 1 0  0 -1  0 -1\n 0 0 1  0 -1  0 -1\n 0 0 0  0  0 -1  0\n 0 0 0  0  0  0 -1\n 0 0 0 -1  0  0  0\n 0 0 0  0 -1  0  0\n7d1\t% invariant form\n1 0 0 0 0 0 0 \n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 1 0 0\n 0 0 0 0 1 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 1 0\n 0 0 0 0 0 0\n 0 0 0 0 0 1 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 1 0\n 0 0 0 1 0 0 0\n7x0\t% invariant form\n  0\n  0 0\n  0 0 0\n -1 0 0 0\n  1 0 0 0 0\n  1 0 0 0 0 0\n -1 0 0 0 0 0 0\n7d1\t% invariant form\n0 0 0 1 1 1 1 \n7x0\t% invariant form\n 0\n 0  2\n 0 -1  2\n 0 -1  1 0\n 0 -1  0 0 0\n 0  1 -1 0 0 0\n 0  0 -1 0 1 0 0\n2^4  * 3^1   = 48 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        96,
+        7,
+        "1,1,1,1,1,6,6"
+      ],
+      "order": 96,
+      "fdim": 7,
+      "raw": "#g5 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc__hicphfg.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 1  0 0 0 0 0 0\n 0 -1 0 0 0 0 0\n 0  0 1 0 0 0 0\n 0  0 0 1 0 0 0\n 0  0 0 0 0 0 1\n 0  0 0 0 0 1 0\n 0  0 0 0 1 0 0\n7\t% generator\n 1 0  0  0 0 0 0\n 0 1  0  0 0 0 0\n 0 0 -1  0 0 0 0\n 0 0  0 -1 0 0 0\n 0 0  0  0 0 0 1\n 0 0  0  0 0 1 0\n 0 0  0  0 1 0 0\n7\t% generator\n 1 0 0 0 0 0 0\n 0 1 0 0 0 0 0\n 0 0 1 0 0 0 0\n 0 0 0 1 0 0 0\n 0 0 0 0 0 0 1\n 0 0 0 0 0 1 0\n 0 0 0 0 1 0 0\n7\t% generator\n 1 0 0 0  0 0 0\n 0 1 0 0  0 0 0\n 0 0 1 0  0 0 0\n 0 0 0 1  0 0 0\n 0 0 0 0 -1 0 0\n 0 0 0 0  0 0 1\n 0 0 0 0  0 1 0\n7d1\t% invariant form\n0 0 1 0 0 0 0 \n7d1\t% invariant form\n0 0 0 1 0 0 0 \n7d1\t% invariant form\n1 0 0 0 0 0 0 \n7d1\t% invariant form\n0 1 0 0 0 0 0 \n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 1 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0  0\n 0 0 0 0  1 0\n 0 0 0 0 -1 1 0\n7d1\t% invariant form\n0 0 0 0 1 1 1 \n2^5  * 3^1   = 96 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        96,
+        7,
+        "1,1,1,2,2,6,6"
+      ],
+      "order": 96,
+      "fdim": 7,
+      "raw": "#g5 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_01jwmzwa.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 1  0  0 0  0  0  0\n 0 -1  0 0  0  0  0\n 0  0 -1 0  0  0  0\n 0  0  0 0  1  0  0\n 0  0  0 0 -1 -1  0\n 0  0  0 0  0  0 -1\n 0  0  0 1  1  0  0\n7\t% generator\n 1 0 0 0  0  0  0\n 0 1 0 0  0  0  0\n 0 0 1 0  0  0  0\n 0 0 0 0  1  0  0\n 0 0 0 0 -1 -1  0\n 0 0 0 0  0  0 -1\n 0 0 0 1  1  0  0\n7\t% generator\n 1 0 0  0 0 0  0\n 0 1 0  0 0 0  0\n 0 0 1  0 0 0  0\n 0 0 0  1 0 0 -1\n 0 0 0 -1 0 0  0\n 0 0 0  1 1 0  0\n 0 0 0  0 0 1  0\n7\t% generator\n 1 0 0 0 0  0  0\n 0 1 0 0 0  0  0\n 0 0 1 0 0  0  0\n 0 0 0 1 0 -1 -1\n 0 0 0 0 1  1  1\n 0 0 0 0 0  0 -1\n 0 0 0 0 0 -1  0\n7d1\t% invariant form\n0 1 0 0 0 0 0 \n7d1\t% invariant form\n0 0 1 0 0 0 0 \n7d1\t% invariant form\n1 0 0 0 0 0 0 \n7x0\t% invariant form\n 0\n 0 0\n 0 1 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 1  0\n 0 0 0 1  0 0\n 0 0 0 0 -1 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0  0\n 0 0 0 -1 0\n 0 0 0  0 1 0\n 0 0 0 -1 0 1 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 1\n 0 0 0 1 1\n 0 0 0 0 0 1\n 0 0 0 0 0 0 1\n2^5  * 3^1   = 96 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        96,
+        7,
+        "1,1,1,2,2,6,6"
+      ],
+      "order": 96,
+      "fdim": 7,
+      "raw": "#g6 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_wh55752y.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 1 0 0 0 0  0 0\n 0 1 0 0 0  0 0\n 0 0 0 1 0  0 0\n 0 0 1 0 0  0 0\n 0 0 0 0 0  0 1\n 0 0 0 0 0 -1 0\n 0 0 0 0 1  0 0\n7\t% generator\n 1 0  0  0 0  0 0\n 0 1  0  0 0  0 0\n 0 0 -1  0 0  0 0\n 0 0  0 -1 0  0 0\n 0 0  0  0 0  0 1\n 0 0  0  0 0 -1 0\n 0 0  0  0 1  0 0\n7\t% generator\n 1 0 0 0 0  0 0\n 0 1 0 0 0  0 0\n 0 0 1 0 0  0 0\n 0 0 0 1 0  0 0\n 0 0 0 0 0  0 1\n 0 0 0 0 0 -1 0\n 0 0 0 0 1  0 0\n7\t% generator\n 1 0 0 0  0  0  0\n 0 1 0 0  0  0  0\n 0 0 1 0  0  0  0\n 0 0 0 1  0  0  0\n 0 0 0 0 -1  0  0\n 0 0 0 0  0  0 -1\n 0 0 0 0  0 -1  0\n7\t% generator\n 1 0 0 0 0 0 0\n 0 1 0 0 0 0 0\n 0 0 1 0 0 0 0\n 0 0 0 1 0 0 0\n 0 0 0 0 1 0 0\n 0 0 0 0 0 0 1\n 0 0 0 0 0 1 0\n7d1\t% invariant form\n1 0 0 0 0 0 0 \n7d1\t% invariant form\n0 1 0 0 0 0 0 \n7x0\t% invariant form\n 0\n 0 0\n 0 0  0\n 0 0 -1 0\n 0 0  0 0 0\n 0 0  0 0 0 0\n 0 0  0 0 0 0 0\n7x0\t% invariant form\n 0\n 1 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n7d1\t% invariant form\n0 0 1 1 0 0 0 \n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 1  0\n 0 0 0 0 1 -1 0\n7d1\t% invariant form\n0 0 0 0 1 1 1 \n2^5  * 3^1   = 96 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        96,
+        7,
+        "1,1,2,2,2,6,12"
+      ],
+      "order": 96,
+      "fdim": 7,
+      "raw": "#g5 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_xe23hwp7.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 1 0 0 0 0 0  0\n 0 1 0 0 0 0  0\n 0 0 0 1 0 0 -1\n 0 0 1 0 0 0 -1\n 0 0 0 0 0 1  0\n 0 0 0 0 1 0  0\n 0 0 0 0 0 0 -1\n7\t% generator\n 1 0  0  0 0 0  0\n 0 1  0  0 0 0  0\n 0 0 -1  0 0 0  0\n 0 0  0 -1 0 0  0\n 0 0  0  0 0 1  0\n 0 0  0  0 1 0  0\n 0 0  0  0 0 0 -1\n7\t% generator\n 1 0 0 0  0  0 0\n 0 1 0 0  0  0 0\n 0 0 1 0  0  0 0\n 0 0 0 1  0  0 0\n 0 0 0 0  0 -1 0\n 0 0 0 0 -1  0 0\n 0 0 0 0  0  0 1\n7\t% generator\n 1 0 0 0  0  0  0\n 0 1 0 0  0  0  0\n 0 0 1 0 -1  0  0\n 0 0 0 1  1 -1 -1\n 0 0 0 0 -1  0  0\n 0 0 0 0  0  0 -1\n 0 0 0 0  0 -1  0\n7d1\t% invariant form\n1 0 0 0 0 0 0 \n7d1\t% invariant form\n0 1 0 0 0 0 0 \n7x0\t% invariant form\n 0\n 1 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 1  0\n 0 0 0 0 1 -1 0\n7d1\t% invariant form\n0 0 0 0 1 1 1 \n7x0\t% invariant form\n 0\n 0 0\n 0 0  1\n 0 0  1  1\n 0 0  0  0 0\n 0 0  0  0 0 0\n 0 0 -1 -1 0 0 1\n7x0\t% invariant form\n 0\n 0 0\n 0 0  1\n 0 0 -1  1\n 0 0 -1  1  0\n 0 0  1 -1 -1 0\n 0 0  0  0  0 0 -1\n2^5  * 3^1   = 96 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        96,
+        7,
+        "1,1,2,2,2,6,12"
+      ],
+      "order": 96,
+      "fdim": 7,
+      "raw": "#g5 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_lhaekye2.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 1 0  0 0 0  0  0\n 0 1  0 0 0  0  0\n 0 0 -1 0 0  0  0\n 0 0  0 0 0 -1  1\n 0 0  0 0 1  0 -1\n 0 0  0 1 0  1  0\n 0 0  0 0 0  0 -1\n7\t% generator\n 1 0 0 0  0  0  0\n 0 1 0 0  0  0  0\n 0 0 1 0  0  0 -1\n 0 0 0 0  0 -1  1\n 0 0 0 0 -1  0  0\n 0 0 0 1  0  1  0\n 0 0 0 0  0  0 -1\n7\t% generator\n 1 0 0 0 0  0  0\n 0 1 0 0 0  0  0\n 0 0 1 0 0  0 -1\n 0 0 0 0 0 -1  1\n 0 0 0 0 1  0 -1\n 0 0 0 1 0  1  0\n 0 0 0 0 0  0 -1\n7\t% generator\n 1 0 0 0 0  0  0\n 0 1 0 0 0  0  0\n 0 0 1 0 0  0 -1\n 0 0 0 1 0  1  1\n 0 0 0 0 1  0 -1\n 0 0 0 0 0 -1  0\n 0 0 0 0 0  0 -1\n7d1\t% invariant form\n0 0 0 0 0 0 1 \n7d1\t% invariant form\n1 0 0 0 0 0 0 \n7d1\t% invariant form\n0 1 0 0 0 0 0 \n7x0\t% invariant form\n 0\n 1 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0  2\n 0 0  0 0\n 0 0  0 0 0\n 0 0  0 0 0 0\n 0 0 -1 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0  2\n 0 0 0 0  0 0\n 0 0 0 0 -1 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 2\n 0 0 0 0 0\n 0 0 0 1 0 2\n 0 0 0 1 0 0 0\n2^5  * 3^1   = 96 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        96,
+        7,
+        "1,1,1,2,2,6,12"
+      ],
+      "order": 96,
+      "fdim": 7,
+      "raw": "#g5 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_c2qn_qzh.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 1  0 0  0  0 0 0\n 0 -1 0  0  0 0 0\n 0  0 1  0  0 0 0\n 0  0 0  0 -1 0 0\n 0  0 0  0  1 1 0\n 0  0 0  0  0 0 1\n 0  0 0 -1 -1 0 0\n7\t% generator\n 1 0  0 0  0  0  0\n 0 1  0 0  0  0  0\n 0 0 -1 0  0  0  0\n 0 0  0 0  1  0  0\n 0 0  0 0 -1 -1  0\n 0 0  0 0  0  0 -1\n 0 0  0 1  1  0  0\n7\t% generator\n 1 0 0  0  0 0 0\n 0 1 0  0  0 0 0\n 0 0 1  0  0 0 0\n 0 0 0  0 -1 0 0\n 0 0 0  0  1 1 0\n 0 0 0  0  0 0 1\n 0 0 0 -1 -1 0 0\n7\t% generator\n 1 0 0 0 0  0  0\n 0 1 0 0 0  0  0\n 0 0 1 0 0  0  0\n 0 0 0 1 0 -1 -1\n 0 0 0 0 1  1  1\n 0 0 0 0 0  0 -1\n 0 0 0 0 0 -1  0\n7d1\t% invariant form\n0 0 1 0 0 0 0 \n7d1\t% invariant form\n1 0 0 0 0 0 0 \n7d1\t% invariant form\n0 1 0 0 0 0 0 \n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 1  0\n 0 0 0 1  0 0\n 0 0 0 0 -1 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0  0\n 0 0  1 0\n 0 0 -1 0 0\n 0 0 -1 0 0 0\n 0 0 -1 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0  0\n 0 0 0 -1 0\n 0 0 0  0 1 0\n 0 0 0 -1 0 1 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 1\n 0 0 0 1 1\n 0 0 0 0 0 1\n 0 0 0 0 0 0 1\n2^5  * 3^1   = 96 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        96,
+        7,
+        "1,1,1,2,2,6,12"
+      ],
+      "order": 96,
+      "fdim": 7,
+      "raw": "#g5 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_3r4y449m.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 1  0 0 0 0 0 0\n 0 -1 0 0 0 0 0\n 0  0 0 1 0 0 0\n 0  0 1 0 0 0 0\n 0  0 0 0 0 0 1\n 0  0 0 0 0 1 0\n 0  0 0 0 1 0 0\n7\t% generator\n 1 0  0  0 0 0 0\n 0 1  0  0 0 0 0\n 0 0  0 -1 0 0 0\n 0 0 -1  0 0 0 0\n 0 0  0  0 0 0 1\n 0 0  0  0 0 1 0\n 0 0  0  0 1 0 0\n7\t% generator\n 1 0 0 0 0 0 0\n 0 1 0 0 0 0 0\n 0 0 1 0 0 0 0\n 0 0 0 1 0 0 0\n 0 0 0 0 0 0 1\n 0 0 0 0 0 1 0\n 0 0 0 0 1 0 0\n7\t% generator\n 1 0 0 0  0 0 0\n 0 1 0 0  0 0 0\n 0 0 1 0  0 0 0\n 0 0 0 1  0 0 0\n 0 0 0 0 -1 0 0\n 0 0 0 0  0 0 1\n 0 0 0 0  0 1 0\n7d1\t% invariant form\n0 1 0 0 0 0 0 \n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 1 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n7d1\t% invariant form\n1 0 0 0 0 0 0 \n7x0\t% invariant form\n 0\n 0  0\n 0  1 0\n 0 -1 0 0\n 0  0 0 0 0\n 0  0 0 0 0 0\n 0  0 0 0 0 0 0\n7d1\t% invariant form\n0 0 1 1 0 0 0 \n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0  0\n 0 0 0 0  1 0\n 0 0 0 0 -1 1 0\n7d1\t% invariant form\n0 0 0 0 1 1 1 \n2^5  * 3^1   = 96 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        96,
+        7,
+        "1,1,2,2,2,12,12"
+      ],
+      "order": 96,
+      "fdim": 7,
+      "raw": "#g5 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_f2zh2e7i.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 1  0 0 0 0 0  0\n 0 -1 0 0 0 0  0\n 0  0 0 1 0 0 -1\n 0  0 1 0 0 0 -1\n 0  0 0 0 0 1  0\n 0  0 0 0 1 0  0\n 0  0 0 0 0 0 -1\n7\t% generator\n 1 0  0  0  0  0 0\n 0 1  0  0  0  0 0\n 0 0  0 -1  0  0 1\n 0 0 -1  0  0  0 1\n 0 0  0  0  0 -1 0\n 0 0  0  0 -1  0 0\n 0 0  0  0  0  0 1\n7\t% generator\n 1 0 0 0  0  0 0\n 0 1 0 0  0  0 0\n 0 0 1 0  0  0 0\n 0 0 0 1  0  0 0\n 0 0 0 0  0 -1 0\n 0 0 0 0 -1  0 0\n 0 0 0 0  0  0 1\n7\t% generator\n 1 0 0 0  0 0  0\n 0 1 0 0  0 0  0\n 0 0 1 0  1 0  0\n 0 0 0 1 -1 1 -1\n 0 0 0 0  0 0 -1\n 0 0 0 0  1 0  0\n 0 0 0 0  0 1  0\n7d1\t% invariant form\n0 1 0 0 0 0 0 \n7d1\t% invariant form\n1 0 0 0 0 0 0 \n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0  0\n 0 0 0 0  1 0\n 0 0 0 0 -1 1 0\n7d1\t% invariant form\n0 0 0 0 1 1 1 \n7x0\t% invariant form\n 0\n 0  0\n 0  1 0\n 0 -1 0 0\n 0  1 0 0 0\n 0 -1 0 0 0 0\n 0  0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0  1\n 0 0  1  1\n 0 0  0  0 0\n 0 0  0  0 0 0\n 0 0 -1 -1 0 0 1\n7x0\t% invariant form\n 0\n 0 0\n 0 0  1\n 0 0 -1  1\n 0 0  1 -1  0\n 0 0 -1  1 -1 0\n 0 0  0  0  0 0 -1\n2^5  * 3^1   = 96 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        96,
+        7,
+        "1,1,2,2,2,12,12"
+      ],
+      "order": 96,
+      "fdim": 7,
+      "raw": "#g5 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_s2tuhux8.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 1  0 0  0 0 0 0\n 0  0 0 -1 0 0 0\n 0  0 1  0 0 0 0\n 0 -1 0  0 0 0 0\n 0  0 0  0 0 0 1\n 0  0 0  0 0 1 0\n 0  0 0  0 1 0 0\n7\t% generator\n 1 0  0 0 0 0 0\n 0 1  1 0 0 0 0\n 0 0 -1 0 0 0 0\n 0 0 -1 1 0 0 0\n 0 0  0 0 0 0 1\n 0 0  0 0 0 1 0\n 0 0  0 0 1 0 0\n7\t% generator\n 1 0 0 0 0 0 0\n 0 1 0 0 0 0 0\n 0 0 1 0 0 0 0\n 0 0 0 1 0 0 0\n 0 0 0 0 0 0 1\n 0 0 0 0 0 1 0\n 0 0 0 0 1 0 0\n7\t% generator\n 1 0 0 0  0 0 0\n 0 1 0 0  0 0 0\n 0 0 1 0  0 0 0\n 0 0 0 1  0 0 0\n 0 0 0 0 -1 0 0\n 0 0 0 0  0 0 1\n 0 0 0 0  0 1 0\n7d1\t% invariant form\n1 0 0 0 0 0 0 \n7d1\t% invariant form\n0 0 1 0 0 0 0 \n7x0\t% invariant form\n 0\n 0 1\n 0 0 0\n 0 1 0 1\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n7x0\t% invariant form\n  0\n  1 0\n  1 0 0\n -1 0 0 0\n  0 0 0 0 0\n  0 0 0 0 0 0\n  0 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0  0\n 0 0 0 0  1 0\n 0 0 0 0 -1 1 0\n7d1\t% invariant form\n0 0 0 0 1 1 1 \n7x0\t% invariant form\n 0\n 0  1\n 0  1  0\n 0 -1 -1 1\n 0  0  0 0 0\n 0  0  0 0 0 0\n 0  0  0 0 0 0 0\n2^5  * 3^1   = 96 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        96,
+        7,
+        "1,1,2,2,2,12,12"
+      ],
+      "order": 96,
+      "fdim": 7,
+      "raw": "#g5 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_kgqe63nr.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 1  0 0  0 0  0  0\n 0 -1 0  0 0  0  0\n 0  0 0  0 0 -1  1\n 0  0 0 -1 0  0  0\n 0  0 0  0 1  0 -1\n 0  0 1  0 0  1  0\n 0  0 0  0 0  0 -1\n7\t% generator\n 1 0 0 0  0  0  0\n 0 1 0 0  0  0  0\n 0 0 0 0  0 -1  1\n 0 0 0 1  0  0 -1\n 0 0 0 0 -1  0  0\n 0 0 1 0  0  1  0\n 0 0 0 0  0  0 -1\n7\t% generator\n 1 0 0 0 0  0  0\n 0 1 0 0 0  0  0\n 0 0 0 0 0 -1  1\n 0 0 0 1 0  0 -1\n 0 0 0 0 1  0 -1\n 0 0 1 0 0  1  0\n 0 0 0 0 0  0 -1\n7\t% generator\n 1 0 0 0 0  0  0\n 0 1 0 0 0  0  0\n 0 0 1 0 0  1  1\n 0 0 0 1 0  0 -1\n 0 0 0 0 1  0 -1\n 0 0 0 0 0 -1  0\n 0 0 0 0 0  0 -1\n7d1\t% invariant form\n0 0 0 0 0 0 1 \n7d1\t% invariant form\n0 1 0 0 0 0 0 \n7d1\t% invariant form\n1 0 0 0 0 0 0 \n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0  2\n 0 0 0 0  0 0\n 0 0 0 0 -1 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0  2\n 0 0 0  0 0\n 0 0 0  0 0 0\n 0 0 0 -1 0 0 0\n7x0\t% invariant form\n 0\n 0  0\n 0  0 0\n 0 -2 0 0\n 0  0 0 0 0\n 0  0 0 0 0 0\n 0  1 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 2\n 0 0 0 0\n 0 0 0 0 0\n 0 0 1 0 0 2\n 0 0 1 0 0 0 0\n2^5  * 3^1   = 96 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        96,
+        7,
+        "1,1,2,2,2,12,12"
+      ],
+      "order": 96,
+      "fdim": 7,
+      "raw": "#g5 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_3kosi9_u.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 1 0 0 0  0  0  0\n 0 0 0 1  0  0  0\n 0 0 1 0  0  0  0\n 0 1 0 0  0  0  0\n 0 0 0 0  0 -1 -1\n 0 0 0 0  0 -1  0\n 0 0 0 0 -1  1  0\n7\t% generator\n 1 0 0 0  0 0 0\n 0 0 0 1  0 0 0\n 0 0 1 0  0 0 0\n 0 1 0 0  0 0 0\n 0 0 0 0  1 0 0\n 0 0 0 0  1 0 1\n 0 0 0 0 -1 1 0\n7\t% generator\n 1 0 0 0 0 0 0\n 0 0 0 1 0 0 0\n 0 0 1 0 0 0 0\n 0 1 0 0 0 0 0\n 0 0 0 0 1 0 0\n 0 0 0 0 0 1 0\n 0 0 0 0 0 0 1\n7\t% generator\n 1  0 0 0 0 0 0\n 0 -1 0 0 0 0 0\n 0  0 0 1 0 0 0\n 0  0 1 0 0 0 0\n 0  0 0 0 1 0 0\n 0  0 0 0 0 1 0\n 0  0 0 0 0 0 1\n7d1\t% invariant form\n1 0 0 0 0 0 0 \n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 1 0\n 0 0 0 0 1 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0  0\n 0 0 0 0 1 -1 0\n7x0\t% invariant form\n  0\n  0 0\n  0 0 0\n  0 0 0 0\n -1 0 0 0 0\n  1 0 0 0 0 0\n  1 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0  0\n 0  1 0\n 0 -1 1 0\n 0  0 0 0 0\n 0  0 0 0 0 0\n 0  0 0 0 0 0 0\n7d1\t% invariant form\n0 1 1 1 0 0 0 \n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0 1\n 0 0 0 0 0 1\n 0 0 0 0 0 1 1\n2^5  * 3^1   = 96 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        96,
+        7,
+        "1,2,2,2,2,12,12"
+      ],
+      "order": 96,
+      "fdim": 7,
+      "raw": "#g5 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_vc3uisd0.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 1  0 0  0  0  0 0\n 0  0 0 -1  0  0 1\n 0  0 1  0  0  0 0\n 0 -1 0  0  0  0 1\n 0  0 0  0  0 -1 0\n 0  0 0  0 -1  0 0\n 0  0 0  0  0  0 1\n7\t% generator\n 1 0  0 0  0  0 0\n 0 1  1 0  0  0 0\n 0 0 -1 0  0  0 0\n 0 0 -1 1  0  0 0\n 0 0  0 0  0 -1 0\n 0 0  0 0 -1  0 0\n 0 0  0 0  0  0 1\n7\t% generator\n 1 0 0 0  0  0 0\n 0 1 0 0  0  0 0\n 0 0 1 0  0  0 0\n 0 0 0 1  0  0 0\n 0 0 0 0  0 -1 0\n 0 0 0 0 -1  0 0\n 0 0 0 0  0  0 1\n7\t% generator\n 1 0 0 0  0 0  0\n 0 1 0 0  1 0  0\n 0 0 1 0  0 0  0\n 0 0 0 1 -1 1 -1\n 0 0 0 0  0 0 -1\n 0 0 0 0  1 0  0\n 0 0 0 0  0 1  0\n7d1\t% invariant form\n1 0 0 0 0 0 0 \n7d1\t% invariant form\n0 0 1 0 0 0 0 \n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0  0\n 0 0 0 0  1 0\n 0 0 0 0 -1 1 0\n7d1\t% invariant form\n0 0 0 0 1 1 1 \n7x0\t% invariant form\n  0\n  1 0\n  1 0 0\n -1 0 0 0\n  1 0 0 0 0\n -1 0 0 0 0 0\n  0 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0  1\n 0  0 0\n 0  1 0  1\n 0  0 0  0 0\n 0  0 0  0 0 0\n 0 -1 0 -1 0 0 1\n7x0\t% invariant form\n 0\n 0  1\n 0  1  0\n 0 -1 -1  1\n 0  1  1 -1  0\n 0 -1 -1  1 -1 0\n 0  0  0  0  0 0 -1\n2^5  * 3^1   = 96 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        96,
+        7,
+        "1,2,2,2,2,12,12"
+      ],
+      "order": 96,
+      "fdim": 7,
+      "raw": "#g5 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_2v7nwit_.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 1 0  0 0 0  0  0\n 0 1  0 0 0  0 -1\n 0 0 -1 0 0  0  0\n 0 0  0 0 0 -1  1\n 0 0  0 0 1  0 -1\n 0 0  0 1 0  1  0\n 0 0  0 0 0  0 -1\n7\t% generator\n 1  0 0 0 0  0  0\n 0 -1 0 0 0  0  0\n 0  0 1 0 0  0 -1\n 0  0 0 0 0 -1  1\n 0  0 0 0 1  0 -1\n 0  0 0 1 0  1  0\n 0  0 0 0 0  0 -1\n7\t% generator\n 1 0 0 0 0  0  0\n 0 1 0 0 0  0 -1\n 0 0 1 0 0  0 -1\n 0 0 0 0 0 -1  1\n 0 0 0 0 1  0 -1\n 0 0 0 1 0  1  0\n 0 0 0 0 0  0 -1\n7\t% generator\n 1 0 0 0 0  0  0\n 0 1 0 0 0  0 -1\n 0 0 1 0 0  0 -1\n 0 0 0 1 0  1  1\n 0 0 0 0 1  0 -1\n 0 0 0 0 0 -1  0\n 0 0 0 0 0  0 -1\n7d1\t% invariant form\n0 0 0 0 0 0 1 \n7d1\t% invariant form\n1 0 0 0 0 0 0 \n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0  2\n 0 0 0 0  0 0\n 0 0 0 0 -1 0 0\n7x0\t% invariant form\n 0\n 0  2\n 0  0 0\n 0  0 0 0\n 0  0 0 0 0\n 0  0 0 0 0 0\n 0 -1 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0  2\n 0 0  0 0\n 0 0  0 0 0\n 0 0  0 0 0 0\n 0 0 -1 0 0 0 0\n7x0\t% invariant form\n  0\n  0 0\n  0 0 0\n  0 0 0 0\n -2 0 0 0 0\n  0 0 0 0 0 0\n  1 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 2\n 0 0 0 0 0\n 0 0 0 1 0 2\n 0 0 0 1 0 0 0\n2^5  * 3^1   = 96 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        96,
+        7,
+        "1,2,2,2,2,6,12"
+      ],
+      "order": 96,
+      "fdim": 7,
+      "raw": "#g5 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_2padifmg.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 1  0  0 0  0  0 0\n 0  0 -1 0  0  0 0\n 0 -1  0 0  0  0 0\n 0  0  0 0  0  0 1\n 0  0  0 0  0 -1 0\n 0  0  0 0 -1  0 0\n 0  0  0 1  0  0 0\n7\t% generator\n 1 0 0 0  0  0 0\n 0 1 0 0  0  0 0\n 0 0 1 0  0  0 0\n 0 0 0 0  0  0 1\n 0 0 0 0  0 -1 0\n 0 0 0 0 -1  0 0\n 0 0 0 1  0  0 0\n7\t% generator\n 1 0 0  0 0  0 0\n 0 1 0  0 0  0 0\n 0 0 1  0 0  0 0\n 0 0 0  1 0  0 0\n 0 0 0  1 0  1 1\n 0 0 0 -1 0 -1 0\n 0 0 0  0 1  1 0\n7\t% generator\n 1 0 0 0  0 0 0\n 0 1 0 0  0 0 0\n 0 0 1 0  0 0 0\n 0 0 0 1  0 0 0\n 0 0 0 0  1 0 0\n 0 0 0 0 -1 0 1\n 0 0 0 0  1 1 0\n7d1\t% invariant form\n1 0 0 0 0 0 0 \n7x0\t% invariant form\n 0\n 0 0\n 0 1 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n7x0\t% invariant form\n  0\n  1 0\n -1 0 0\n  0 0 0 0\n  0 0 0 0 0\n  0 0 0 0 0 0\n  0 0 0 0 0 0 0\n7d1\t% invariant form\n0 1 1 0 0 0 0 \n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 1 0\n 0 0 0 0 1  0\n 0 0 0 0 0 -1 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0  0\n 0 0 0 1 -1 0\n 0 0 0 1 -1 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 1\n 0 0 0 0 1\n 0 0 0 0 1 1\n 0 0 0 0 0 0 1\n2^5  * 3^1   = 96 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        96,
+        7,
+        "1,2,2,2,2,6,12"
+      ],
+      "order": 96,
+      "fdim": 7,
+      "raw": "#g6 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_6417t045.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 1 0 0 0  0  0 0\n 0 0 1 0  0  0 0\n 0 1 0 0  0  0 0\n 0 0 0 0  0  0 1\n 0 0 0 0  0 -1 0\n 0 0 0 0 -1  0 0\n 0 0 0 1  0  0 0\n7\t% generator\n 1  0  0 0  0  0 0\n 0 -1  0 0  0  0 0\n 0  0 -1 0  0  0 0\n 0  0  0 0  0  0 1\n 0  0  0 0  0 -1 0\n 0  0  0 0 -1  0 0\n 0  0  0 1  0  0 0\n7\t% generator\n 1 0 0 0  0  0 0\n 0 1 0 0  0  0 0\n 0 0 1 0  0  0 0\n 0 0 0 0  0  0 1\n 0 0 0 0  0 -1 0\n 0 0 0 0 -1  0 0\n 0 0 0 1  0  0 0\n7\t% generator\n 1 0 0  0  0  0  0\n 0 1 0  0  0  0  0\n 0 0 1  0  0  0  0\n 0 0 0 -1  0  0  0\n 0 0 0  1  0 -1  1\n 0 0 0 -1 -1  0 -1\n 0 0 0  0  0  0 -1\n7\t% generator\n 1 0 0 0  0  0 0\n 0 1 0 0  0  0 0\n 0 0 1 0  0  0 0\n 0 0 0 0  0  0 1\n 0 0 0 1  1  0 0\n 0 0 0 0 -1  0 0\n 0 0 0 0 -1 -1 0\n7d1\t% invariant form\n1 0 0 0 0 0 0 \n7x0\t% invariant form\n 0\n 0  0\n 0 -1 0\n 0  0 0 0\n 0  0 0 0 0\n 0  0 0 0 0 0\n 0  0 0 0 0 0 0\n7d1\t% invariant form\n0 1 1 0 0 0 0 \n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0  0\n 0 0 0 1  1 0\n 0 0 0 0 -1 0 0\n7x0\t% invariant form\n  0\n  0 0\n  0 0 0\n -1 0 0 0\n -1 0 0 0 0\n  1 0 0 0 0 0\n -1 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 1  0\n 0 0 0 0 -1  0\n 0 0 0 1  0 -1 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 1\n 0 0 0 0 1\n 0 0 0 0 1 1\n 0 0 0 0 0 0 1\n2^5  * 3^1   = 96 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        96,
+        7,
+        "1,2,2,2,4,12,12"
+      ],
+      "order": 96,
+      "fdim": 7,
+      "raw": "#g5 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_yininbpv.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 1  0  0 0 0  0  0\n 0  0 -1 0 0  0  1\n 0 -1  0 0 0  0 -1\n 0  0  0 0 0 -1  1\n 0  0  0 0 1  0 -1\n 0  0  0 1 0  1  0\n 0  0  0 0 0  0 -1\n7\t% generator\n 1 0 0 0  0  0  0\n 0 1 0 0  0  0  1\n 0 0 1 0  0  0 -1\n 0 0 0 0  0 -1  1\n 0 0 0 0 -1  0  0\n 0 0 0 1  0  1  0\n 0 0 0 0  0  0 -1\n7\t% generator\n 1 0 0 0 0  0  0\n 0 1 0 0 0  0  1\n 0 0 1 0 0  0 -1\n 0 0 0 0 0 -1  1\n 0 0 0 0 1  0 -1\n 0 0 0 1 0  1  0\n 0 0 0 0 0  0 -1\n7\t% generator\n 1 0 0 0 0  0  0\n 0 1 0 0 0  0  1\n 0 0 1 0 0  0 -1\n 0 0 0 1 0  1  1\n 0 0 0 0 1  0 -1\n 0 0 0 0 0 -1  0\n 0 0 0 0 0  0 -1\n7d1\t% invariant form\n0 0 0 0 0 0 1 \n7d1\t% invariant form\n1 0 0 0 0 0 0 \n7x0\t% invariant form\n 0\n 0 1\n 0 1 1\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n7x0\t% invariant form\n  0\n  1 0\n -1 0 0\n  0 0 0 0\n  0 0 0 0 0\n  0 0 0 0 0 0\n  1 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0  2\n 0 0 0 0  0 0\n 0 0 0 0 -1 0 0\n7x0\t% invariant form\n 0\n 0  1\n 0 -1  1\n 0  0  0 0\n 0  0  0 0 0\n 0  0  0 0 0 0\n 0  1 -1 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 2\n 0 0 0 0 0\n 0 0 0 1 0 2\n 0 0 0 1 0 0 0\n2^5  * 3^1   = 96 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        96,
+        7,
+        "1,2,2,2,4,12,12"
+      ],
+      "order": 96,
+      "fdim": 7,
+      "raw": "#g5 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_ydwubu1f.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 1  0  0  0 0 0 0\n 0  0 -1 -1 0 0 0\n 0  0  1  0 0 0 0\n 0 -1 -1  0 0 0 0\n 0  0  0  0 0 0 1\n 0  0  0  0 0 1 0\n 0  0  0  0 1 0 0\n7\t% generator\n 1  0 0 0 0 0 0\n 0  1 0 0 0 0 0\n 0 -1 0 1 0 0 0\n 0  1 1 0 0 0 0\n 0  0 0 0 0 0 1\n 0  0 0 0 0 1 0\n 0  0 0 0 1 0 0\n7\t% generator\n 1 0 0 0 0 0 0\n 0 1 0 0 0 0 0\n 0 0 1 0 0 0 0\n 0 0 0 1 0 0 0\n 0 0 0 0 0 0 1\n 0 0 0 0 0 1 0\n 0 0 0 0 1 0 0\n7\t% generator\n 1 0 0 0  0  0  0\n 0 1 0 0  1 -1  1\n 0 0 1 0 -1  1 -1\n 0 0 0 1  0  0  0\n 0 0 0 0  0  1  0\n 0 0 0 0  0  0  1\n 0 0 0 0 -1  0  0\n7d1\t% invariant form\n1 0 0 0 0 0 0 \n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 1 1 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0  0\n 0 0 0 0  1 0\n 0 0 0 0 -1 1 0\n7d1\t% invariant form\n0 0 0 0 1 1 1 \n7x0\t% invariant form\n 0\n 0 1\n 0 1 1\n 0 0 0 1\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n7x0\t% invariant form\n  0\n  1 0\n -1 0 0\n -1 0 0 0\n  1 0 0 0 0\n -1 0 0 0 0 0\n  1 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0  1\n 0 -1  1\n 0 -1  1  1\n 0  1 -1 -1 0\n 0 -1  1  1 0 0\n 0  1 -1 -1 0 0 0\n2^5  * 3^1   = 96 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        96,
+        7,
+        "1,2,2,2,4,12,12"
+      ],
+      "order": 96,
+      "fdim": 7,
+      "raw": "#g5 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_v7qsdqoh.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 1  0  0 0 0  0  0\n 0  0 -1 0 0  0  1\n 0 -1  0 0 0  0 -1\n 0  0  0 0 0 -1  1\n 0  0  0 0 1  0 -1\n 0  0  0 1 0  1  0\n 0  0  0 0 0  0 -1\n7\t% generator\n 1 0 0 0 0  0  0\n 0 0 1 0 0  0  0\n 0 1 0 0 0  0  0\n 0 0 0 0 0 -1  1\n 0 0 0 0 1  0 -1\n 0 0 0 1 0  1  0\n 0 0 0 0 0  0 -1\n7\t% generator\n 1 0 0 0 0  0  0\n 0 1 0 0 0  0  1\n 0 0 1 0 0  0 -1\n 0 0 0 0 0 -1  1\n 0 0 0 0 1  0 -1\n 0 0 0 1 0  1  0\n 0 0 0 0 0  0 -1\n7\t% generator\n 1 0 0 0 0  0  0\n 0 1 0 0 0  0  1\n 0 0 1 0 0  0 -1\n 0 0 0 1 0  1  1\n 0 0 0 0 1  0 -1\n 0 0 0 0 0 -1  0\n 0 0 0 0 0  0 -1\n7d1\t% invariant form\n0 0 0 0 0 0 1 \n7d1\t% invariant form\n1 0 0 0 0 0 0 \n7x0\t% invariant form\n 0\n 0 1\n 0 1 1\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0  2\n 0 0 0 0  0 0\n 0 0 0 0 -1 0 0\n7x0\t% invariant form\n  0\n  0 0\n  0 0 0\n  0 0 0 0\n -2 0 0 0 0\n  0 0 0 0 0 0\n  1 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0  1\n 0 -1  1\n 0  0  0 0\n 0  0  0 0 0\n 0  0  0 0 0 0\n 0  1 -1 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 2\n 0 0 0 0 0\n 0 0 0 1 0 2\n 0 0 0 1 0 0 0\n2^5  * 3^1   = 96 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        96,
+        7,
+        "1,2,2,2,4,12,12"
+      ],
+      "order": 96,
+      "fdim": 7,
+      "raw": "#g5 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_zdblx6_x.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 1 0  0 0  0  0  0\n 0 0 -1 1  0  0  0\n 0 0  1 0  0  0  0\n 0 1  1 0  0  0  0\n 0 0  0 0  0  0 -1\n 0 0  0 0  0 -1  0\n 0 0  0 0 -1  0  0\n7\t% generator\n 1  0  0  0 0 0 0\n 0  1  0  0 0 0 0\n 0 -1  0 -1 0 0 0\n 0 -1 -1  0 0 0 0\n 0  0  0  0 0 0 1\n 0  0  0  0 0 1 0\n 0  0  0  0 1 0 0\n7\t% generator\n 1 0 0 0 0 0 0\n 0 1 0 0 0 0 0\n 0 0 1 0 0 0 0\n 0 0 0 1 0 0 0\n 0 0 0 0 0 0 1\n 0 0 0 0 0 1 0\n 0 0 0 0 1 0 0\n7\t% generator\n 1 0 0 0  0  0  0\n 0 1 0 0  1 -1  1\n 0 0 1 0  0  0  0\n 0 0 0 1 -1  1 -1\n 0 0 0 0  0  1  0\n 0 0 0 0  0  0  1\n 0 0 0 0 -1  0  0\n7d1\t% invariant form\n1 0 0 0 0 0 0 \n7x0\t% invariant form\n 0\n 0 0\n 0 1 0\n 0 0 1 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n7x0\t% invariant form\n  0\n  1 0\n -1 0 0\n  1 0 0 0\n  0 0 0 0 0\n  0 0 0 0 0 0\n  0 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0  0\n 0 0 0 0  1 0\n 0 0 0 0 -1 1 0\n7d1\t% invariant form\n0 0 0 0 1 1 1 \n7x0\t% invariant form\n 0\n 0 1\n 0 0 1\n 0 1 0 1\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0  1\n 0  1  1\n 0 -1 -1  1\n 0  1  1 -1 0\n 0 -1 -1  1 0 0\n 0  1  1 -1 0 0 0\n2^5  * 3^1   = 96 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        96,
+        7,
+        "1,2,2,2,2,6,24"
+      ],
+      "order": 96,
+      "fdim": 7,
+      "raw": "#g6 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_wh1okqvd.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 1 0 0  0 0 0  0\n 0 0 1  0 0 0  0\n 0 1 0  0 0 0  0\n 0 0 0  0 0 0 -1\n 0 0 0  0 0 1  0\n 0 0 0  0 1 0  0\n 0 0 0 -1 0 0  0\n7\t% generator\n 1  0  0  0 0 0  0\n 0 -1  0  0 0 0  0\n 0  0 -1  0 0 0  0\n 0  0  0  0 0 0 -1\n 0  0  0  0 0 1  0\n 0  0  0  0 1 0  0\n 0  0  0 -1 0 0  0\n7\t% generator\n 1 0 0 0  0  0 0\n 0 1 0 0  0  0 0\n 0 0 1 0  0  0 0\n 0 0 0 0  0  0 1\n 0 0 0 0  0 -1 0\n 0 0 0 0 -1  0 0\n 0 0 0 1  0  0 0\n7\t% generator\n 1 0 0  0  0  0  0\n 0 1 0  0  0  0  0\n 0 0 1  0  0  0  0\n 0 0 0 -1  0  0  0\n 0 0 0  1  0 -1  1\n 0 0 0 -1 -1  0 -1\n 0 0 0  0  0  0 -1\n7\t% generator\n 1 0 0 0  0  0 0\n 0 1 0 0  0  0 0\n 0 0 1 0  0  0 0\n 0 0 0 0  0  0 1\n 0 0 0 1  1  0 0\n 0 0 0 0 -1  0 0\n 0 0 0 0 -1 -1 0\n7x0\t% invariant form\n 0\n 0 0\n 0 1 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n7d1\t% invariant form\n1 0 0 0 0 0 0 \n7d1\t% invariant form\n0 1 1 0 0 0 0 \n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0  0\n 0 0 0 1  1 0\n 0 0 0 0 -1 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 1  0\n 0 0 0 0 -1  0\n 0 0 0 1  0 -1 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 1\n 0 0 0 0 1\n 0 0 0 0 1 1\n 0 0 0 0 0 0 1\n7x0\t% invariant form\n 0\n 0  0\n 0  0  0\n 0 -1  1 0\n 0 -1  1 0 0\n 0  1 -1 0 0 0\n 0 -1  1 0 0 0 0\n2^5  * 3^1   = 96 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        96,
+        7,
+        "1,2,2,2,2,6,24"
+      ],
+      "order": 96,
+      "fdim": 7,
+      "raw": "#g5 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_0hdhxaid.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 0 0 1 0 0 0 0\n 0 0 0 1 0 0 0\n 1 0 0 0 0 0 0\n 0 1 0 0 0 0 0\n 0 0 0 0 0 0 1\n 0 0 0 0 0 1 0\n 0 0 0 0 1 0 0\n7\t% generator\n 1  0 0  0 0 0 0\n 0  0 0 -1 0 0 0\n 0  0 1  0 0 0 0\n 0 -1 0  0 0 0 0\n 0  0 0  0 0 0 1\n 0  0 0  0 0 1 0\n 0  0 0  0 1 0 0\n7\t% generator\n 1 0 0 0 0 0 0\n 0 1 0 0 0 0 0\n 0 0 1 0 0 0 0\n 0 0 0 1 0 0 0\n 0 0 0 0 0 0 1\n 0 0 0 0 0 1 0\n 0 0 0 0 1 0 0\n7\t% generator\n 1 0 0 0  0 0 0\n 0 1 0 0  0 0 0\n 0 0 1 0  0 0 0\n 0 0 0 1  0 0 0\n 0 0 0 0 -1 0 0\n 0 0 0 0  0 0 1\n 0 0 0 0  0 1 0\n7x0\t% invariant form\n 0\n 0 0\n 1 0 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 1 0 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n7d1\t% invariant form\n0 1 0 1 0 0 0 \n7d1\t% invariant form\n1 0 1 0 0 0 0 \n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0  0\n 0 0 0 0  1 0\n 0 0 0 0 -1 1 0\n7d1\t% invariant form\n0 0 0 0 1 1 1 \n7x0\t% invariant form\n  0\n  1  0\n  0 -1 0\n -1  0 1 0\n  0  0 0 0 0\n  0  0 0 0 0 0\n  0  0 0 0 0 0 0\n2^5  * 3^1   = 96 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        96,
+        7,
+        "1,1,1,1,1,6,12"
+      ],
+      "order": 96,
+      "fdim": 7,
+      "raw": "#g6 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_2x82dqyf.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 0  0 1  0 0 0  0\n 0 -1 0  0 0 0  0\n 1  0 0  0 0 0  0\n 0  0 0  0 0 0 -1\n 0  0 0  0 0 1  0\n 0  0 0  0 1 0  0\n 0  0 0 -1 0 0  0\n7\t% generator\n 1  1 0 0  0  0 0\n 0 -1 0 0  0  0 0\n 0 -1 1 0  0  0 0\n 0  0 0 0  0  0 1\n 0  0 0 0  0 -1 0\n 0  0 0 0 -1  0 0\n 0  0 0 1  0  0 0\n7\t% generator\n 1 0 0 0  0  0 0\n 0 1 0 0  0  0 0\n 0 0 1 0  0  0 0\n 0 0 0 0  0  0 1\n 0 0 0 0  0 -1 0\n 0 0 0 0 -1  0 0\n 0 0 0 1  0  0 0\n7\t% generator\n 1 0 0  0  0  0  0\n 0 1 0  0  0  0  0\n 0 0 1  0  0  0  0\n 0 0 0 -1  0  0  0\n 0 0 0  1  0 -1  1\n 0 0 0 -1 -1  0 -1\n 0 0 0  0  0  0 -1\n7\t% generator\n 1 0 0 0  0  0 0\n 0 1 0 0  0  0 0\n 0 0 1 0  0  0 0\n 0 0 0 0  0  0 1\n 0 0 0 1  1  0 0\n 0 0 0 0 -1  0 0\n 0 0 0 0 -1 -1 0\n7d1\t% invariant form\n0 1 0 0 0 0 0 \n7x0\t% invariant form\n 1\n 0 0\n 1 0 1\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0  0\n 0 0 0 1  1 0\n 0 0 0 0 -1 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 1  0\n 0 0 0 0 -1  0\n 0 0 0 1  0 -1 0\n7x0\t% invariant form\n  1\n  1  0\n -1 -1 1\n  0  0 0 0\n  0  0 0 0 0\n  0  0 0 0 0 0\n  0  0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 1\n 0 0 0 0 1\n 0 0 0 0 1 1\n 0 0 0 0 0 0 1\n7x0\t% invariant form\n  0\n  0  0\n  0  0  0\n -1 -1  1 0\n -1 -1  1 0 0\n  1  1 -1 0 0 0\n -1 -1  1 0 0 0 0\n2^5  * 3^1   = 96 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        96,
+        7,
+        "1,1,1,1,1,6,12"
+      ],
+      "order": 96,
+      "fdim": 7,
+      "raw": "#g5 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_ltfetgst.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 0 0 1 0 0 0  0\n 0 0 0 1 0 0 -1\n 1 0 0 0 0 0  0\n 0 1 0 0 0 0 -1\n 0 0 0 0 0 1  0\n 0 0 0 0 1 0  0\n 0 0 0 0 0 0 -1\n7\t% generator\n 1  0 0  0  0  0 0\n 0  0 0 -1  0  0 1\n 0  0 1  0  0  0 0\n 0 -1 0  0  0  0 1\n 0  0 0  0  0 -1 0\n 0  0 0  0 -1  0 0\n 0  0 0  0  0  0 1\n7\t% generator\n 1 0 0 0  0  0 0\n 0 1 0 0  0  0 0\n 0 0 1 0  0  0 0\n 0 0 0 1  0  0 0\n 0 0 0 0  0 -1 0\n 0 0 0 0 -1  0 0\n 0 0 0 0  0  0 1\n7\t% generator\n 1 0 0 0  0 0  0\n 0 1 0 0  1 0  0\n 0 0 1 0  0 0  0\n 0 0 0 1 -1 1 -1\n 0 0 0 0  0 0 -1\n 0 0 0 0  1 0  0\n 0 0 0 0  0 1  0\n7x0\t% invariant form\n 0\n 0 0\n 1 0 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n7d1\t% invariant form\n1 0 1 0 0 0 0 \n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0  0\n 0 0 0 0  1 0\n 0 0 0 0 -1 1 0\n7d1\t% invariant form\n0 0 0 0 1 1 1 \n7x0\t% invariant form\n 0\n 0  1\n 0  0 0\n 0  1 0  1\n 0  0 0  0 0\n 0  0 0  0 0 0\n 0 -1 0 -1 0 0 1\n7x0\t% invariant form\n  0\n  1  0\n  0 -1  0\n -1  0  1 0\n  1  0 -1 0 0\n -1  0  1 0 0 0\n  0  0  0 0 0 0 0\n7x0\t% invariant form\n 0\n 0  1\n 0  0 0\n 0 -1 0  1\n 0  1 0 -1  0\n 0 -1 0  1 -1 0\n 0  0 0  0  0 0 -1\n2^5  * 3^1   = 96 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        96,
+        7,
+        "1,1,1,1,1,6,12"
+      ],
+      "order": 96,
+      "fdim": 7,
+      "raw": "#g5 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_ubwadzc1.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n  0 -1 0 0 0  0  0\n -1  0 0 0 0  0  0\n  0  0 0 0 0 -1  1\n  0  0 0 1 0  0 -1\n  0  0 0 0 1  0 -1\n  0  0 1 0 0  1  0\n  0  0 0 0 0  0 -1\n7\t% generator\n 1 0 0 0  0  0  0\n 0 1 0 0  0  0  0\n 0 0 0 0  0 -1  1\n 0 0 0 1  0  0 -1\n 0 0 0 0 -1  0  0\n 0 0 1 0  0  1  0\n 0 0 0 0  0  0 -1\n7\t% generator\n 1 0 0 0 0  0  0\n 0 1 0 0 0  0  0\n 0 0 0 0 0 -1  1\n 0 0 0 1 0  0 -1\n 0 0 0 0 1  0 -1\n 0 0 1 0 0  1  0\n 0 0 0 0 0  0 -1\n7\t% generator\n 1 0 0 0 0  0  0\n 0 1 0 0 0  0  0\n 0 0 1 0 0  1  1\n 0 0 0 1 0  0 -1\n 0 0 0 0 1  0 -1\n 0 0 0 0 0 -1  0\n 0 0 0 0 0  0 -1\n7d1\t% invariant form\n0 0 0 0 0 0 1 \n7x0\t% invariant form\n 0\n 1 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n7d1\t% invariant form\n1 1 0 0 0 0 0 \n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0  2\n 0 0 0 0  0 0\n 0 0 0 0 -1 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0  2\n 0 0 0  0 0\n 0 0 0  0 0 0\n 0 0 0 -1 0 0 0\n7x0\t% invariant form\n  0\n  0  0\n  0  0 0\n -2  2 0 0\n  0  0 0 0 0\n  0  0 0 0 0 0\n  1 -1 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 2\n 0 0 0 0\n 0 0 0 0 0\n 0 0 1 0 0 2\n 0 0 1 0 0 0 0\n2^5  * 3^1   = 96 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        96,
+        7,
+        "1,1,1,1,1,6,12"
+      ],
+      "order": 96,
+      "fdim": 7,
+      "raw": "#g6 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_g3n5ysxt.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 0 -1 1  0 0 0  0\n 0  1 0  0 0 0  0\n 1  1 0  0 0 0  0\n 0  0 0  0 0 0 -1\n 0  0 0  0 0 1  0\n 0  0 0  0 1 0  0\n 0  0 0 -1 0 0  0\n7\t% generator\n -1 0 0  0 0 0  0\n  1 0 1  0 0 0  0\n  1 1 0  0 0 0  0\n  0 0 0  0 0 0 -1\n  0 0 0  0 0 1  0\n  0 0 0  0 1 0  0\n  0 0 0 -1 0 0  0\n7\t% generator\n 1 0 0 0  0  0 0\n 0 1 0 0  0  0 0\n 0 0 1 0  0  0 0\n 0 0 0 0  0  0 1\n 0 0 0 0  0 -1 0\n 0 0 0 0 -1  0 0\n 0 0 0 1  0  0 0\n7\t% generator\n 1 0 0  0  0  0  0\n 0 1 0  0  0  0  0\n 0 0 1  0  0  0  0\n 0 0 0 -1  0  0  0\n 0 0 0  1  0 -1  1\n 0 0 0 -1 -1  0 -1\n 0 0 0  0  0  0 -1\n7\t% generator\n 1 0 0 0  0  0 0\n 0 1 0 0  0  0 0\n 0 0 1 0  0  0 0\n 0 0 0 0  0  0 1\n 0 0 0 1  1  0 0\n 0 0 0 0 -1  0 0\n 0 0 0 0 -1 -1 0\n7x0\t% invariant form\n 0\n 0 0\n 1 1 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n7x0\t% invariant form\n  0\n -1 0\n  1 0 0\n  0 0 0 0\n  0 0 0 0 0\n  0 0 0 0 0 0\n  0 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0  0\n 0 0 0 1  1 0\n 0 0 0 0 -1 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 1  0\n 0 0 0 0 -1  0\n 0 0 0 1  0 -1 0\n7x0\t% invariant form\n 1\n 1 1\n 0 0 1\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 1\n 0 0 0 0 1\n 0 0 0 0 1 1\n 0 0 0 0 0 0 1\n7x0\t% invariant form\n  0\n  0  0\n  0  0  0\n -1 -1  1 0\n -1 -1  1 0 0\n  1  1 -1 0 0 0\n -1 -1  1 0 0 0 0\n2^5  * 3^1   = 96 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        96,
+        7,
+        "1,1,1,1,2,6,12"
+      ],
+      "order": 96,
+      "fdim": 7,
+      "raw": "#g5 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_ug8075l5.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 0 0 1 0 0  0  0\n 0 0 0 1 0  0  0\n 1 0 0 0 0  0  0\n 0 1 0 0 0  0  0\n 0 0 0 0 0 -1  1\n 0 0 0 0 1  1  0\n 0 0 0 0 0  0 -1\n7\t% generator\n 1  0 0  0 0  0  1\n 0  0 0 -1 0  0  1\n 0  0 1  0 0  0 -1\n 0 -1 0  0 0  0 -1\n 0  0 0  0 0 -1  1\n 0  0 0  0 1  1  0\n 0  0 0  0 0  0 -1\n7\t% generator\n 1 0 0 0 0  0  1\n 0 1 0 0 0  0  1\n 0 0 1 0 0  0 -1\n 0 0 0 1 0  0 -1\n 0 0 0 0 0 -1  1\n 0 0 0 0 1  1  0\n 0 0 0 0 0  0 -1\n7\t% generator\n 1 0 0 0 0  0  1\n 0 1 0 0 0  0  1\n 0 0 1 0 0  0 -1\n 0 0 0 1 0  0 -1\n 0 0 0 0 1  1  1\n 0 0 0 0 0 -1  0\n 0 0 0 0 0  0 -1\n7d1\t% invariant form\n0 0 0 0 0 0 1 \n7x0\t% invariant form\n 1\n 0 0\n 1 0 1\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 1\n 0 0 0\n 0 1 0 1\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n7x0\t% invariant form\n  1\n  0 0\n -1 0  1\n  0 0  0 0\n  0 0  0 0 0\n  0 0  0 0 0 0\n  1 0 -1 0 0 0 0\n7x0\t% invariant form\n 0\n 0  1\n 0  0 0\n 0 -1 0  1\n 0  0 0  0 0\n 0  0 0  0 0 0\n 0  1 0 -1 0 0 0\n7x0\t% invariant form\n  0\n  1  0\n  0 -1  0\n -1  0  1  0\n  0  0  0  0 0\n  0  0  0  0 0 0\n  1  1 -1 -1 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0 2\n 0 0 0 0 1 2\n 0 0 0 0 1 0 0\n2^5  * 3^1   = 96 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        96,
+        7,
+        "1,1,1,1,2,6,12"
+      ],
+      "order": 96,
+      "fdim": 7,
+      "raw": "#g5 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_khxo4alr.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n  1  0  0 0 0  0  1\n -1  0 -1 0 0  0 -1\n -1 -1  0 0 0  0  0\n  0  0  0 1 0  0 -1\n  0  0  0 0 0 -1  1\n  0  0  0 0 1  1  0\n  0  0  0 0 0  0 -1\n7\t% generator\n  0  1 -1 0 0  0  0\n  0 -1  0 0 0  0  0\n -1 -1  0 0 0  0  0\n  0  0  0 1 0  0 -1\n  0  0  0 0 0 -1  1\n  0  0  0 0 1  1  0\n  0  0  0 0 0  0 -1\n7\t% generator\n 1 0 0 0 0  0  1\n 0 1 0 0 0  0 -1\n 0 0 1 0 0  0  0\n 0 0 0 1 0  0 -1\n 0 0 0 0 0 -1  1\n 0 0 0 0 1  1  0\n 0 0 0 0 0  0 -1\n7\t% generator\n 1 0 0 0 0  0  1\n 0 1 0 0 0  0 -1\n 0 0 1 0 0  0  0\n 0 0 0 1 0  0 -1\n 0 0 0 0 1  1  1\n 0 0 0 0 0 -1  0\n 0 0 0 0 0  0 -1\n7d1\t% invariant form\n0 0 0 0 0 0 1 \n7x0\t% invariant form\n 0\n 0 0\n 1 1 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n7x0\t% invariant form\n 1\n 1 1\n 0 0 1\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 0 0\n 0 0 0 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0  2\n 0 0 0  0 0\n 0 0 0  0 0 0\n 0 0 0 -1 0 0 0\n7x0\t% invariant form\n  0\n -1  0\n  1  0 0\n -1 -1 1 0\n  0  0 0 0 0\n  0  0 0 0 0 0\n  1  0 0 0 0 0 0\n7x0\t% invariant form\n  0\n  1  0\n  0  1  0\n -1 -1  1 0\n  0  0  0 0 0\n  0  0  0 0 0 0\n  0  1 -1 0 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0 2\n 0 0 0 0 1 2\n 0 0 0 0 1 0 0\n2^5  * 3^1   = 96 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    },
+    {
+      "sig": [
+        48,
+        7,
+        "1,2,4,4,4,12,24",
+        "T:[(-7, -1), (-5, 1), (-5, 1), (-5, 1), (-4, -1), (-4, -1), (-3, -1), (-2, -1), (-2, -1), (-2, -1), (-2, -1), (-1, 1), (-1, 1), (-1, 1), (-1, 1), (-1, 1), (-1, 1), (-1, 1), (-1, 1), (-1, 1), (-1, 1), (-1, 1), (0, -1), (0, -1), (0, 1), (0, 1), (1, -1), (1, -1), (1, -1), (1, -1), (1, -1), (1, -1), (1, -1), (1, -1), (1, -1), (1, -1), (1, -1), (2, 1), (2, 1), (2, 1), (2, 1), (3, 1), (4, 1), (4, 1), (5, -1), (5, -1), (5, -1), (7, 1)]|I:[(1, 6, 1), (1, 6, 1), (1, 6, 1), (2, 5, 2), (3, 4, 2), (3, 4, 2), (3, 4, 3), (3, 4, 3), (3, 4, 3), (3, 4, 3), (3, 4, 3), (3, 4, 3), (3, 4, 3), (3, 4, 3), (3, 4, 3), (4, 3, 2), (4, 3, 2), (4, 3, 3), (4, 3, 3), (4, 3, 3), (4, 3, 3), (4, 3, 3), (4, 3, 3), (4, 3, 3), (4, 3, 3), (4, 3, 3), (5, 2, 2), (6, 1, 1), (6, 1, 1), (6, 1, 1)]"
+      ],
+      "order": 48,
+      "fdim": 7,
+      "raw": "#g4 f7 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_d0hyvxyq.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 1 0  0  0  0  0  0\n 0 0 -1  1 -1  1 -1\n 0 1  1  0  0  0  0\n 0 0  0  0  0 -1  0\n 0 0  0  0  0  0 -1\n 0 0  0 -1  0  0  0\n 0 0  0  0 -1  0  0\n7\t% generator\n 1 0  0  0  0  0  0\n 0 1  1  1 -1  1 -1\n 0 0 -1  0  0  0  0\n 0 0  0  0  0 -1  0\n 0 0  0  0  0  0 -1\n 0 0  0 -1  0  0  0\n 0 0  0  0 -1  0  0\n7\t% generator\n 1 0 0  0  0  0  0\n 0 1 0  0  0  0  0\n 0 0 1  0  0  0  0\n 0 0 0  0  0  0 -1\n 0 0 0  0  0 -1  0\n 0 0 0  0 -1  0  0\n 0 0 0 -1  0  0  0\n7d1\t% invariant form\n1 0 0 0 0 0 0 \n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 1 0 0\n 0 0 0 0 1 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 0 0\n 0 0 0 0 1 0\n 0 0 0 1 0 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0 0\n 0 0 0 1 0\n 0 0 0 0 0 0\n 0 0 0 0 0 1 0\n7x0\t% invariant form\n  0\n  0 0\n  0 0 0\n -1 0 0 0\n -1 0 0 0 0\n  1 0 0 0 0 0\n  1 0 0 0 0 0 0\n7d1\t% invariant form\n0 0 0 1 1 1 1 \n7x0\t% invariant form\n 0\n 0  2\n 0  1 2\n 0  1 0 0\n 0 -1 0 0 0\n 0  1 0 0 0 0\n 0 -1 0 0 0 0 0\n2^4  * 3^1   = 48 % order of the group",
+      "source_family": "2-2;1,1;1;1;1"
+    }
+  ]
+}

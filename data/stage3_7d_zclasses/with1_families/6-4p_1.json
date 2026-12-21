@@ -1,0 +1,61 @@
+{
+  "symbol": "6-4';1",
+  "count": 5,
+  "groups": [
+    {
+      "sig": [
+        240,
+        3,
+        "1,6,30"
+      ],
+      "order": 240,
+      "fdim": 3,
+      "raw": "#g3 f3 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_eon9ozji.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 1 0  0 0  0 0  0\n 0 0  0 0  0 0  1\n 0 0  0 0 -1 0  0\n 0 0 -1 0  0 0  0\n 0 0  0 0 -1 1 -1\n 0 0 -1 1  0 0 -1\n 0 1 -1 0  1 0  0\n7\t% generator\n 1 0  0  0 0 0 0\n 0 1  0  0 0 0 0\n 0 1 -1  0 1 0 0\n 0 1  0 -1 0 1 0\n 0 0 -1  0 0 0 0\n 0 0  0 -1 0 0 0\n 0 0  1 -1 0 0 1\n7d1\t% invariant form\n1 0 0 0 0 0 0 \n7x0\t% invariant form\n 0\n 0 0\n 0 0  0\n 0 0  0 0\n 0 0  0 1 0\n 0 0 -1 0 0 0\n 0 1  0 0 0 0 0\n7x0\t% invariant form\n 0\n 0  3\n 0 -1  3\n 0 -1 -1  3\n 0  1 -1  0  3\n 0  1  0 -1 -1  3\n 0  0  1 -1  1 -1 3\n2^4  * 3^1  * 5^1   = 240 % order of the group",
+      "source_family": "6-4';1"
+    },
+    {
+      "sig": [
+        240,
+        3,
+        "1,6,30"
+      ],
+      "order": 240,
+      "fdim": 3,
+      "raw": "#g3 f3 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_l85x4lyi.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 1 0  0  0  0  0 0\n 0 0 -1  0  1  0 1\n 0 0  0 -1 -1  0 0\n 0 0 -1  0  1  0 0\n 0 0  0  0 -1  0 0\n 0 0  1 -1 -1 -1 0\n 0 1  0 -1  0  0 0\n7\t% generator\n 1  0  0  0 0  0 0\n 0  1 -1 -1 0  1 0\n 0  0  0  1 1  0 0\n 0  1  0 -1 0  0 0\n 0  0  1  1 0  0 0\n 0 -1  0  1 0 -1 1\n 0  0  0  1 0  0 0\n7d1\t% invariant form\n1 0 0 0 0 0 0 \n7x0\t% invariant form\n 0\n 0 0\n 0 0  0\n 0 1  1  0\n 0 0  1  0  0\n 0 0  1  1 -1 0\n 0 1 -1 -1  1 0 0\n7x0\t% invariant form\n 0\n 0 2\n 0 0  2\n 0 0  1  2\n 0 1  0  0 2\n 0 1  0  1 0  2\n 0 0 -1 -1 0 -1 2\n2^4  * 3^1  * 5^1   = 240 % order of the group",
+      "source_family": "6-4';1"
+    },
+    {
+      "sig": [
+        240,
+        3,
+        "1,6,30"
+      ],
+      "order": 240,
+      "fdim": 3,
+      "raw": "#g4 f3 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_8xn9x0ws.grp\n7\t% generator\n -1  0  0  0  0  0  0\n  0 -1  0  0  0  0  0\n  0  0 -1  0  0  0  0\n  0  0  0 -1  0  0  0\n  0  0  0  0 -1  0  0\n  0  0  0  0  0 -1  0\n  0  0  0  0  0  0 -1\n7\t% generator\n 1 0  0  0  0 0  0\n 0 0  0  0 -1 0  0\n 0 0  1  0 -1 0  0\n 0 0 -1  0  0 1  0\n 0 1  0  0 -1 0  0\n 0 0  0  0 -1 0 -1\n 0 0 -1 -1  1 0  0\n7\t% generator\n 1  0  0  0  0 0  0\n 0  1  0  0 -1 0  0\n 0  1  1  0  0 0  1\n 0  0 -1  0  0 0 -1\n 0  1  0  0  0 0  1\n 0  1  0 -1  0 0  1\n 0 -1 -1  0  0 1 -1\n7\t% generator\n 1 0  0 0 0 0  0\n 0 1  0 0 0 0  1\n 0 0 -1 0 0 0  0\n 0 0  1 1 0 0  0\n 0 0  0 0 1 0  1\n 0 0 -1 0 0 1  0\n 0 0  0 0 0 0 -1\n7d1\t% invariant form\n1 0 0 0 0 0 0 \n7x0\t% invariant form\n 0\n 0  1\n 0 -1 1\n 0  0 0 -1\n 0 -1 1  2 1\n 0  2 0 -1 0 -1\n 0  0 0  1 0  1 -1\n7x0\t% invariant form\n 0\n 0  3\n 0 -1  3\n 0 -1  1 2\n 0 -1  1 1  3\n 0  1 -1 0 -1 2\n 0  1  1 0  1 0 2\n2^4  * 3^1  * 5^1   = 240 % order of the group",
+      "source_family": "6-4';1"
+    },
+    {
+      "sig": [
+        240,
+        3,
+        "1,3,30"
+      ],
+      "order": 240,
+      "fdim": 3,
+      "raw": "#g4 f3 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_jgpmqo01.grp\n7\t% generator\n 0  0 -1 0 -1  0 0\n 0  1  1 1  1 -1 0\n 0  0  1 0  0  0 0\n 0  0 -1 0 -1  1 0\n 0 -1  0 0 -1  0 0\n 1  0  0 0 -1  0 1\n 0  0  0 0  0  0 1\n7\t% generator\n 1 -1 0 -1 -1  0  0\n 0  1 0  1  1  0 -1\n 0  1 0  1  1 -1  0\n 1 -1 1 -1 -1  0  1\n 0 -1 0 -1  0  0  0\n 1  0 0 -1  0  0  1\n 0  0 0  0  0  0  1\n7\t% generator\n 1 0  1 0 0 -1  1\n 0 1 -1 0 0  1 -1\n 0 0  0 0 0  1 -1\n 0 0  1 0 1 -1  1\n 0 0  1 1 0 -1  1\n 0 0  1 0 0  0  1\n 0 0  0 0 0  0  1\n7\t% generator\n 1 0 0 0 0 0  0\n 0 1 0 0 0 0  2\n 0 0 1 0 0 0  1\n 0 0 0 1 0 0 -1\n 0 0 0 0 1 0 -1\n 0 0 0 0 0 1 -1\n 0 0 0 0 0 0 -1\n7d1\t% invariant form\n0 0 0 0 0 0 1 \n7x0\t% invariant form\n  0\n  0  0\n -1 -1  0\n -1  0 -1  0\n -1  0  0  1  0\n  1 -1  1  0 -1 0\n  0  0 -1 -1  0 0 0\n7x0\t% invariant form\n  2\n  0 2\n  1 0  2\n  0 1  1  2\n  0 1  0  0 2\n -1 0 -1 -1 0  2\n  1 1  1  1 0 -1 0\n2^4  * 3^1  * 5^1   = 240 % order of the group",
+      "source_family": "6-4';1"
+    },
+    {
+      "sig": [
+        240,
+        3,
+        "1,3,30"
+      ],
+      "order": 240,
+      "fdim": 3,
+      "raw": "#g4 f3 % bravais group to /var/folders/ll/t39z_6853f50drxlwbdwdvq80000gn/T/bc_nu3ofafz.grp\n7\t% generator\n 0 0  0  0 0 -1 -1\n 0 1 -1  0 0  0 -1\n 1 0  0  0 0  1  0\n 0 1  0  0 0 -1 -1\n 0 0  1  0 0  0  0\n 0 0  0  0 1  1  1\n 0 1 -1 -1 0 -1 -1\n7\t% generator\n -1 0 0  0  0 0 0\n  0 1 0  0  0 0 0\n  0 0 1  0  0 0 0\n  0 0 0  0 -1 0 0\n  0 0 0 -1  0 0 0\n  1 0 0  0  0 1 0\n -1 0 0  0  0 0 1\n7\t% generator\n 1 0 0  0  0  0  0\n 0 1 0 -1  1  1  1\n 0 0 1  1 -1 -1 -1\n 0 0 0  0  1  1  1\n 0 0 0  1  0 -1 -1\n 0 0 0  1 -1  0 -1\n 0 0 0 -1  1  1  2\n7\t% generator\n 1  0 -1 0 0 1 0\n 0  1  0 0 0 0 0\n 0  0  0 0 0 1 0\n 0  0  0 1 0 0 0\n 0 -1  0 0 0 1 1\n 0  0  1 0 0 0 0\n 0  1 -1 0 1 0 0\n7x0\t% invariant form\n 0\n 0 0\n 0 0 0\n 0 0 0  1\n 0 0 0 -1 1\n 0 0 0 -1 1 1\n 0 0 0 -1 1 1 1\n7x0\t% invariant form\n -1\n -1 -1\n  1  1 -1\n  2  0  0 0\n  0  0  0 0  0\n  0 -2  0 2 -2 0\n  0  0 -2 0  0 0 0\n7x0\t% invariant form\n  2\n  0  2\n  0  0  2\n  1 -1  1 2\n -1  1 -1 0  2\n  1 -1 -1 2 -2 2\n -1 -1 -1 0  0 0 2\n2^4  * 3^1  * 5^1   = 240 % order of the group",
+      "source_family": "6-4';1"
+    }
+  ]
+}

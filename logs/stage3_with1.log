@@ -1,0 +1,14 @@
+[10:23:42] Stage 3A starting: 91 ';1' families, 498 min.* tasks on 12 workers.
+[10:26:32]   Progress: 50/498 min.* tasks done (170.2s), raw_items=387, errors=0
+[10:26:32]   Progress: 100/498 min.* tasks done (170.2s), raw_items=666, errors=0
+[10:26:32]   Progress: 150/498 min.* tasks done (170.2s), raw_items=1042, errors=0
+[10:26:32]   Progress: 200/498 min.* tasks done (170.7s), raw_items=2003, errors=0
+[10:31:20]   Progress: 250/498 min.* tasks done (458.0s), raw_items=5211, errors=0
+[10:31:20]   Progress: 300/498 min.* tasks done (458.0s), raw_items=5940, errors=0
+[10:31:38]   Progress: 350/498 min.* tasks done (476.1s), raw_items=7130, errors=0
+[10:35:26]   Progress: 400/498 min.* tasks done (704.7s), raw_items=9370, errors=0
+[10:41:36]   Progress: 450/498 min.* tasks done (1074.6s), raw_items=12620, errors=0
+[11:24:39]   Progress: 498/498 min.* tasks done (3657.6s), raw_items=17695, errors=1
+[11:24:40] Starting per-family deduplication and checkpointing...
+[11:32:47] Starting global deduplication across 1353 invariant buckets...
+[11:34:48] Stage 3A COMPLETE: 2777 unique 7D ';1' Bravais groups (sum of per-family=2777), errors=5, time=4266.7s

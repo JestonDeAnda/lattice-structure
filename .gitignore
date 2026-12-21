@@ -1,0 +1,10 @@
+# Upstream third-party tool builds & extracted CARAT qcatalog (reproducible from lbfm-rwth/carat)
+tools/carat/
+data/qcatalog_extracted/
+
+# Python / OS artifacts
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+*.tmp

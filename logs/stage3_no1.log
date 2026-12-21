@@ -1,0 +1,22 @@
+[10:27:48] Stage 3B starting: 43 reducible_no_1 families (26 in 3B-i, 17 in 3B-ii), workers=6
+[10:27:48] Sub-track 3B-i: 43 1^k-lift tasks (+ 3 extra Goursat cross-checks)
+[10:27:48] Pre-analyzing qcatalog Q-classes for 20 unique (dim, block) specs...
+[10:27:50] Pre-analysis complete in 1.70s.
+[10:27:50] Sub-track 3B-ii (+ extra): 232 exact (G1, G2) Goursat pairs.
+[10:27:50] Running Sub-track 3B-i (1^k lifts)...
+[10:27:59]   3B-i progress: 20/43 (10.8s), errors=0
+[10:29:59]   3B-i progress: 40/43 (130.9s), errors=0
+[10:29:59]   3B-i progress: 43/43 (130.9s), errors=0
+[10:29:59] Running Sub-track 3B-ii (exact Goursat)...
+[10:30:08]   3B-ii progress: 30/232 (139.8s), errors=2
+[10:30:18]   3B-ii progress: 60/232 (150.0s), errors=2
+[10:31:04]   3B-ii progress: 90/232 (196.3s), errors=2
+[10:32:08]   3B-ii progress: 120/232 (259.9s), errors=2
+[10:37:11]   3B-ii progress: 150/232 (562.9s), errors=3
+[10:37:11]   3B-ii progress: 180/232 (562.9s), errors=3
+[10:37:11]   3B-ii progress: 210/232 (562.9s), errors=3
+[10:37:11]   3B-ii progress: 232/232 (562.9s), errors=3
+[10:37:11] Starting per-family deduplication and checkpointing...
+[10:38:11] Starting global deduplication across 214 invariant buckets...
+[10:38:14] Running per-family duality closure check (Tr_bravais)...
+[10:40:19] Stage 3B COMPLETE: 343 unique 7D no-1-block Bravais groups (sum of per-family=343), duality=342/343 (self-dual=126, missing=0), errors=4, time=751.2s

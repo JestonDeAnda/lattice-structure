@@ -1,0 +1,40 @@
+{
+  "families_count": 4,
+  "carat_family_match": true,
+  "z_classes_total": 5,
+  "expected_a256413": 5,
+  "non_bravais_count": 0,
+  "errors": [],
+  "elapsed_sec": 0.08,
+  "pass": true,
+  "families": [
+    {
+      "symbol": "2-2",
+      "order": 12,
+      "z_count": 1,
+      "non_bravais": 0,
+      "error": null
+    },
+    {
+      "symbol": "2-1",
+      "order": 8,
+      "z_count": 1,
+      "non_bravais": 0,
+      "error": null
+    },
+    {
+      "symbol": "1,1",
+      "order": 2,
+      "z_count": 1,
+      "non_bravais": 0,
+      "error": null
+    },
+    {
+      "symbol": "1;1",
+      "order": 4,
+      "z_count": 2,
+      "non_bravais": 0,
+      "error": null
+    }
+  ]
+}

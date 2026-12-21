@@ -1,0 +1,21 @@
+{
+  "families_count": 1,
+  "carat_family_match": true,
+  "z_classes_total": 0,
+  "expected_a256413": 1,
+  "non_bravais_count": 0,
+  "errors": [
+    {
+      "symbol": "1",
+      "error": "rc=-11"
+    }
+  ],
+  "elapsed_sec": 0.15,
+  "pass": false,
+  "families": [
+    {
+      "symbol": "1",
+      "error": "rc=-11"
+    }
+  ]
+}

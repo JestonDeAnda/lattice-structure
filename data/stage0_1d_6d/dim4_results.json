@@ -1,0 +1,175 @@
+{
+  "families_count": 23,
+  "carat_family_match": true,
+  "z_classes_total": 54,
+  "expected_a256413": 64,
+  "non_bravais_count": 2,
+  "errors": [
+    {
+      "symbol": "2-2;2-2",
+      "error": "rc=-11"
+    }
+  ],
+  "elapsed_sec": 0.26,
+  "pass": false,
+  "families": [
+    {
+      "symbol": "4-3'",
+      "order": 20,
+      "z_count": 1,
+      "non_bravais": 0,
+      "error": null
+    },
+    {
+      "symbol": "4-3",
+      "order": 240,
+      "z_count": 2,
+      "non_bravais": 0,
+      "error": null
+    },
+    {
+      "symbol": "4-2'",
+      "order": 24,
+      "z_count": 1,
+      "non_bravais": 0,
+      "error": null
+    },
+    {
+      "symbol": "4-2",
+      "order": 288,
+      "z_count": 1,
+      "non_bravais": 0,
+      "error": null
+    },
+    {
+      "symbol": "4-1'",
+      "order": 16,
+      "z_count": 1,
+      "non_bravais": 0,
+      "error": null
+    },
+    {
+      "symbol": "4-1",
+      "order": 384,
+      "z_count": 3,
+      "non_bravais": 2,
+      "error": null
+    },
+    {
+      "symbol": "2-2,2-2",
+      "order": 12,
+      "z_count": 2,
+      "non_bravais": 0,
+      "error": null
+    },
+    {
+      "symbol": "2-2',2-2'",
+      "order": 6,
+      "z_count": 1,
+      "non_bravais": 0,
+      "error": null
+    },
+    {
+      "symbol": "2-1,2-1",
+      "order": 8,
+      "z_count": 3,
+      "non_bravais": 0,
+      "error": null
+    },
+    {
+      "symbol": "2-1',2-1'",
+      "order": 4,
+      "z_count": 1,
+      "non_bravais": 0,
+      "error": null
+    },
+    {
+      "symbol": "1,1,1,1",
+      "order": 2,
+      "z_count": 1,
+      "non_bravais": 0,
+      "error": null
+    },
+    {
+      "symbol": "3;1",
+      "order": 96,
+      "z_count": 5,
+      "non_bravais": 0,
+      "error": null
+    },
+    {
+      "symbol": "1,1,1;1",
+      "order": 4,
+      "z_count": 2,
+      "non_bravais": 0,
+      "error": null
+    },
+    {
+      "symbol": "2-2;2-2",
+      "error": "rc=-11"
+    },
+    {
+      "symbol": "2-2;2-1",
+      "order": 96,
+      "z_count": 1,
+      "non_bravais": 0,
+      "error": null
+    },
+    {
+      "symbol": "2-2;1,1",
+      "order": 24,
+      "z_count": 1,
+      "non_bravais": 0,
+      "error": null
+    },
+    {
+      "symbol": "2-2;1;1",
+      "order": 48,
+      "z_count": 2,
+      "non_bravais": 0,
+      "error": null
+    },
+    {
+      "symbol": "2-1;2-1",
+      "order": 64,
+      "z_count": 2,
+      "non_bravais": 0,
+      "error": null
+    },
+    {
+      "symbol": "2-1;1,1",
+      "order": 16,
+      "z_count": 2,
+      "non_bravais": 0,
+      "error": null
+    },
+    {
+      "symbol": "2-1;1;1",
+      "order": 32,
+      "z_count": 5,
+      "non_bravais": 0,
+      "error": null
+    },
+    {
+      "symbol": "1,1;1,1",
+      "order": 4,
+      "z_count": 3,
+      "non_bravais": 0,
+      "error": null
+    },
+    {
+      "symbol": "1,1;1;1",
+      "order": 8,
+      "z_count": 6,
+      "non_bravais": 0,
+      "error": null
+    },
+    {
+      "symbol": "1;1;1;1",
+      "order": 16,
+      "z_count": 8,
+      "non_bravais": 0,
+      "error": null
+    }
+  ]
+}
