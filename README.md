@@ -53,7 +53,7 @@ Complete, independently audited enumerations in dimension 7:
 - `PROGRESS.md` — Master stage tracker and audit trail for both enumerations.
 - `docs/`:
   - `FINAL_REPORT_7D_BRAVAIS.md` & `OEIS_A256413_SUBMISSION.md` — 7D Bravais lattices (`3,128`).
-  - `FINAL_REPORT_7D_QCLASSES.md` — 7D geometric crystal classes (`42,747`).
+  - `FINAL_REPORT_7D_QCLASSES.md` & `OEIS_A004028_SUBMISSION.md` — 7D geometric crystal classes (`42,747`).
   - `stage1_7d_irred.md`, `stage2_7d_families.md` — Irreducible & 138 crystal-family proofs.
 - `data/stage4_final/` — Complete verified 7D Bravais lattice dataset (`bravais_7d_complete.json`, `bravais_7d_summary.json`, `bravais_7d_by_family.csv`).
 - `data/qclasses_7d/` — Complete verified 7D geometric crystal classes dataset (`qclasses_7d_summary.json`, `qclasses_7d_by_family.csv`, `hom_7d.json`, `with1_families/*.json`, `no1_families/*.json`).
@@ -79,3 +79,4 @@ Complete, independently audited enumerations in dimension 7:
 - Track Q2 (91 `;1` families, `36,785`): `scripts/qclasses_7d_with1.py` & `scripts/qclasses_7d_finish_last2.py`
 - Track Q3 (43 `no_1` families, `5,914`): `scripts/qclasses_7d_no1.py`
 - Global verification & pure-Python `p(7)=15` cross-check: `scripts/qclasses_7d_verify.py`
+- Standalone zero-dependency pure-Python exact arbitrary-precision verifier (`42,747/42,747 PASS` in 3.4s): `scripts/verify_qclasses_7d_exact.py`
