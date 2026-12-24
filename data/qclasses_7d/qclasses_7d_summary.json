@@ -3,7 +3,7 @@
     "dimension": 7,
     "oeis_sequence": "A004028",
     "A004028_7": 42747,
-    "total_families_7d": 138,
+    "total_families_7d": 136,
     "breakdown": {
       "homogeneous_triclinic": 2,
       "homogeneous_irred": 46,

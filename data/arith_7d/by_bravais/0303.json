@@ -1,0 +1,1 @@
+{"status": "ok", "bravais_id": 303, "dual_id": 303, "family": "2-1;2-1;1,1,1", "fdim": 8, "order": 128, "arith_classes": 115, "match_ccs": 187, "norm_auts": 16, "method": "normalizer_b", "elapsed_sec": 4.05}

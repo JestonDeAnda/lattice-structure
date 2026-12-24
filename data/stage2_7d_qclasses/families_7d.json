@@ -1,9 +1,10 @@
 {
   "metadata": {
     "dimension": 7,
-    "total_families_7d": 138,
+    "total_families_7d": 136,
+    "irreducible_imf_qclasses_7d": 3,
     "category_counts": {
-      "homogeneous_irred": 3,
+      "homogeneous_irred": 1,
       "homogeneous_triclinic": 1,
       "reducible_with_1": 91,
       "reducible_no_1": 43
@@ -206,66 +207,31 @@
       "description": "A_5 x C_2 (6D), real subfield Q(sqrt(5))"
     },
     {
-      "symbol": "7-1",
+      "symbol": "7",
       "dim": 7,
       "min_mult": 1,
       "form_type": "sym",
-      "description": "W(B_7) (order 645120), E = Q"
-    },
-    {
-      "symbol": "7-2",
-      "dim": 7,
-      "min_mult": 1,
-      "form_type": "sym",
-      "description": "W(A_7) x C_2 (order 80640), E = Q"
-    },
-    {
-      "symbol": "7-3",
-      "dim": 7,
-      "min_mult": 1,
-      "form_type": "sym",
-      "description": "W(E_7) (order 2903040), E = Q"
+      "description": "Irreducible 7D crystal family uniting 3 IMF Q-classes: 7-1 (W(B_7)), 7-2 (W(A_7) x C_2), 7-3 (W(E_7))"
     }
   ],
   "families": [
     {
-      "symbol": "7-3",
+      "symbol": "7",
       "category": "homogeneous_irred",
       "blocks": [
+        "7"
+      ],
+      "block_dims": [
+        7
+      ],
+      "form_dim": 1,
+      "imf_qclasses": [
+        "7-1",
+        "7-2",
         "7-3"
       ],
-      "block_dims": [
-        7
-      ],
-      "form_dim": 1,
       "stage3_source": "stage1_imf7",
-      "description": "W(E_7) (order 2903040), E = Q"
-    },
-    {
-      "symbol": "7-2",
-      "category": "homogeneous_irred",
-      "blocks": [
-        "7-2"
-      ],
-      "block_dims": [
-        7
-      ],
-      "form_dim": 1,
-      "stage3_source": "stage1_imf7",
-      "description": "W(A_7) x C_2 (order 80640), E = Q"
-    },
-    {
-      "symbol": "7-1",
-      "category": "homogeneous_irred",
-      "blocks": [
-        "7-1"
-      ],
-      "block_dims": [
-        7
-      ],
-      "form_dim": 1,
-      "stage3_source": "stage1_imf7",
-      "description": "W(B_7) (order 645120), E = Q"
+      "description": "Irreducible 7D crystal family uniting 3 IMF Q-classes: 7-1 (W(B_7)), 7-2 (W(A_7) x C_2), 7-3 (W(E_7))"
     },
     {
       "symbol": "6-4';1",
@@ -4529,43 +4495,22 @@
   "stage3_manifest": {
     "homogeneous_irred": [
       {
-        "symbol": "7-3",
+        "symbol": "7",
         "category": "homogeneous_irred",
         "blocks": [
+          "7"
+        ],
+        "block_dims": [
+          7
+        ],
+        "form_dim": 1,
+        "imf_qclasses": [
+          "7-1",
+          "7-2",
           "7-3"
         ],
-        "block_dims": [
-          7
-        ],
-        "form_dim": 1,
         "stage3_source": "stage1_imf7",
-        "description": "W(E_7) (order 2903040), E = Q"
-      },
-      {
-        "symbol": "7-2",
-        "category": "homogeneous_irred",
-        "blocks": [
-          "7-2"
-        ],
-        "block_dims": [
-          7
-        ],
-        "form_dim": 1,
-        "stage3_source": "stage1_imf7",
-        "description": "W(A_7) x C_2 (order 80640), E = Q"
-      },
-      {
-        "symbol": "7-1",
-        "category": "homogeneous_irred",
-        "blocks": [
-          "7-1"
-        ],
-        "block_dims": [
-          7
-        ],
-        "form_dim": 1,
-        "stage3_source": "stage1_imf7",
-        "description": "W(B_7) (order 645120), E = Q"
+        "description": "Irreducible 7D crystal family uniting 3 IMF Q-classes: 7-1 (W(B_7)), 7-2 (W(A_7) x C_2), 7-3 (W(E_7))"
       }
     ],
     "homogeneous_triclinic": [

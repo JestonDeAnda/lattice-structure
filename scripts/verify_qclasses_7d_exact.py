@@ -7,7 +7,7 @@ Zero-dependency, pure-Python exact arbitrary-precision verification of all 42,74
     1. Exact Bareiss integer determinant: verifies det(g) in {+1, -1} for every generator g.
     2. Exact rational form-space dimension: solves g^T F g = F over Q for symmetric 7x7 F (28 vars)
        using exact Fraction RREF and verifies nullity == recorded form_dim == crystal family form_dim.
-  - Verifies exact 138/138 family completeness and exact total = 42,747 (48 + 36,785 + 5,914).
+  - Verifies exact 136/136 crystal family completeness and exact total = 42,747 (48 + 36,785 + 5,914).
 """
 import concurrent.futures
 import json
@@ -158,7 +158,7 @@ def main():
     files = [Q7_DIR / "hom_7d.json"]
     files.extend(sorted((Q7_DIR / "with1_families").glob("*.json")))
     files.extend(sorted((Q7_DIR / "no1_families").glob("*.json")))
-    assert len(files) == 1 + 91 + 43, f"Expected 135 files (138 families), got {len(files)}"
+    assert len(files) == 1 + 91 + 43, f"Expected 135 files (136 families), got {len(files)}"
 
     tasks = [(str(f), expected_fdim_map) for f in files]
     tot_checked = 0
@@ -174,7 +174,7 @@ def main():
 
     dt = time.time() - t0
     print(f"=== PURE-PYTHON EXACT ARBITRARY-PRECISION VERIFICATION ===", flush=True)
-    print(f"Files verified:  {len(files)} (covering all 138 7D crystal families)", flush=True)
+    print(f"Files verified:  {len(files)} (covering all 136 7D crystal families)", flush=True)
     print(f"Groups verified: {tot_checked} / 42747", flush=True)
     print(f"Bad det(g)!=+-1: {tot_bad_det}", flush=True)
     print(f"Bad form_dim:    {tot_bad_fdim}", flush=True)

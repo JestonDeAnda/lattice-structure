@@ -68,7 +68,7 @@ symbol,category,form_dim,qclasses_7d
 "2-2',2-2';2-2;1",reducible_with_1,6,58
 "3;1,1,1;1",reducible_with_1,8,51
 4-3';3,reducible_no_1,3,47
-7-1 / 7-2 / 7-3 (irred),homogeneous_irred,1,46
+7,homogeneous_irred,1,46
 4-3';1;1;1,reducible_with_1,5,45
 6-3;1,reducible_with_1,2,45
 "5-1;1,1",reducible_no_1,4,43

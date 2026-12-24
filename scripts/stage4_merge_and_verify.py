@@ -152,7 +152,7 @@ def main():
     FINAL_DIR.mkdir(parents=True, exist_ok=True)
     manifest = json.loads((ROOT / "data" / "stage2_7d_qclasses" / "families_7d.json").read_text())
     fam_fdim_map = {f["symbol"]: f["form_dim"] for f in manifest["families"]}
-    assert len(fam_fdim_map) == 138
+    assert len(fam_fdim_map) == 136
 
     # Load all 4 categories
     irred_data = json.loads((ROOT / "data" / "stage1_7d_irred" / "irred_7d.json").read_text())
@@ -160,7 +160,7 @@ def main():
     with1_data = json.loads((ROOT / "data" / "stage3_7d_zclasses" / "with1_7d.json").read_text())
 
     all_groups = []
-    # 1. Irreducible (7)
+    # 1. Irreducible (7 Bravais lattices in 1 crystal family "7", uniting 3 IMF Q-classes 7-1, 7-2, 7-3)
     for g in irred_data["z_classes"]:
         raw = g["carat_bravais_typ"].strip()
         if "=" not in raw.splitlines()[-1]:
@@ -169,7 +169,8 @@ def main():
         sig = sig_to_jsonable(make_bucket_sig(raw, bo, bf))
         all_groups.append({
             "category": "homogeneous_irred",
-            "family": g["q_class"],
+            "family": "7",
+            "imf_qclass": g["q_class"],
             "order": bo,
             "fdim": bf,
             "sig": sig,
@@ -205,10 +206,10 @@ def main():
     N = len(all_groups)
     print(f"Merged total 7D Bravais lattices: {N} (irred=7, triclinic=1, no1={len(no1_data['groups'])}, with1={len(with1_data['groups'])})", flush=True)
 
-    # Check 1: All 138 families present and non-empty
+    # Check 1: All 136 crystal families present and non-empty
     fam_counts = Counter(g["family"] for g in all_groups)
     assert set(fam_counts.keys()) == set(fam_fdim_map.keys()), f"Family set mismatch: {set(fam_fdim_map) - set(fam_counts)}"
-    print(f"Check 1 PASS: All {len(fam_counts)}/138 crystal families present and non-empty.", flush=True)
+    print(f"Check 1 PASS: All {len(fam_counts)}/136 crystal families present and non-empty.", flush=True)
 
     # Check 2: Exact SymPy unimodularity + fdim match across all 3,128 groups
     chunk_sz = (N + 15) // 16
@@ -300,9 +301,9 @@ def main():
         "dimension": 7,
         "oeis_target": "A256413(7)",
         "total_bravais_lattices": N,
-        "total_crystal_families": 138,
+        "total_crystal_families": 136,
         "category_breakdown": {
-            "homogeneous_irred": {"families": 3, "bravais_lattices": cat_counts["homogeneous_irred"]},
+            "homogeneous_irred": {"families": 1, "imf_qclasses": 3, "bravais_lattices": cat_counts["homogeneous_irred"]},
             "homogeneous_triclinic": {"families": 1, "bravais_lattices": cat_counts["homogeneous_triclinic"]},
             "reducible_no_1": {"families": 43, "bravais_lattices": cat_counts["reducible_no_1"]},
             "reducible_with_1": {"families": 91, "bravais_lattices": cat_counts["reducible_with_1"]},
@@ -313,7 +314,7 @@ def main():
             "verified_closed": d_ok,
         },
         "global_checks": {
-            "all_138_families_present": True,
+            "all_136_families_present": True,
             "unimodularity_and_fdim_failures": len(bad_uf),
             "cross_category_duplicates": len(dups),
             "duality_missing": len(d_missing),

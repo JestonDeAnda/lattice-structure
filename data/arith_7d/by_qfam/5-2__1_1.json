@@ -1,0 +1,1 @@
+{"status": "ok", "symbol": "5-2;1,1", "form_dim": 4, "qclass_count": 32, "arith_classes": 222, "min_z": 6, "max_z": 9, "per_qclass_zcounts": [6, 9, 6, 6, 9, 6, 6, 9, 6, 9, 6, 6, 9, 6, 6, 9, 6, 6, 6, 6, 9, 6, 6, 6, 9, 6, 6, 6, 9, 6, 6, 9], "elapsed_sec": 0.85}

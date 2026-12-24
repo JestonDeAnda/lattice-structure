@@ -1,6 +1,6 @@
 # Complete Enumeration of 7-Dimensional Bravais Lattices (`OEIS A256413(7)`)
 
-**Final Verified Count**: **`3,128`** distinct 7-dimensional Bravais lattices ($\mathrm{GL}(7, \mathbb{Z})$-conjugacy classes of Bravais groups in $\mathrm{GL}(7, \mathbb{Z})$), organized into **`138`** crystal families.
+**Final Verified Count**: **`3,128`** distinct 7-dimensional Bravais lattices ($\mathrm{GL}(7, \mathbb{Z})$-conjugacy classes of Bravais groups in $\mathrm{GL}(7, \mathbb{Z})$), organized into **`136`** crystal families.
 
 ---
 
@@ -14,7 +14,7 @@
 | 4 | 23 | 64 | $\times 4.57$ | Brown–Bülow–Neubüser–Wondratschek–Zassenhaus (1978) |
 | 5 | 32 | 189 | $\times 2.95$ | Opgenorth–Plesken–Schulz (1998) |
 | 6 | 91 | 841 | $\times 4.45$ | Opgenorth–Plesken–Schulz (1998) |
-| **7** | **138** | **3,128** | **$\times 3.72$** | **This work (independently audited at every stage)** |
+| **7** | **136** | **3,128** | **$\times 3.72$** | **This work (independently audited at every stage)** |
 
 *(Pre-run theoretical estimate before computation: expected $2,600 \sim 3,300$, conservative upper bound $\le 5,000$.)*
 
@@ -24,11 +24,11 @@
 
 | Category | Crystal Families | Bravais Lattices | Self-Dual | Dual Pairs | Source / Method |
 | :--- | :---: | :---: | :---: | :---: | :--- |
-| **Irreducible (`[7]`)** | 3 | **7** | 1 | 3 | Plesken–Pohst (1977) / GAP `IMFList[7]` + Schur's Lemma proof (`p=7` prime) |
+| **Irreducible (`7`: 3 IMF $\mathbb{Q}$-classes)** | 1 | **7** | 1 | 3 | Plesken–Pohst (1977) / GAP `IMFList[7]` + Neubüser–Plesken–Wondratschek (1981) §6 |
 | **Triclinic (`1^7`)** | 1 | **1** | 1 | 0 | $B = \{\pm I_7\}$, $\dim \mathcal{F} = 28$ |
 | **Reducible without `1`-block** | 43 | **343** | 127 | 108 | 26 `1^k`-block families via Type A+B `Idem` lift (201) + 17 non-`1^k` families via complete holohedry Goursat subdirect products (142) |
 | **Reducible with `1`-block (`F_6;1`)** | 91 | **2,777** | 773 | 1,002 | Exact Type A + Type B `Idem` minimal $\mathbb{Q}$-class lift over all 498 `qcatalog/dim6/**/min.*` files |
-| **Total (7D)** | **138** | **3,128** | **902** | **1,113** | **$902 + 2 \times 1,113 = 3,128$ (100% duality-closed)** |
+| **Total (7D)** | **136** | **3,128** | **902** | **1,113** | **$902 + 2 \times 1,113 = 3,128$ (100% duality-closed)** |
 
 ---
 
@@ -36,8 +36,8 @@
 
 1. **Atom Completeness for $n = 7$** ([docs/stage2_7d_families.md](stage2_7d_families.md)):
    - Every atom of dimension $d \le 6$ with multiplicity $m \cdot d \le 7$ already occurs in dimensions $\le 6$ (since $2d \ge 8 > 7$ for $d \in \{4, 5, 6\}$, and $m \in \{2, 3\}$ for $d \in \{2, 3\}$ already appear in CARAT's 4D/6D tables).
-   - For $d = 7$ (odd prime), Schur's Lemma + Double Centralizer Theorem force $\dim_{\mathbb{Q}} \operatorname{End}_{\mathbb{Q}[G]}(\mathbb{Q}^7) = 1$ (since $\varphi(k)$ is never odd $> 1$), so every irreducible 7D Bravais group is absolutely irreducible ($\dim \mathcal{F} = 1$) and coincides with an irreducible maximal finite subgroup of $\mathrm{GL}(7, \mathbb{Z})$ — yielding exact 3 $\mathbb{Q}$-classes (`7-1`: $W(B_7)$, `7-2`: $W(A_7)\times C_2$, `7-3`: $W(E_7)$) and 7 $\mathbb{Z}$-classes ($\mathbb{Z}^7, D_7, D_7^*, A_7, A_7^*, E_7, E_7^*$).
-   - Combinatorial multiset enumeration over the 24 complete atoms yields **exact 138 crystal families** (reproducing `1, 4, 6, 23, 32, 91` for $d = 1 \dots 6$).
+   - For $d = 7$ (odd prime), Schur's Lemma + Double Centralizer Theorem force $\dim_{\mathbb{Q}} \operatorname{End}_{\mathbb{Q}[G]}(\mathbb{Q}^7) = 1$ (since $\varphi(k)$ is never odd $> 1$), so every irreducible 7D Bravais group is absolutely irreducible ($\dim \mathcal{F} = 1$) and coincides with an irreducible maximal finite subgroup of $\mathrm{GL}(7, \mathbb{Z})$ — yielding exact 3 $\mathbb{Q}$-classes (`7-1`: $W(B_7)$, `7-2`: $W(A_7)\times C_2$, `7-3`: $W(E_7)$) and 7 $\mathbb{Z}$-classes ($\mathbb{Z}^7, D_7, D_7^*, A_7, A_7^*, E_7, E_7^*$). Under the standard crystal-family definition (Neubüser–Plesken–Wondratschek 1981 §6), all three IMF $\mathbb{Q}$-classes and 7 Bravais lattices unite into **1** single irreducible crystal family `7` via common irreducible subgroups (starting with $\mathrm{AGL}(1,8)$ of order 56).
+   - Combinatorial multiset enumeration over the 22 crystal-family atoms yields **exact 136 crystal families** (reproducing `1, 4, 6, 23, 32, 91` for $d = 1 \dots 6$).
 
 2. **Exact 1D–6D Regression Validation (Stage 0)**:
    - Both the Type A + Type B `Idem` minimal $\mathbb{Q}$-class lift engine (`stage0_qcatalog_1plus_v3.py`) and the Goursat subdirect-product engine (`stage0_goursat_general.py`) were validated against CARAT's official 1D–6D catalogs before running 7D:
@@ -54,7 +54,7 @@
 ## 4. Global Verification Results (Stage 4)
 
 All 5 global verification checks across all **3,128** Bravais lattices passed with **0 failures**:
-1. **Family Coverage**: All **138 / 138** crystal families present and non-empty.
+1. **Family Coverage**: All **136 / 136** crystal families present and non-empty.
 2. **Exact Unimodularity & Form-Space Dimension**: Every generator of every one of the 3,128 groups has exact integer $\det(g) = \pm 1$, exact order match, and exact dual-prime/SymPy $\dim \mathcal{F}(G)$ matching the manifest `form_dim`.
 3. **Global Pairwise Inequivalence**: 0 duplicates across all 1,548 `(order, fdim, Form_elt, small_group_sig)` buckets across all 4 categories.
 4. **Global Duality Involution ($B \mapsto B^T$)**: Exact bijection on all 3,128 groups (`902` self-dual + `1,113` dual pairs = `3,128`, `0` missing duals, `0` involution breaks, `0` family breaks).

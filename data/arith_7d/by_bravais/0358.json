@@ -1,0 +1,1 @@
+{"status": "ok", "bravais_id": 358, "dual_id": 358, "family": "1,1,1,1;1,1;1", "fdim": 14, "order": 8, "arith_classes": 5, "match_ccs": 5, "norm_auts": 0, "method": "abelian_distinct_traces_trivial_N", "elapsed_sec": 0.88}

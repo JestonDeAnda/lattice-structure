@@ -15,13 +15,18 @@ Proposed update: add `a(7) = 42747`.
 
 ### `COMMENTS` (append to existing comments)
 ```text
-a(7) = 42747, distributed across 138 crystal families (cf. A256413): 48 homogeneous Q-classes (2 triclinic in 1,1,1,1,1,1,1 and 46 irreducible Q-classes inside the 3 maximal irreducible finite subgroups of GL(7, Z): W(B_7) of order 645120, W(E_7) of order 2903040, and W(A_7) x C_2 of order 80640, the last being Q-conjugate to an index-36 maximal subgroup of W(E_7)), 36785 reducible Q-classes with a 1-dimensional orthogonal block (91 families F_6;1 lifted from the 7103 6-dimensional Q-classes), and 5914 reducible Q-classes without a 1-dimensional orthogonal block (43 families: 26 with a 1^k block and 17 Goursat subdirect product families). Group orders span 136 distinct values from 1 to 2903040 (small-order counts: order 1 -> 1, order 2 -> 7, order 3 -> 3, order 5 -> 1, order 7 -> 1). - _Junqi Wang_, Dec 22 2026
+a(7) = 42747, distributed across 136 crystal families (cf. A256413): 48 homogeneous Q-classes (2 triclinic in 1,1,1,1,1,1,1 and 46 irreducible Q-classes in the single irreducible crystal family 7 uniting the 3 maximal irreducible finite subgroups of GL(7, Z): W(B_7) of order 645120, W(E_7) of order 2903040, and W(A_7) x C_2 of order 80640, the last being Q-conjugate to an index-36 maximal subgroup of W(E_7)), 36785 reducible Q-classes with a 1-dimensional orthogonal block (91 families F_6;1 lifted from the 7103 6-dimensional Q-classes), and 5914 reducible Q-classes without a 1-dimensional orthogonal block (43 families: 26 with a 1^k block and 17 Goursat subdirect product families). Group orders span 136 distinct values from 1 to 2903040 (small-order counts: order 1 -> 1, order 2 -> 7, order 3 -> 3, order 5 -> 1, order 7 -> 1). - _Junqi Wang_, Dec 22 2026
 ```
 
 ### `LINKS` (append to existing links)
 ```text
-Junqi Wang, <a href="https://github.com/JestonDeAnda/lattice-structure/releases/tag/v2.0.0">Complete 7-dimensional geometric crystal class dataset, enumeration code, and independent audit logs (v2.0.0)</a>, 2026.
-Junqi Wang, <a href="https://github.com/JestonDeAnda/lattice-structure/blob/v2.0.0/data/qclasses_7d/qclasses_7d_by_family.csv">Per-family counts for all 7-dimensional crystal families (CSV)</a>, 2026.
+Junqi Wang, <a href="https://github.com/JestonDeAnda/lattice-structure/releases/tag/v3.0.0">Complete 7-dimensional geometric crystal class dataset, enumeration code, and independent audit logs (v3.0.0)</a>, 2026.
+Junqi Wang, <a href="https://github.com/JestonDeAnda/lattice-structure/blob/v3.0.0/data/qclasses_7d/qclasses_7d_by_family.csv">Per-family counts for all 136 7-dimensional crystal families (CSV)</a>, 2026.
+```
+
+### `EXTENSIONS` (append new line)
+```text
+a(7) from _Junqi Wang_, Dec 22 2026
 ```
 
 ### `CROSSREFS` (`%Y`, optional addition)
@@ -31,7 +36,7 @@ Cf. A004027, A004029, A256413.
 
 ### `REVISION COMMENT` (Edit Summary for OEIS Editors)
 ```text
-Added a(7) = 42747 (complete enumeration of 7-dimensional geometric crystal classes / Q-classes of finite subgroups of GL(7, Z) across all 138 crystal families), with public dataset, reproduction scripts, and independent audit reports linked (v2.0.0). The exact same GAP 4.16.1 + CARAT qcatalog enumeration engine reproduces a(1..6) = 2, 10, 32, 227, 955, 7103 across all 124 reducible families in dim 2..6 with 0 mismatches and 0 errors. All 42747 groups pass standalone zero-dependency pure-Python exact arbitrary-precision verification (unimodular det = +-1 and exact rational form-space dimension dim F(G)), pure-Python GL(r, 2) combinatorial verification on all p(7) = 15 pure-1^k partition families (15/15 exact match, including 1;1;1;1;1;1;1 = 30), and full compatibility with the 3128 7D Bravais lattices (A256413(7)).
+Added a(7) = 42747 (complete enumeration of 7-dimensional geometric crystal classes / Q-classes of finite subgroups of GL(7, Z) across all 136 crystal families), with public dataset, reproduction scripts, and independent audit reports linked (v3.0.0). The exact same GAP 4.16.1 + CARAT qcatalog enumeration engine reproduces a(1..6) = 2, 10, 32, 227, 955, 7103 across all 124 reducible families in dim 2..6 with 0 mismatches and 0 errors. All 42747 groups pass standalone zero-dependency pure-Python exact arbitrary-precision verification (unimodular det = +-1 and exact rational form-space dimension dim F(G)), pure-Python GL(r, 2) combinatorial verification on all p(7) = 15 pure-1^k partition families (15/15 exact match, including 1;1;1;1;1;1;1 = 30), and full compatibility with the 3128 7D Bravais lattices (A256413(7)).
 ```
 
 ---
@@ -54,7 +59,7 @@ Added a(7) = 42747 (complete enumeration of 7-dimensional geometric crystal clas
 1. **Zero-dependency pure-Python exact arbitrary-precision verification** (`scripts/verify_qclasses_7d_exact.py`, runs in 3.4s): verifies all `42,747 / 42,747` groups using exact Bareiss integer determinants ($\det(g) = \pm 1$) and exact `fractions.Fraction` RREF on $g^T F g = F$ ($\dim \mathcal{F}(G)$ matches both group record and crystal family, 0 errors).
 2. **Pure-Python combinatorial verification of all $p(7) = 15$ pure-`1^k` partition families** (`scripts/qclasses_7d_verify.py`): enumerates weighted binary linear codes in $\mathbb{F}_2^r$ up to $\mathrm{GL}(r, 2)$ completely independently of GAP and CARAT — **15/15 exact match** (including `1;1;1;1;1;1;1` = `30`, also matched order-by-order `{8:2, 16:9, 32:12, 64:6, 128:1}` via GAP $S_7$-orbits of subspaces of $\mathbb{F}_2^7$ with no weight-2 vector).
 3. **Cross-validation of the `ReuseP` acceleration** (`scripts/qclasses_7d_finish_last2.py`): verified to produce exact identical counts against global deduplication on `4-2;2-1;1` (`2,728`), `4-2;2-2;1` (`3,542`), and `4-1;2-2;1` (`3,743`).
-4. **Full 7D Bravais compatibility**: every one of the 138 families satisfies `qclasses_7d >= distinct_bravais_qclasses` against the audited `3,128` 7D Bravais lattices (`A256413(7)`).
+4. **Full 7D Bravais compatibility**: every one of the 136 families satisfies `qclasses_7d >= distinct_bravais_qclasses` against the audited `3,128` 7D Bravais lattices (`A256413(7)`).
 
 ---
 
@@ -64,8 +69,8 @@ Added a(7) = 42747 (complete enumeration of 7-dimensional geometric crystal clas
 
 > Dear Prof. Souvignier / Prof. Nebe,
 >
-> Following up on our enumeration of 7-dimensional Bravais lattices (`A256413(7) = 3,128`), I have completed an enumeration of all 7-dimensional geometric crystal classes ($\mathbb{Q}$-classes of finite subgroups of $\mathrm{GL}(7, \mathbb{Z})$, OEIS `A004028(7)`), obtaining **`42,747`** $\mathbb{Q}$-classes across all **138** 7-dimensional crystal families:
-> - Homogeneous (4 families): **48** (`2` triclinic + `46` irreducible)
+> Following up on our enumeration of 7-dimensional Bravais lattices (`A256413(7) = 3,128`), I have completed an enumeration of all 7-dimensional geometric crystal classes ($\mathbb{Q}$-classes of finite subgroups of $\mathrm{GL}(7, \mathbb{Z})$, OEIS `A004028(7)`), obtaining **`42,747`** $\mathbb{Q}$-classes across all **136** 7-dimensional crystal families:
+> - Homogeneous (2 families: triclinic + irreducible `7`): **48** (`2` triclinic + `46` irreducible)
 > - Reducible with `1`-block (91 families `F_6;1`): **36,785**
 > - Reducible without `1`-block (43 families): **5,914**
 >

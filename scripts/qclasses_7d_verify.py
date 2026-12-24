@@ -2,9 +2,9 @@
 """
 Global Verification & Aggregation for 7D Geometric Crystal Classes (OEIS A004028(7)):
 1. Merges Track Q1 (hom_7d.json), Track Q2 (with1_families/*.json), and Track Q3 (no1_families/*.json)
-   across all 138 7D crystal families.
+   across all 136 7D crystal families.
 2. Verifies:
-   - All 138/138 families present and non-empty
+   - All 136/136 families present and non-empty
    - Every Q-class has 7x7 integer matrices with det in {+1, -1} and exact form_dim match
    - Pure-Python independent combinatorial verification of ALL 15 pure-1^k partition families
      (p(7) = 15: elementary abelian 2-groups = weighted binary linear codes up to GL(r, 2))
@@ -195,7 +195,7 @@ def gl_r_2_canonical_multisets(mults):
 
 def main():
     fams_data = json.loads(FAMILIES_PATH.read_text())["families"]
-    assert len(fams_data) == 138
+    assert len(fams_data) == 136
 
     hom_data = json.loads((Q7_DIR / "hom_7d.json").read_text())
     w1_summary = json.loads((Q7_DIR / "with1_7d.json").read_text())
@@ -208,7 +208,7 @@ def main():
     bad_mats = 0
     bad_fdim = 0
 
-    # 1. Homogeneous: triclinic + 3 irreducible families (grouped as irred_7d)
+    # 1. Homogeneous: triclinic (1,1,1,1,1,1,1) + irreducible (7, uniting 3 IMF Q-classes 7-1, 7-2, 7-3)
     tric = hom_data["triclinic"]
     irred = hom_data["irreducible"]
     for g in tric + irred:
@@ -220,7 +220,7 @@ def main():
         max_order = max(max_order, g["order"])
 
     rows.append({"symbol": "1,1,1,1,1,1,1", "category": "homogeneous_triclinic", "form_dim": 28, "qclasses_7d": len(tric)})
-    rows.append({"symbol": "7-1 / 7-2 / 7-3 (irred)", "category": "homogeneous_irred", "form_dim": 1, "qclasses_7d": len(irred)})
+    rows.append({"symbol": "7", "category": "homogeneous_irred", "form_dim": 1, "qclasses_7d": len(irred)})
     tot_qclasses += len(tric) + len(irred)
 
     # 2. All 91 reducible_with_1 + 43 reducible_no_1
@@ -294,7 +294,7 @@ def main():
             "dimension": 7,
             "oeis_sequence": "A004028",
             "A004028_7": tot_qclasses,
-            "total_families_7d": 138,
+            "total_families_7d": 136,
             "breakdown": {
                 "homogeneous_triclinic": len(tric),
                 "homogeneous_irred": len(irred),
@@ -316,7 +316,7 @@ def main():
     (Q7_DIR / "qclasses_7d_summary.json").write_text(json.dumps(summary, indent=2))
     print(f"=== GLOBAL VERIFICATION PASSED ===", flush=True)
     print(f"A004028(7) = {tot_qclasses}", flush=True)
-    print(f"  Homogeneous (4 fams):       {hom_tot} (triclinic={len(tric)}, irred={len(irred)})", flush=True)
+    print(f"  Homogeneous (2 fams):       {hom_tot} (triclinic={len(tric)}, irred={len(irred)})", flush=True)
     print(f"  Reducible with 1 (91 fams): {w1_tot}", flush=True)
     print(f"  Reducible no 1 (43 fams):   {no1_tot}", flush=True)
     print(f"  Pure-1 partition check:     {len(pure1_checks)}/15 EXACT MATCH (0 mismatches)", flush=True)

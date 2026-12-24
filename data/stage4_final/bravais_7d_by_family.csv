@@ -1,7 +1,5 @@
 family,category,form_dim,bravais_count,self_dual,dual_pairs,min_order,max_order
-7-1,homogeneous_irred,1,3,1,1,645120,645120
-7-2,homogeneous_irred,1,2,0,1,80640,80640
-7-3,homogeneous_irred,1,2,0,1,2903040,2903040
+7,homogeneous_irred,1,7,1,3,80640,2903040
 "1,1,1,1,1,1,1",homogeneous_triclinic,28,1,1,0,2,2
 "1,1,1,1,1;1,1",reducible_no_1,18,3,3,0,4,4
 "1,1,1,1;1,1,1",reducible_no_1,16,4,4,0,4,4

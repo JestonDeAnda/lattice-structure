@@ -1,0 +1,126 @@
+{
+  "metadata": {
+    "dimension": 7,
+    "track": "A1_zone1_zone4",
+    "irred_bravais_count": 7,
+    "irred_arith_classes": 191,
+    "triclinic_arith_classes": 2,
+    "total_hom_arith_classes": 193,
+    "duality_check": "PASS",
+    "elapsed_sec": 237.94
+  },
+  "by_family": {
+    "1,1,1,1,1,1,1": 2,
+    "7": 191
+  },
+  "by_bravais": [
+    {
+      "bravais_id": 0,
+      "family": "7",
+      "order": 645120,
+      "fdim": 1,
+      "dual_id": 0,
+      "arith_classes": 27,
+      "match_ccs": 27,
+      "norm_auts": 0,
+      "method": "irred_fdim1_N_eq_B",
+      "elapsed_sec": 237.56,
+      "imf_qclass": "7-1"
+    },
+    {
+      "bravais_id": 1,
+      "family": "7",
+      "order": 645120,
+      "fdim": 1,
+      "dual_id": 2,
+      "arith_classes": 27,
+      "match_ccs": 27,
+      "norm_auts": 0,
+      "method": "irred_fdim1_N_eq_B",
+      "elapsed_sec": 162.67,
+      "imf_qclass": "7-1"
+    },
+    {
+      "bravais_id": 2,
+      "family": "7",
+      "order": 645120,
+      "fdim": 1,
+      "dual_id": 1,
+      "arith_classes": 27,
+      "match_ccs": 27,
+      "norm_auts": 0,
+      "method": "irred_fdim1_N_eq_B",
+      "elapsed_sec": 162.21,
+      "imf_qclass": "7-1"
+    },
+    {
+      "bravais_id": 3,
+      "family": "7",
+      "order": 80640,
+      "fdim": 1,
+      "dual_id": 4,
+      "arith_classes": 16,
+      "match_ccs": 16,
+      "norm_auts": 0,
+      "method": "irred_fdim1_N_eq_B",
+      "elapsed_sec": 6.84,
+      "imf_qclass": "7-2"
+    },
+    {
+      "bravais_id": 4,
+      "family": "7",
+      "order": 80640,
+      "fdim": 1,
+      "dual_id": 3,
+      "arith_classes": 16,
+      "match_ccs": 16,
+      "norm_auts": 0,
+      "method": "irred_fdim1_N_eq_B",
+      "elapsed_sec": 7.35,
+      "imf_qclass": "7-2"
+    },
+    {
+      "bravais_id": 5,
+      "family": "7",
+      "order": 2903040,
+      "fdim": 1,
+      "dual_id": 6,
+      "arith_classes": 39,
+      "match_ccs": 39,
+      "norm_auts": 0,
+      "method": "irred_fdim1_N_eq_B",
+      "elapsed_sec": 82.01,
+      "imf_qclass": "7-3"
+    },
+    {
+      "bravais_id": 6,
+      "family": "7",
+      "order": 2903040,
+      "fdim": 1,
+      "dual_id": 5,
+      "arith_classes": 39,
+      "match_ccs": 39,
+      "norm_auts": 0,
+      "method": "irred_fdim1_N_eq_B",
+      "elapsed_sec": 49.26,
+      "imf_qclass": "7-3"
+    },
+    {
+      "bravais_id": 7,
+      "family": "1,1,1,1,1,1,1",
+      "order": 2,
+      "fdim": 28,
+      "dual_id": 7,
+      "arith_classes": 2,
+      "match_ccs": 2,
+      "norm_auts": 0,
+      "method": "triclinic_exact",
+      "elapsed_sec": 0.0
+    }
+  ],
+  "by_imf_qclass": {
+    "7-1": 81,
+    "7-2": 32,
+    "7-3": 78
+  }
+}

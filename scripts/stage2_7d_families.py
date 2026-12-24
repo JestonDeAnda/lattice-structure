@@ -3,13 +3,15 @@
 Stage 2: Complete Enumeration of 7-Dimensional Crystal Families & Stage 3 Task Manifest.
 
 This script:
-1. Uses the complete 24-atom list for dimensions 1..7 (21 CARAT dim 1..6 atoms
-   plus the 3 irreducible 7D atoms 7-1, 7-2, 7-3).
+1. Uses the complete 22-atom crystal-family table for dimensions 1..7 (21 CARAT dim 1..6 atoms
+   plus the single irreducible 7D crystal family atom `7`, which unites the 3 irreducible
+   maximal finite Q-classes 7-1 [W(B_7)], 7-2 [W(A_7) x C_2], and 7-3 [W(E_7)] linked by
+   common irreducible subgroups such as AGL(1,8) of order 56; Neubueser-Plesken-Wondratschek 1981).
 2. Verifies that the exact same generator reproduces CARAT's crystal family counts
    (1, 4, 6, 23, 32, 91) AND exact canonical family symbol sets for dimensions 1..6.
-3. Enumerates all 138 7-dimensional crystal families in CARAT canonical ordering
+3. Enumerates all 136 7-dimensional crystal families in CARAT canonical ordering
    and partitions them into 4 exact disjoint categories:
-     - homogeneous_irred     (3 families: 7-1, 7-2, 7-3)
+     - homogeneous_irred     (1 family: 7, uniting the 3 IMF Q-classes 7-1, 7-2, 7-3)
      - homogeneous_triclinic (1 family: 1,1,1,1,1,1,1)
      - reducible_with_1      (91 families: F_6;1 -> all 498 dim6 min.* files)
      - reducible_no_1        (43 families: canonical (U, V) split -> 66 min.* pairs)
@@ -56,9 +58,7 @@ ATOMS: List[Tuple[str, int, int, str, str]] = [
     ("6-3'", 6, 1, "sym3", "D_14 (7-fold), real subfield Q(cos(2*pi/7))"),
     ("6-4",  6, 1, "sym",  "PGL_2(5) x C_2 (icosahedral 6D), E = Q"),
     ("6-4'", 6, 1, "sym2", "A_5 x C_2 (6D), real subfield Q(sqrt(5))"),
-    ("7-1",  7, 1, "sym",  "W(B_7) (order 645120), E = Q"),
-    ("7-2",  7, 1, "sym",  "W(A_7) x C_2 (order 80640), E = Q"),
-    ("7-3",  7, 1, "sym",  "W(E_7) (order 2903040), E = Q"),
+    ("7",    7, 1, "sym",  "Irreducible 7D crystal family uniting 3 IMF Q-classes: 7-1 (W(B_7)), 7-2 (W(A_7) x C_2), 7-3 (W(E_7))"),
 ]
 
 ATOM_MAP: Dict[str, Tuple[str, int, int, str, str]] = {a[0]: a for a in ATOMS}
@@ -201,7 +201,7 @@ def build_7d_manifest() -> dict:
         bdims = [block_dim(b) for b in blocks]
         fdim = family_form_dim(blocks)
 
-        if len(blocks) == 1 and blocks[0] in ("7-1", "7-2", "7-3"):
+        if len(blocks) == 1 and blocks[0] == "7":
             category = "homogeneous_irred"
             rec = {
                 "symbol": sym,
@@ -209,6 +209,7 @@ def build_7d_manifest() -> dict:
                 "blocks": blocks,
                 "block_dims": bdims,
                 "form_dim": fdim,
+                "imf_qclasses": ["7-1", "7-2", "7-3"],
                 "stage3_source": "stage1_imf7",
                 "description": ATOM_MAP[blocks[0]][4],
             }
@@ -320,16 +321,17 @@ def build_7d_manifest() -> dict:
         f"Expected 498 dim6 min.* tasks, got {len(with_1_tasks)} (disk: {len(all_dim6_mins)})"
     )
     assert set(t["min_file_abs"] for t in with_1_tasks) == set(all_dim6_mins)
-    assert len(irred_fams) == 3
+    assert len(irred_fams) == 1
     assert len(triclinic_fams) == 1
     assert len([r for r in families_records if r["category"] == "reducible_with_1"]) == 91
     assert len([r for r in families_records if r["category"] == "reducible_no_1"]) == 43
-    assert len(families_records) == 138
+    assert len(families_records) == 136
 
     manifest = {
         "metadata": {
             "dimension": 7,
             "total_families_7d": len(families_records),
+            "irreducible_imf_qclasses_7d": 3,
             "category_counts": {
                 "homogeneous_irred": len(irred_fams),
                 "homogeneous_triclinic": len(triclinic_fams),

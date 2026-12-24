@@ -2,10 +2,11 @@
   "dimension": 7,
   "oeis_target": "A256413(7)",
   "total_bravais_lattices": 3128,
-  "total_crystal_families": 138,
+  "total_crystal_families": 136,
   "category_breakdown": {
     "homogeneous_irred": {
-      "families": 3,
+      "families": 1,
+      "imf_qclasses": 3,
       "bravais_lattices": 7
     },
     "homogeneous_triclinic": {
@@ -27,14 +28,14 @@
     "verified_closed": true
   },
   "global_checks": {
-    "all_138_families_present": true,
     "unimodularity_and_fdim_failures": 0,
     "cross_category_duplicates": 0,
     "duality_missing": 0,
     "duality_errors": 0,
     "duality_involution_breaks": 0,
     "duality_family_breaks": 0,
-    "dim6_lower_bound_failures": 0
+    "dim6_lower_bound_failures": 0,
+    "all_136_families_present": true
   },
   "form_dim_distribution": {
     "1": 7,
@@ -255,9 +256,7 @@
     "6-3;1": 6,
     "6-4';1": 5,
     "6-4;1": 5,
-    "7-1": 3,
-    "7-2": 2,
-    "7-3": 2
+    "7": 7
   },
   "elapsed_sec": 265.54
 }

@@ -1,0 +1,752 @@
+{
+  "description": "Exact bipartite incidence matrix between all 46 irreducible 7D Q-classes and all 7 irreducible 7D Bravais lattices (191 arithmetic classes total), confirming they form 1 single connected crystal family `7`.",
+  "lattices": [
+    "Z7",
+    "D7",
+    "D7*",
+    "A7",
+    "A7*",
+    "E7",
+    "E7*"
+  ],
+  "total_qclasses": 46,
+  "total_arith_classes": 191,
+  "rows": [
+    {
+      "q_id": "irred_01",
+      "order": 56,
+      "structure": "(C2 x C2 x C2) : C7",
+      "total_zclasses": 9,
+      "imf_types_hit": 3,
+      "by_lattice": {
+        "Z7": 1,
+        "D7": 1,
+        "D7*": 1,
+        "A7": 1,
+        "A7*": 1,
+        "E7": 2,
+        "E7*": 2
+      }
+    },
+    {
+      "q_id": "irred_02",
+      "order": 112,
+      "structure": "C2 x ((C2 x C2 x C2) : C7)",
+      "total_zclasses": 9,
+      "imf_types_hit": 3,
+      "by_lattice": {
+        "Z7": 1,
+        "D7": 1,
+        "D7*": 1,
+        "A7": 1,
+        "A7*": 1,
+        "E7": 2,
+        "E7*": 2
+      }
+    },
+    {
+      "q_id": "irred_03",
+      "order": 168,
+      "structure": "(C2 x C2 x C2) : (C7 : C3)",
+      "total_zclasses": 9,
+      "imf_types_hit": 3,
+      "by_lattice": {
+        "Z7": 1,
+        "D7": 1,
+        "D7*": 1,
+        "A7": 1,
+        "A7*": 1,
+        "E7": 2,
+        "E7*": 2
+      }
+    },
+    {
+      "q_id": "irred_04",
+      "order": 168,
+      "structure": "PSL(3,2)",
+      "total_zclasses": 7,
+      "imf_types_hit": 3,
+      "by_lattice": {
+        "Z7": 1,
+        "D7": 1,
+        "D7*": 1,
+        "A7": 1,
+        "A7*": 1,
+        "E7": 1,
+        "E7*": 1
+      }
+    },
+    {
+      "q_id": "irred_05",
+      "order": 336,
+      "structure": "C2 x ((C2 x C2 x C2) : (C7 : C3))",
+      "total_zclasses": 9,
+      "imf_types_hit": 3,
+      "by_lattice": {
+        "Z7": 1,
+        "D7": 1,
+        "D7*": 1,
+        "A7": 1,
+        "A7*": 1,
+        "E7": 2,
+        "E7*": 2
+      }
+    },
+    {
+      "q_id": "irred_06",
+      "order": 336,
+      "structure": "C2 x PSL(3,2)",
+      "total_zclasses": 7,
+      "imf_types_hit": 3,
+      "by_lattice": {
+        "Z7": 1,
+        "D7": 1,
+        "D7*": 1,
+        "A7": 1,
+        "A7*": 1,
+        "E7": 1,
+        "E7*": 1
+      }
+    },
+    {
+      "q_id": "irred_07",
+      "order": 448,
+      "structure": "(C2 x C2 x C2 x C2 x C2 x C2) : C7",
+      "total_zclasses": 5,
+      "imf_types_hit": 2,
+      "by_lattice": {
+        "Z7": 1,
+        "D7": 1,
+        "D7*": 1,
+        "A7": 0,
+        "A7*": 0,
+        "E7": 1,
+        "E7*": 1
+      }
+    },
+    {
+      "q_id": "irred_08",
+      "order": 896,
+      "structure": "((C2 x C2 x C2 x C2 x C2 x C2) : C7) : C2",
+      "total_zclasses": 3,
+      "imf_types_hit": 1,
+      "by_lattice": {
+        "Z7": 1,
+        "D7": 1,
+        "D7*": 1,
+        "A7": 0,
+        "A7*": 0,
+        "E7": 0,
+        "E7*": 0
+      }
+    },
+    {
+      "q_id": "irred_09",
+      "order": 896,
+      "structure": "((C2 x C2 x C2 x C2 x C2 x C2) : C7) : C2",
+      "total_zclasses": 3,
+      "imf_types_hit": 1,
+      "by_lattice": {
+        "Z7": 1,
+        "D7": 1,
+        "D7*": 1,
+        "A7": 0,
+        "A7*": 0,
+        "E7": 0,
+        "E7*": 0
+      }
+    },
+    {
+      "q_id": "irred_10",
+      "order": 896,
+      "structure": "C2 x ((C2 x C2 x C2 x C2 x C2 x C2) : C7)",
+      "total_zclasses": 5,
+      "imf_types_hit": 2,
+      "by_lattice": {
+        "Z7": 1,
+        "D7": 1,
+        "D7*": 1,
+        "A7": 0,
+        "A7*": 0,
+        "E7": 1,
+        "E7*": 1
+      }
+    },
+    {
+      "q_id": "irred_11",
+      "order": 1344,
+      "structure": "order_1344",
+      "total_zclasses": 5,
+      "imf_types_hit": 2,
+      "by_lattice": {
+        "Z7": 1,
+        "D7": 1,
+        "D7*": 1,
+        "A7": 0,
+        "A7*": 0,
+        "E7": 1,
+        "E7*": 1
+      }
+    },
+    {
+      "q_id": "irred_12",
+      "order": 1344,
+      "structure": "order_1344",
+      "total_zclasses": 7,
+      "imf_types_hit": 3,
+      "by_lattice": {
+        "Z7": 1,
+        "D7": 1,
+        "D7*": 1,
+        "A7": 1,
+        "A7*": 1,
+        "E7": 1,
+        "E7*": 1
+      }
+    },
+    {
+      "q_id": "irred_13",
+      "order": 1344,
+      "structure": "order_1344",
+      "total_zclasses": 5,
+      "imf_types_hit": 2,
+      "by_lattice": {
+        "Z7": 1,
+        "D7": 1,
+        "D7*": 1,
+        "A7": 0,
+        "A7*": 0,
+        "E7": 1,
+        "E7*": 1
+      }
+    },
+    {
+      "q_id": "irred_14",
+      "order": 1792,
+      "structure": "order_1792",
+      "total_zclasses": 3,
+      "imf_types_hit": 1,
+      "by_lattice": {
+        "Z7": 1,
+        "D7": 1,
+        "D7*": 1,
+        "A7": 0,
+        "A7*": 0,
+        "E7": 0,
+        "E7*": 0
+      }
+    },
+    {
+      "q_id": "irred_15",
+      "order": 2688,
+      "structure": "order_2688",
+      "total_zclasses": 3,
+      "imf_types_hit": 1,
+      "by_lattice": {
+        "Z7": 1,
+        "D7": 1,
+        "D7*": 1,
+        "A7": 0,
+        "A7*": 0,
+        "E7": 0,
+        "E7*": 0
+      }
+    },
+    {
+      "q_id": "irred_16",
+      "order": 2688,
+      "structure": "order_2688",
+      "total_zclasses": 3,
+      "imf_types_hit": 1,
+      "by_lattice": {
+        "Z7": 1,
+        "D7": 1,
+        "D7*": 1,
+        "A7": 0,
+        "A7*": 0,
+        "E7": 0,
+        "E7*": 0
+      }
+    },
+    {
+      "q_id": "irred_17",
+      "order": 2688,
+      "structure": "order_2688",
+      "total_zclasses": 5,
+      "imf_types_hit": 2,
+      "by_lattice": {
+        "Z7": 1,
+        "D7": 1,
+        "D7*": 1,
+        "A7": 0,
+        "A7*": 0,
+        "E7": 1,
+        "E7*": 1
+      }
+    },
+    {
+      "q_id": "irred_18",
+      "order": 2688,
+      "structure": "order_2688",
+      "total_zclasses": 7,
+      "imf_types_hit": 3,
+      "by_lattice": {
+        "Z7": 1,
+        "D7": 1,
+        "D7*": 1,
+        "A7": 1,
+        "A7*": 1,
+        "E7": 1,
+        "E7*": 1
+      }
+    },
+    {
+      "q_id": "irred_19",
+      "order": 2688,
+      "structure": "order_2688",
+      "total_zclasses": 5,
+      "imf_types_hit": 2,
+      "by_lattice": {
+        "Z7": 1,
+        "D7": 1,
+        "D7*": 1,
+        "A7": 0,
+        "A7*": 0,
+        "E7": 1,
+        "E7*": 1
+      }
+    },
+    {
+      "q_id": "irred_20",
+      "order": 5376,
+      "structure": "order_5376",
+      "total_zclasses": 3,
+      "imf_types_hit": 1,
+      "by_lattice": {
+        "Z7": 1,
+        "D7": 1,
+        "D7*": 1,
+        "A7": 0,
+        "A7*": 0,
+        "E7": 0,
+        "E7*": 0
+      }
+    },
+    {
+      "q_id": "irred_21",
+      "order": 10752,
+      "structure": "order_10752",
+      "total_zclasses": 5,
+      "imf_types_hit": 2,
+      "by_lattice": {
+        "Z7": 1,
+        "D7": 1,
+        "D7*": 1,
+        "A7": 0,
+        "A7*": 0,
+        "E7": 1,
+        "E7*": 1
+      }
+    },
+    {
+      "q_id": "irred_22",
+      "order": 21504,
+      "structure": "order_21504",
+      "total_zclasses": 5,
+      "imf_types_hit": 2,
+      "by_lattice": {
+        "Z7": 1,
+        "D7": 1,
+        "D7*": 1,
+        "A7": 0,
+        "A7*": 0,
+        "E7": 1,
+        "E7*": 1
+      }
+    },
+    {
+      "q_id": "irred_23",
+      "order": 161280,
+      "structure": "order_161280",
+      "total_zclasses": 3,
+      "imf_types_hit": 1,
+      "by_lattice": {
+        "Z7": 1,
+        "D7": 1,
+        "D7*": 1,
+        "A7": 0,
+        "A7*": 0,
+        "E7": 0,
+        "E7*": 0
+      }
+    },
+    {
+      "q_id": "irred_24",
+      "order": 322560,
+      "structure": "order_322560",
+      "total_zclasses": 3,
+      "imf_types_hit": 1,
+      "by_lattice": {
+        "Z7": 1,
+        "D7": 1,
+        "D7*": 1,
+        "A7": 0,
+        "A7*": 0,
+        "E7": 0,
+        "E7*": 0
+      }
+    },
+    {
+      "q_id": "irred_25",
+      "order": 322560,
+      "structure": "order_322560",
+      "total_zclasses": 3,
+      "imf_types_hit": 1,
+      "by_lattice": {
+        "Z7": 1,
+        "D7": 1,
+        "D7*": 1,
+        "A7": 0,
+        "A7*": 0,
+        "E7": 0,
+        "E7*": 0
+      }
+    },
+    {
+      "q_id": "irred_26",
+      "order": 322560,
+      "structure": "order_322560",
+      "total_zclasses": 3,
+      "imf_types_hit": 1,
+      "by_lattice": {
+        "Z7": 1,
+        "D7": 1,
+        "D7*": 1,
+        "A7": 0,
+        "A7*": 0,
+        "E7": 0,
+        "E7*": 0
+      }
+    },
+    {
+      "q_id": "irred_27",
+      "order": 645120,
+      "structure": "order_645120",
+      "total_zclasses": 3,
+      "imf_types_hit": 1,
+      "by_lattice": {
+        "Z7": 1,
+        "D7": 1,
+        "D7*": 1,
+        "A7": 0,
+        "A7*": 0,
+        "E7": 0,
+        "E7*": 0
+      }
+    },
+    {
+      "q_id": "irred_28",
+      "order": 336,
+      "structure": "PSL(3,2) : C2",
+      "total_zclasses": 4,
+      "imf_types_hit": 2,
+      "by_lattice": {
+        "Z7": 0,
+        "D7": 0,
+        "D7*": 0,
+        "A7": 1,
+        "A7*": 1,
+        "E7": 1,
+        "E7*": 1
+      }
+    },
+    {
+      "q_id": "irred_29",
+      "order": 336,
+      "structure": "PSL(3,2) : C2",
+      "total_zclasses": 4,
+      "imf_types_hit": 2,
+      "by_lattice": {
+        "Z7": 0,
+        "D7": 0,
+        "D7*": 0,
+        "A7": 1,
+        "A7*": 1,
+        "E7": 1,
+        "E7*": 1
+      }
+    },
+    {
+      "q_id": "irred_30",
+      "order": 504,
+      "structure": "PSL(2,8)",
+      "total_zclasses": 2,
+      "imf_types_hit": 1,
+      "by_lattice": {
+        "Z7": 0,
+        "D7": 0,
+        "D7*": 0,
+        "A7": 0,
+        "A7*": 0,
+        "E7": 1,
+        "E7*": 1
+      }
+    },
+    {
+      "q_id": "irred_31",
+      "order": 672,
+      "structure": "C2 x (PSL(3,2) : C2)",
+      "total_zclasses": 4,
+      "imf_types_hit": 2,
+      "by_lattice": {
+        "Z7": 0,
+        "D7": 0,
+        "D7*": 0,
+        "A7": 1,
+        "A7*": 1,
+        "E7": 1,
+        "E7*": 1
+      }
+    },
+    {
+      "q_id": "irred_32",
+      "order": 1008,
+      "structure": "order_1008",
+      "total_zclasses": 2,
+      "imf_types_hit": 1,
+      "by_lattice": {
+        "Z7": 0,
+        "D7": 0,
+        "D7*": 0,
+        "A7": 0,
+        "A7*": 0,
+        "E7": 1,
+        "E7*": 1
+      }
+    },
+    {
+      "q_id": "irred_33",
+      "order": 1512,
+      "structure": "order_1512",
+      "total_zclasses": 2,
+      "imf_types_hit": 1,
+      "by_lattice": {
+        "Z7": 0,
+        "D7": 0,
+        "D7*": 0,
+        "A7": 0,
+        "A7*": 0,
+        "E7": 1,
+        "E7*": 1
+      }
+    },
+    {
+      "q_id": "irred_34",
+      "order": 3024,
+      "structure": "order_3024",
+      "total_zclasses": 2,
+      "imf_types_hit": 1,
+      "by_lattice": {
+        "Z7": 0,
+        "D7": 0,
+        "D7*": 0,
+        "A7": 0,
+        "A7*": 0,
+        "E7": 1,
+        "E7*": 1
+      }
+    },
+    {
+      "q_id": "irred_35",
+      "order": 6048,
+      "structure": "order_6048",
+      "total_zclasses": 2,
+      "imf_types_hit": 1,
+      "by_lattice": {
+        "Z7": 0,
+        "D7": 0,
+        "D7*": 0,
+        "A7": 0,
+        "A7*": 0,
+        "E7": 1,
+        "E7*": 1
+      }
+    },
+    {
+      "q_id": "irred_36",
+      "order": 12096,
+      "structure": "order_12096",
+      "total_zclasses": 2,
+      "imf_types_hit": 1,
+      "by_lattice": {
+        "Z7": 0,
+        "D7": 0,
+        "D7*": 0,
+        "A7": 0,
+        "A7*": 0,
+        "E7": 1,
+        "E7*": 1
+      }
+    },
+    {
+      "q_id": "irred_37",
+      "order": 12096,
+      "structure": "order_12096",
+      "total_zclasses": 2,
+      "imf_types_hit": 1,
+      "by_lattice": {
+        "Z7": 0,
+        "D7": 0,
+        "D7*": 0,
+        "A7": 0,
+        "A7*": 0,
+        "E7": 1,
+        "E7*": 1
+      }
+    },
+    {
+      "q_id": "irred_38",
+      "order": 12096,
+      "structure": "order_12096",
+      "total_zclasses": 2,
+      "imf_types_hit": 1,
+      "by_lattice": {
+        "Z7": 0,
+        "D7": 0,
+        "D7*": 0,
+        "A7": 0,
+        "A7*": 0,
+        "E7": 1,
+        "E7*": 1
+      }
+    },
+    {
+      "q_id": "irred_39",
+      "order": 20160,
+      "structure": "order_20160",
+      "total_zclasses": 4,
+      "imf_types_hit": 2,
+      "by_lattice": {
+        "Z7": 0,
+        "D7": 0,
+        "D7*": 0,
+        "A7": 1,
+        "A7*": 1,
+        "E7": 1,
+        "E7*": 1
+      }
+    },
+    {
+      "q_id": "irred_40",
+      "order": 24192,
+      "structure": "order_24192",
+      "total_zclasses": 2,
+      "imf_types_hit": 1,
+      "by_lattice": {
+        "Z7": 0,
+        "D7": 0,
+        "D7*": 0,
+        "A7": 0,
+        "A7*": 0,
+        "E7": 1,
+        "E7*": 1
+      }
+    },
+    {
+      "q_id": "irred_41",
+      "order": 40320,
+      "structure": "order_40320",
+      "total_zclasses": 4,
+      "imf_types_hit": 2,
+      "by_lattice": {
+        "Z7": 0,
+        "D7": 0,
+        "D7*": 0,
+        "A7": 1,
+        "A7*": 1,
+        "E7": 1,
+        "E7*": 1
+      }
+    },
+    {
+      "q_id": "irred_42",
+      "order": 40320,
+      "structure": "order_40320",
+      "total_zclasses": 4,
+      "imf_types_hit": 2,
+      "by_lattice": {
+        "Z7": 0,
+        "D7": 0,
+        "D7*": 0,
+        "A7": 1,
+        "A7*": 1,
+        "E7": 1,
+        "E7*": 1
+      }
+    },
+    {
+      "q_id": "irred_43",
+      "order": 40320,
+      "structure": "order_40320",
+      "total_zclasses": 4,
+      "imf_types_hit": 2,
+      "by_lattice": {
+        "Z7": 0,
+        "D7": 0,
+        "D7*": 0,
+        "A7": 1,
+        "A7*": 1,
+        "E7": 1,
+        "E7*": 1
+      }
+    },
+    {
+      "q_id": "irred_44",
+      "order": 80640,
+      "structure": "order_80640",
+      "total_zclasses": 4,
+      "imf_types_hit": 2,
+      "by_lattice": {
+        "Z7": 0,
+        "D7": 0,
+        "D7*": 0,
+        "A7": 1,
+        "A7*": 1,
+        "E7": 1,
+        "E7*": 1
+      }
+    },
+    {
+      "q_id": "irred_45",
+      "order": 1451520,
+      "structure": "order_1451520",
+      "total_zclasses": 2,
+      "imf_types_hit": 1,
+      "by_lattice": {
+        "Z7": 0,
+        "D7": 0,
+        "D7*": 0,
+        "A7": 0,
+        "A7*": 0,
+        "E7": 1,
+        "E7*": 1
+      }
+    },
+    {
+      "q_id": "irred_46",
+      "order": 2903040,
+      "structure": "order_2903040",
+      "total_zclasses": 2,
+      "imf_types_hit": 1,
+      "by_lattice": {
+        "Z7": 0,
+        "D7": 0,
+        "D7*": 0,
+        "A7": 0,
+        "A7*": 0,
+        "E7": 1,
+        "E7*": 1
+      }
+    }
+  ]
+}
